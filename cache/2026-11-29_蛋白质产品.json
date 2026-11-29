@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 79,
   "items": [
     {
       "title": "A novel method for rapid glycan profiling of therapeutic monoclonal antibodies - U.S. Food and Drug Administration (.gov)",
@@ -29,36 +29,28 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
-      "source": "BioSpace",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
-      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
+      "title": "Recombinant Proteins: Production, Expression Systems, and Therapeutic Uses - Nanowerk",
+      "source": "Nanowerk",
+      "date": "Wed, 29 Apr 2026 06:08:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxYk5JUmRmVENBRy1qZjhvR0M0Z2VMT3lkdG1YV2VoM2w2WnExRkxocHNrcS1oSFpUTXpJVEpHRTJ0LVNoLXNxTWJXYjFZeW92cklPYUpSbW81Vm5qM3p0b2E4NURZQTV6Q3FNRy1LR3dkQzAwYVg5VjlNVVA?oc=5",
+      "snippet": "Recombinant Proteins: Production, Expression Systems, and Therapeutic Uses&nbsp;&nbsp;Nanowerk",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "Did EU Biosimilar Approval Just Shift Amneal Stock's Investment Narrative? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "date": "Tue, 24 Nov 2026 14:08:28 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWVXdEE3UUJOZWRDajJKZGx1dWcyMmpLazRzWUpJa3V4X3dsTlU2Mllra3RnY3ZJUjFJS0V5Q09leUUyenVhcW5sWGxidHd0WkFjcEt3MWlQLTljdmQ3cHRYT1cxRjdaNmFtNTRMb2JHS1lYdklBcHB4NG1OV2ZpMGdaQVFjT203ZU1OdmRNYWhwNl96dU9R?oc=5",
-      "snippet": "Did EU Biosimilar Approval Just Shift Amneal Stock's Investment Narrative?&nbsp;&nbsp;Yahoo Finance",
+      "title": "Biosimilars Action Plan - U.S. Food and Drug Administration (.gov)",
+      "source": "U.S. Food and Drug Administration (.gov)",
+      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zZmMtMUFDQWtBV3Fnd0xyRkhCWDc3NVQ0MF9FNVhuZ2ZrWTlxOVZLRGpqX0xzRWFxNGE5eHRTWVVTOXVmWGpRMnJGLUJSSnFsck9YckltdzRkWkd1c2xkT1ZHekFVU3Uxd09iTmJ3?oc=5",
+      "snippet": "Biosimilars Action Plan&nbsp;&nbsp;U.S. Food and Drug Administration (.gov)",
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "Novo Nordisk Confirms Global Withdrawal of Liraglutide as Former $4.1 Billion Best-Seller Yields to Next-Generation GLP-1s - BigGo Finance",
-      "source": "BigGo Finance",
-      "date": "Sat, 28 Nov 2026 15:05:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05VEkxempwU2FBLTJhMmZvcDRQZ3VaZ3hFUmpYNDJQR2J3WmE0LV84eUhLQjJ3SHBzUU1CSV96UE5hZU1peE1vbUx2NlpOMnd1SWNzSDBwcTVId1drR1EyU3FXYWl6Z3h0YWtmRmJTMUtpbVA2Ymc?oc=5",
-      "snippet": "Novo Nordisk Confirms Global Withdrawal of Liraglutide as Former $4.1 Billion Best-Seller Yields to Next-Generation GLP-1s&nbsp;&nbsp;BigGo Finance",
+      "title": "Compounded GLP-1s: Why doctors worry and the FDA is cracking down - Stanford Medicine",
+      "source": "Stanford Medicine",
+      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3l0LVMtYU44bU1TWHlJNWFkYmg1Y0s0YUxaWWtUZDF1dkFlNUNEVUR1Rlc2S1U2NF9GdDNWcURlc3NZZWZTa2ZONWZua1d4ekd2TXRTNXRlOFJlOHRPOHBFZnhZcmJ5c3otNlFCUVNmVlRNb3RrV1pfRDdXU1ZOWnlCbXAtUS1xRGF5SWVYck9GdHgyLW56RmtiVTV3UmV0?oc=5",
+      "snippet": "Compounded GLP-1s: Why doctors worry and the FDA is cracking down&nbsp;&nbsp;Stanford Medicine",
       "matched_query": "GLP-1 drug FDA approval"
-    },
-    {
-      "title": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs - Cleveland Clinic Newsroom",
-      "source": "Cleveland Clinic Newsroom",
-      "date": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWZIWExUS1A2TUNHalRGOFAxdGtDYUZiajdtQy1USHlDT1I0eS1WeXN3MlEtYXNHU0tlUWFTcjNkcHY0Z0x5dGUyMG01X2JOeUdNMml4TmxwVmxLNkJUbWgySjlEMUhRTTlMeWFWeDJuNGtrS0l5bmVRYlZKSHI5YjFPdmRPYmQtNnpORFBtRksyN3NUNW5JLWtrVnBzVmQ3aUVpUnlfZTVUd3dpcHhGaDJnZGxBY1MyMjRndTF4bUFzWlYzOUFHUktHMkpGN2U0dnlvTHpyMno1ZTNVZzNia3hhTGY?oc=5",
-      "snippet": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs&nbsp;&nbsp;Cleveland Clinic Newsroom",
-      "matched_query": "semaglutide tirzepatide news"
     },
     {
       "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post",
@@ -109,11 +101,11 @@
       "matched_query": "抗体药物 审批 临床 2026"
     },
     {
-      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富网",
-      "source": "东方财富网",
-      "date": "Mon, 23 Nov 2026 07:55:50 GMT",
+      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富",
+      "source": "东方财富",
+      "date": "Mon, 23 Nov 2026 10:07:50 GMT",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Vy10X2xfWkU2V3RUQmFwZlJkb2lDMnQ5TXQ3Z3hkd1YxM3hhWENXVXlUY0dsOXN1Zk9KSVZXSklmWmhWWVh6ZGFrYmRvcUd5emVHdGRVaXU4MFFUbndkUVdnaHpUQQ?oc=5",
-      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富网",
+      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富",
       "matched_query": "生物类似药 上市 进展"
     },
     {
@@ -125,11 +117,11 @@
       "matched_query": "重组蛋白 药物 研发"
     },
     {
-      "title": "暴涨的GLP-1：减肥药未到，上游先吃饱 - 中国医药创新促进会",
-      "source": "中国医药创新促进会",
-      "date": "Wed, 11 Oct 2023 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rX09lc2xTSDdzR1Y4b3dyOWU4bWlhZmZ0Qm5JYVczZVZaczBhdXNIOUhhYUVsZzhzYjM4bXJtb0dGS25WMmFSNFJRRTZIVlNqcHlucHpjNWd1by1GRUpUdXgzdWt2WWZPNl8yVXVULWQ0b29vTjZqLXZB?oc=5",
-      "snippet": "暴涨的GLP-1：减肥药未到，上游先吃饱&nbsp;&nbsp;中国医药创新促进会",
+      "title": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Mon, 09 Nov 2026 07:34:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRWpwSzRiMW16Z2xPaEtGMWxnNEdfX3UtZ0YxaDl3emNjanJsWEtuakFlTkk3RkdLNnJtSlZKajQzR0l0MGNVOUZlaTItNUZzYmVtdkdISQ?oc=5",
+      "snippet": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
@@ -157,27 +149,27 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "title": "Engineering protein-based therapeutics through structural and chemical design - Nature",
+      "source": "Nature",
+      "date": "Thu, 27 Apr 2023 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UdW92djdoSVdJUXltVGc5YzBqb1hCM1gxQk41Q2hnUXo4cmh3QnYtSVh6czliUmZ0cWNMemkxVVZ0SHFpUTNDOXhwUjVPNnlqbWVka0paMllkQnFWQ2tR?oc=5",
+      "snippet": "Engineering protein-based therapeutics through structural and chemical design&nbsp;&nbsp;Nature",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "EMA recommends approval for biosimilar omalizumab Adcomfo and pertuzumab Pebrilzo - Generics and Biosimilars Initiative",
-      "source": "Generics and Biosimilars Initiative",
-      "date": "Mon, 23 Nov 2026 09:31:30 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWYzX1l5NHJTQ0JUYTM0YzE0VGd6S29UZFFNZFlGSTgyZVJEcGJ2VkhzN05hbl8xZDI3aTJPa3c3Z0FMUmZadjhBMEh3MTRMM09FTWE1ak1QTDZTX3Q3ajE2OUVwNTNiX1YxdWZMeks5c0JsNTBMZk9TMXZpcDRZRV9SOEVtdVBPZUloLUdIQ3hrd0hRVnVZTXY2Zk9Vc285TkhBTTNhaWE0M3dwdEU4VVhGQXdRNkJDWks2Y2ZB?oc=5",
-      "snippet": "EMA recommends approval for biosimilar omalizumab Adcomfo and pertuzumab Pebrilzo&nbsp;&nbsp;Generics and Biosimilars Initiative",
+      "title": "Biocon Hertuzo® Biosimilar Pertuzumab Receives ANVISA Approval in Brazil - Machine Maker",
+      "source": "Machine Maker",
+      "date": "Sat, 28 Nov 2026 06:24:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU5uQmVYVlNrYUlxNVVsWi1OemJfb20xazh4U3hvYnJnY3JkNml4VnJua3Rkb0lZWXl0ZVppTm5pdVlCYVRqRG9KNEpjSTFNcTJPWkpqWXQ2ZWlyMERxWDN3U19tLTNYRnh4MVdXM185a1pGZUEwVkl4SkRfTVlnMmtrVXN3N2lLajVfN0JDRmNsM0NvSUNWOGFyUGJub1V2TGdOQmoxUGg?oc=5",
+      "snippet": "Biocon Hertuzo® Biosimilar Pertuzumab Receives ANVISA Approval in Brazil&nbsp;&nbsp;Machine Maker",
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "Optic Neuropathy Risk Labeling Now FDA Mandated For GLP-1 RA Drugs - Ophthalmology Advisor",
-      "source": "Ophthalmology Advisor",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG1CT2ZoSlJkMGtIMi1KaW1xclYtbUJXd2RibDR0aDhsYmJZVXJTUnkzakVRMnJ2WXBSaGVNZnRoRnZJZ0N5cEcwQndSLVJJRkxMYjV2ZGpLa3JQbWNOQmZESVY1MjQ0Ry1NdndNOE0zdG9HSHgxQzRPX09MbjBNNjl5b19nX0lkaWlmdmJCNjdrYURxcUNRbmRrMA?oc=5",
-      "snippet": "Optic Neuropathy Risk Labeling Now FDA Mandated For GLP-1 RA Drugs&nbsp;&nbsp;Ophthalmology Advisor",
+      "title": "Novo Nordisk Confirms Global Withdrawal of Liraglutide as Former $4.1 Billion Best-Seller Yields to Next-Generation GLP-1s - BigGo Finance",
+      "source": "BigGo Finance",
+      "date": "Sat, 28 Nov 2026 15:05:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05VEkxempwU2FBLTJhMmZvcDRQZ3VaZ3hFUmpYNDJQR2J3WmE0LV84eUhLQjJ3SHBzUU1CSV96UE5hZU1peE1vbUx2NlpOMnd1SWNzSDBwcTVId1drR1EyU3FXYWl6Z3h0YWtmRmJTMUtpbVA2Ymc?oc=5",
+      "snippet": "Novo Nordisk Confirms Global Withdrawal of Liraglutide as Former $4.1 Billion Best-Seller Yields to Next-Generation GLP-1s&nbsp;&nbsp;BigGo Finance",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2tDUGxacHc1QzNQZ0tHOE1TbVZCWkRqOVgtUlV6bE52ZkRLNjUtZ1ZWMmp4LWg5Zmo4eGd0YnZBeTVFemwtbWpnc0NxOUc3U1ZONVJjcXoySmYxRTRJM2llVjVuN29YV2EwYzhqeXZuZ1g1d0xqT1dveDNEb2IyaXRRamRzRXpxazRjdzNvd3A1MVU3?oc=5",
       "snippet": "The next frontier of peptide therapeutics: from targeted conjugates (PDC/ODC) to AI-driven safety-by-design&nbsp;&nbsp;Frontiers",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+ - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlpFWXdUbjJ5LTNtX3dBaEczTTVIejljMTduR1JEQWpmc0FqWHprV3IxMzRXTE0xNlBSUHdnYW84Qm5NQTRVRDFSMFF5UjZtSE56LTUyODdFRURQZTNqUlRySnYtTjBEUzh0cWlLNlNNd1VPWEZUUTN6dGswVUpXa2FSLXlJaThQdVkwNGRJUGhLWlFzbG16bTVCbzFJRmFlNFlVblBFb1k?oc=5",
+      "snippet": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+&nbsp;&nbsp;Fierce Biotech",
+      "matched_query": "antibody patent litigation"
     }
   ]
 }
