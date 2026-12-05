@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 85,
+  "total_raw": 93,
   "items": [
     {
       "title": "FDA withdraws publication of COVID, shingles vaccine research findings - ABC News - Breaking News, Latest News and Videos",
@@ -45,12 +45,28 @@
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
+      "title": "What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2VCRkFvXzhPWEVMeDZhSnRLRkJqVmplcUdFT3Y5TzlyWTQwYldfZXpNOW01RFZ2WHdJTHRsby13akxha3JEQml0R01TbmpQeW1xY1A0ZEJuaVZmc3pGSXpaVUU3dEptR2NPYXNmNUtjTE0zMEY4N0RPV2VjaS1DVXVCd1dlMmphRHUwaGF1NDNJTGpIbTZrdw?oc=5",
+      "snippet": "What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits?&nbsp;&nbsp;Yahoo Finance",
+      "matched_query": "vaccine adjuvant patent"
+    },
+    {
       "title": "CureVac sues Moderna for patent infringement over COVID-19 vaccines - Reuters",
       "source": "Reuters",
       "date": "Fri, 24 Apr 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXo1ZWNwR3hBbTM4X0tLVTM0bG5wSFZVc0trSnBuMmZUbFZHYXNqQUI1TlJJYklOYzVOQnpyYWVybEREM0RRYm13YTI0QXBhUW9uN0hIcmlsYWo2RTVYZnlhNUhLUERPb205eUhsYnRxclZEd1pGRnVleTAtNXhnajYzSE5MeThOSjlpYWs5eGxJVGtjMFlHMFk4LUgwVkVFaUNRb3d0WDM4ZGtOX3A0clQ4bDNTdVk?oc=5",
       "snippet": "CureVac sues Moderna for patent infringement over COVID-19 vaccines&nbsp;&nbsp;Reuters",
       "matched_query": "vaccine patent infringement lawsuit"
+    },
+    {
+      "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
+      "source": "WSJ",
+      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0VGbTM5VUNtc0gyckhWZUt1c2otQjlFOTRDQ25nN1JHWkNuYTA3WkdPOFVBWDhCOWhqNzUtVjRyVGFRN09Ddlp4aGotSHdSRXJ6UGE1Q19RM3B6SkhxNmN2LWUzWXR5RW5tazA0UGR2NVk1VXNpaTFMVUdxUzEwWmxZdTFtamNITDJxaVNGYUl6M1d3Qm5JcW55S3dTd1d0bGl6bA?oc=5",
+      "snippet": "Pharma Industry Stares Down Biggest Patent Cliff in Decades&nbsp;&nbsp;WSJ",
+      "matched_query": "vaccine patent expiration"
     },
     {
       "title": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute - IPWatchdog",
@@ -117,19 +133,19 @@
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
-      "title": "喜报！这个项目荣获第五届中央企业熠星创新创意大赛优秀奖 - 新浪财经",
-      "source": "新浪财经",
-      "date": "Thu, 03 Dec 2026 13:38:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObmIyMWlOcnRXQ1h0eG5wamIyM0J4ekZLbTBLY3FpbUoyWUtkMFF6dlo1VFVQbnNBR1lidmdaWi1VZUEtQ2N3emJBQklwTXdUVEFtb1NEMWdUbkhRd0hxMzFyWTUyZlhVdE9JakNpTm9pMjhvVUhvX1FHRjhSMndzeFlLUHA?oc=5",
-      "snippet": "喜报！这个项目荣获第五届中央企业熠星创新创意大赛优秀奖&nbsp;&nbsp;新浪财经",
+      "title": "我国高校团队研制出增强肿瘤疫苗效力的新型佐剂 - 新华网",
+      "source": "新华网",
+      "date": "Tue, 24 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81bEFWSFYwRFl5Slhubmtib0E2UVlDY0V6VzdUNVpVMmZSTzlBS0dSYjNVSEFBdWpocm5PTl8xSGREVDZOYTRpLTFaaFlSX2lhLXFBOU9WaENvWnpGRDNSYVFPUGNCSjkxWUtxd05QbFNmTTFHTXBRTGU1RGUxZw?oc=5",
+      "snippet": "我国高校团队研制出增强肿瘤疫苗效力的新型佐剂&nbsp;&nbsp;新华网",
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
-      "title": "玉溪沃森生物云南沃森生物申请多糖蛋白结合疫苗相关专利，消除基质干扰，精准高效检测疫苗结合蛋白 - 新浪财经",
-      "source": "新浪财经",
-      "date": "Sun, 29 Nov 2026 01:23:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlNva19FNXQ1NHZDX2ZyX0JIYzJUYzduZzZZZnR6c2F4ZV9fM2k2NGNfdmdZT2FLQU5oUWdfRGZ6WnByNnlmT2FEMW1wbkJiRmcwWVFmSjA4VTZkWnZ3OXlSV0J0Ym5wMUlCWkhQSXlPZ3c1NFd6NkYyeldJbXBUQWtlaFg2M0RQQ2dpTHEyaTlObGM?oc=5",
-      "snippet": "玉溪沃森生物云南沃森生物申请多糖蛋白结合疫苗相关专利，消除基质干扰，精准高效检测疫苗结合蛋白&nbsp;&nbsp;新浪财经",
+      "title": "昆企打造疫苗“中国芯” - 昆明信息港",
+      "source": "昆明信息港",
+      "date": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jMktKUHc0QUdXNmJqS3RwbmFrSTlIYjliTW9hZDRPWHFyTW5uTHhyblhvTmNKd0t6TTFzaXcxNDhFMXl2MlZjaFNUYnEwajNWQkpMT0M1OEthMEkzNE41cFZ2Q3Npdw?oc=5",
+      "snippet": "昆企打造疫苗“中国芯”&nbsp;&nbsp;昆明信息港",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -141,11 +157,11 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "疫苗市场规模、份额|全球增长报告 [2034] - Fortune Business Insights",
-      "source": "Fortune Business Insights",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRjNiRi1Ia3hJN19yT2J0SlFiUXoxbF8ySklMeVBWazVtUFFodkFCd1AtWFdXWXJ5eWk3VWhCcUxDZTJWLWJSb1BmU0dSNTNKa3poUDNYRnc4NmpYX214ek0zRFA3RC10M0xvY0NhM3lZMkU5LUdEWVdjTUtsYnYyRGdHdlIzcTEtUHc?oc=5",
-      "snippet": "疫苗市场规模、份额|全球增长报告 [2034]&nbsp;&nbsp;Fortune Business Insights",
+      "title": "核糖核酸酶抑制剂试剂浓缩液市场展望2035：RNA疗法需求支撑7%至9%复合年增长率- 新闻和统计 - IndexBox",
+      "source": "IndexBox",
+      "date": "Sat, 05 Dec 2026 14:26:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGVFV1F4QXMwNUVsX0QwWWFabUZsRVBWNFllTlJIRTl6UVZNR0hmcDF0R2RTRV9ZS3pQeXZLTWNoMldzSkZ2Z2NHMFVOdlNaV055Y0RlaVNQRkhzLVhPVDhjNDYwN3R4OHR6cEh2NjFDYm5BTy1sdnpEbWFrTE1ZVnVlYTNqUTNNV0NOTDNGSnpNZ0p4bFlkWjhjU0YwblprWkNOUUMyMmhISlNXbUVEb0RQYjVhZmRfbzM0NnZ2MVItTVFwTldqM3V6OWxYcFd1VzRRWVQzOA?oc=5",
+      "snippet": "核糖核酸酶抑制剂试剂浓缩液市场展望2035：RNA疗法需求支撑7%至9%复合年增长率- 新闻和统计&nbsp;&nbsp;IndexBox",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
@@ -179,22 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
       "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
       "matched_query": "vaccine adjuvant novel adjuvant system"
-    },
-    {
-      "title": "The recent advances in vaccine adjuvants - Frontiers",
-      "source": "Frontiers",
-      "date": "Mon, 12 May 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
-      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
-      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Sanofi joins the mRNA vaccine patent wars - European Biotechnology Magazine",
-      "source": "European Biotechnology Magazine",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbloyWE8tV05QcU05cW1ueVJoYnBxYU8ta0lFbDNEUlZZN29fOUprdDNzRTlaaDdCU2IyT2ROUEFqVWJqUjRoMHhxOEljSWZadEZWdE5kUGZUWklCdE9KZG9kMUN3MTJKbmJnTDBCQWE2X0c2X3NuZFJERFNET0J1S3N2NGxuTWlLUFBwNEFGQXZTLVU?oc=5",
-      "snippet": "Sanofi joins the mRNA vaccine patent wars&nbsp;&nbsp;European Biotechnology Magazine",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
