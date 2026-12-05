@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 75,
   "items": [
     {
       "title": "Roche wins FDA approval for Gazyva in systemic lupus erythematosus - Mugglehead Investment Magazine",
@@ -13,11 +13,11 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "China Clears Huadong Medicine’s Bispecific Antibody for Clinical Trials in IgA Nephropathy - BioPharma APAC",
-      "source": "BioPharma APAC",
-      "date": "Wed, 02 Dec 2026 02:39:17 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHpObXNvNWJ5eGVOTWZqdlFrZlgtN0luaWRKazNjS2ljMXhzaUMxY09LNTNkTWFvdGhVQVdYQUdxRXJITF8wZ1hpSVlCUXRiVXBYXzA4VWxsQVdVV25sSkkxYzdmQUxSRDlVbXB3QmpxbXNYUXpEb1czNU02WFRiNWw3OUU5WXRVTkZKcC0wUno2UHJVaVlhUERwa0dBX1RsOF9ZSzlMVUttM3AwdTVVa2JwcTRLTlFhZlhCdnhKX1BGcVl5Uml1RDFNZVl0Zw?oc=5",
-      "snippet": "China Clears Huadong Medicine’s Bispecific Antibody for Clinical Trials in IgA Nephropathy&nbsp;&nbsp;BioPharma APAC",
+      "title": "J&J’s bispecific secures Phase II eczema win as competition mounts - Clinical Trials Arena",
+      "source": "Clinical Trials Arena",
+      "date": "Tue, 01 Dec 2026 12:14:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUm1CeFpEclNVX3dZelRFNnk3eWdIbDl0bFN4WkVmanVndGRLZWNjczBPS2tDSUlod01rMnpqUFdUOTdNd3NuR2pfTFNyNmthV1BZVUh1T3dfdWZLLUpOaGRpRVFaUjFiYXRRNkUzM2VORDNSQ2hhVzNPbVliZGF3cDFGYlA3UGtCSUJBcHpR?oc=5",
+      "snippet": "J&amp;J’s bispecific secures Phase II eczema win as competition mounts&nbsp;&nbsp;Clinical Trials Arena",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
@@ -61,11 +61,11 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Peptide therapy triumphs in Phase I Parkinson’s trials - BioXconomy",
-      "source": "BioXconomy",
+      "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development - Wiley Online Library",
+      "source": "Wiley Online Library",
       "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRl8zVnd5WndYSnZfUDZKSVpkb3VQUkNVQi0tb2tJSEZHaWJOLS1adk1veUFDZHlEQjhqOXN0alBaS2dwcEJYVFNIUHVYeU5OalcwaWIxcXlvSjhwYVFzYkVLOVRMOTdnaFdVV2JfcGplYmltS3pCZTJKR2loYjJtLWFlWmh3RUR3T0JRLURZNURhaU1OWnUw?oc=5",
-      "snippet": "Peptide therapy triumphs in Phase I Parkinson’s trials&nbsp;&nbsp;BioXconomy",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMkdkTHFPd0J5TU91a250WXZ3VTFnZ05FTzRULXBIYkU3RzRkVXVCS0NGaGl0TGFKdFFlR3lhdDJsZmdNZDR0ZFpuM1lzd1k5NmxXa2Jva3pvVlFJT0JlcV9uTWgtaGY0V3c?oc=5",
+      "snippet": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development&nbsp;&nbsp;Wiley Online Library",
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
@@ -101,14 +101,6 @@
       "matched_query": "重组蛋白 抗体 专利 授权"
     },
     {
-      "title": "石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期 - 摩熵医药",
-      "source": "摩熵医药",
-      "date": "Fri, 04 Dec 2026 03:07:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYnN3Z3Jxa3I3VzdrMV9PTThCNVNneWU4bl9wcDFtV2g0Mk5hNGVwVVBEV1daaWZxSFZYTGVmM2tEYVJDMGNGTVFNYzlKdjVuZHBZX3BBQzA1Zw?oc=5",
-      "snippet": "石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期&nbsp;&nbsp;摩熵医药",
-      "matched_query": "抗体药物 审批 临床 2026"
-    },
-    {
       "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富",
       "source": "东方财富",
       "date": "Mon, 23 Nov 2026 10:07:50 GMT",
@@ -133,19 +125,19 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus - StreetInsider",
-      "source": "StreetInsider",
-      "date": "Fri, 04 Dec 2026 19:53:48 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPR3FDYlphZzhnT09mWUw0LTJ0QXUtdG5TWk5YeGI2MndiMkNGRG15aGcwSjVEaVJBVXFYRlNTLW9aNkN6dU1kWFVUZ2EtVGkzNHBQajd1cTV5cVNJcnVNSnN0eWREVDFUd0RvZVo5akhkeS0tVXh2SjRBb1hEQUNXU2MyTHVsOFlJVmNZYWJnZ0Q2TTVQWXA2Z3NidkR3cXJvUko4TllEalNqZzdiaHBTYmwtdlpMTVUtd21RS2dVNnppd3RKdEhKVVl1WC1YUlJ2WjBDQTRfZ1ZjRDhGUUkxc2U1WDNrSDJLV2JfcGVCaEJBMnd1cVU5LWRRY2lIaWNCVDljSlgxbGRXNGE1NlZQNmpn?oc=5",
-      "snippet": "Lupus Research Alliance Applauds U.S. FDA Approval of Genentech's Gazyva® (Obinutuzumab) for Systemic Lupus Erythematosus&nbsp;&nbsp;StreetInsider",
+      "title": "FDA Approved Immunotherapies: The First Half of 2026 - Oncodaily",
+      "source": "Oncodaily",
+      "date": "Wed, 02 Dec 2026 15:56:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZRGc1SkdBOW5UVldyV3djYlZ0am1UTjRaYl9PMzk4NGlDTUtzTWxoZ2NlcG83cWhSM25Ma0JmWER0X2lnaHEyNTB3aDVpNWNCV0xIaU9rZVdVX19VUFFJ?oc=5",
+      "snippet": "FDA Approved Immunotherapies: The First Half of 2026&nbsp;&nbsp;Oncodaily",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "J&J’s bispecific secures Phase II eczema win as competition mounts - Clinical Trials Arena",
-      "source": "Clinical Trials Arena",
-      "date": "Tue, 01 Dec 2026 12:14:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUm1CeFpEclNVX3dZelRFNnk3eWdIbDl0bFN4WkVmanVndGRLZWNjczBPS2tDSUlod01rMnpqUFdUOTdNd3NuR2pfTFNyNmthV1BZVUh1T3dfdWZLLUpOaGRpRVFaUjFiYXRRNkUzM2VORDNSQ2hhVzNPbVliZGF3cDFGYlA3UGtCSUJBcHpR?oc=5",
-      "snippet": "J&amp;J’s bispecific secures Phase II eczema win as competition mounts&nbsp;&nbsp;Clinical Trials Arena",
+      "title": "China Clears Huadong Medicine’s Bispecific Antibody for Clinical Trials in IgA Nephropathy - BioPharma APAC",
+      "source": "BioPharma APAC",
+      "date": "Tue, 01 Dec 2026 20:37:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWtlYjBKTTc5eE5memhZS3VMM1BhVGV4cF9JeU1aZURMb0hkVFFJcXo1dDMtMWFyd2tTTlN3WGdKeHVnTnVKT1dFM29ONUY5OHQ3Qjd5ZUpnZHNWOVJlRUFneW1HbjZzTzQ1TzRXQ2NtVzdXbVg5T0RDbFZLcW9rOUZUMm1jMEY3RDhWTl9KbHVSNElLdWVWZzN6TFFKR0RPWC03VDhWSmhCNm9rSHdCS05TaVV1VjVEOHVHQ0xQelFUWkdvRFRCbnVjX1MwQQ?oc=5",
+      "snippet": "China Clears Huadong Medicine’s Bispecific Antibody for Clinical Trials in IgA Nephropathy&nbsp;&nbsp;BioPharma APAC",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
@@ -189,12 +181,20 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "The Problem With Research Peptides in Men’s Wellness - Men's Fitness",
-      "source": "Men's Fitness",
-      "date": "Tue, 01 Dec 2026 20:39:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0xneUk0WjFPNE9pTk9OY2tua0Z0WExyMXlZTW1hLVFPUVpSODNObUF3SmF5YWFpRmJpb3BoeHN2ajYwZ2RsTzUyTGx0QVhsaEpoRHF1UUtleVZnNmpmaERnRWF0Yk5YNmlsT3dlYWlrZ3BndnNYU1VDNVJEZjJiWG1BN2xOb09GaWZzWF8zTWVBZw?oc=5",
-      "snippet": "The Problem With Research Peptides in Men’s Wellness&nbsp;&nbsp;Men's Fitness",
+      "title": "Peptide therapy triumphs in Phase I Parkinson’s trials - BioXconomy",
+      "source": "BioXconomy",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRl8zVnd5WndYSnZfUDZKSVpkb3VQUkNVQi0tb2tJSEZHaWJOLS1adk1veUFDZHlEQjhqOXN0alBaS2dwcEJYVFNIUHVYeU5OalcwaWIxcXlvSjhwYVFzYkVLOVRMOTdnaFdVV2JfcGplYmltS3pCZTJKR2loYjJtLWFlWmh3RUR3T0JRLURZNURhaU1OWnUw?oc=5",
+      "snippet": "Peptide therapy triumphs in Phase I Parkinson’s trials&nbsp;&nbsp;BioXconomy",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
+      "source": "IPWatchdog",
+      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
+      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
+      "matched_query": "antibody patent litigation"
     }
   ]
 }
