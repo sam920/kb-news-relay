@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 91,
+  "total_raw": 95,
   "items": [
     {
       "title": "FDA withdraws publication of COVID, shingles vaccine research findings - ABC News - Breaking News, Latest News and Videos",
@@ -34,7 +34,7 @@
       "date": "Wed, 19 Jul 2023 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
       "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
-      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+      "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
       "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
@@ -69,20 +69,12 @@
       "matched_query": "vaccine patent expiration"
     },
     {
-      "title": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmEzMWdoSUpyS01henNtSWZfSG5VeVdaaXQtZ1VlMU1oSjhlQUlTSktIT25tWmlpQVlGWTF2QzdOQ3htSFpXbEZTRmRLU3AydE9qZFpmXzZKZlJzWGdTWkQ3UWwxMU9zRjBKcVJfUGhRR3p0VlczQWpPUGU5UGdIN2ZoTHlVd2VQS3dEdWo4SzdzMTRma1pBTg?oc=5",
-      "snippet": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
-    },
-    {
       "title": "The mRNA wars are escalating with new claims from Arbutus - JUVE Patent",
       "source": "JUVE Patent",
       "date": "Tue, 18 Aug 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1lkODdtbDJyOFlHcGhCaTlBMkZ6dWpZWXFWZzV6bEpPem9ZM1hBSzFucDdfcVFEa1RVdnBhZS1qN3dmdFNXWl9vMklWWjFpQmthMTY3WG1QeHlUeFVjM1pHdlRfMjkyNkxJZ1FkY3ozQTRxamR2cDFXY3p5ZG54ZGwyVktrWlN2aUkzUXdZWEd3WEtMUUpZ?oc=5",
       "snippet": "The mRNA wars are escalating with new claims from Arbutus&nbsp;&nbsp;JUVE Patent",
-      "matched_query": "Pfizer BioNTech LNP patent litigation 2026"
+      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     },
     {
       "title": "Enhancing antibody levels and T cell activity of quadrivalent influenza vaccine by combining it with CpG HP021 - Nature",
@@ -125,19 +117,19 @@
       "matched_query": "疫苗 审批 临床试验 2026"
     },
     {
-      "title": "科普·mRNA疫苗│从生命蓝图到免疫盾牌 - ByDrug",
-      "source": "ByDrug",
-      "date": "Fri, 20 Mar 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SQTRqaWZaSmVOQ29xQl8zV29YQk1KQ1Bidnphc21xb20zZVBwTFRuRXdDaFliVzRNSjFFN1ZDSWkwcTNPOTdObjRJMkY1dDg1QVFwazJQUUxfX294VVoxZWVGQm8wcEZOM3llZEQ1ZzdaUmNvbWVlbU9xRTd2Zw?oc=5",
-      "snippet": "科普·mRNA疫苗│从生命蓝图到免疫盾牌&nbsp;&nbsp;ByDrug",
+      "title": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Thu, 10 Sep 2026 02:52:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EcHZtOHgyN0hnWXl1ams0eG91NEVCTk05c3UyN0JGVDM2VEFMY09CbnpPcWNvcW5adTJEVWNoRHkySjRTN0hZcnhacUpfSlVqNG92YUp5cG53QQ?oc=5",
+      "snippet": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道&nbsp;&nbsp;摩熵医药",
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
-      "title": "智飞生物(300122.SZ)：重组带状疱疹ZFA01佐剂疫苗(CHO细胞)进入Ⅰ/Ⅱ期临床试验_公司新闻 - 证券之星",
-      "source": "证券之星",
-      "date": "Mon, 07 Dec 2026 08:12:29 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xV0lISDk4UnU5dFI4ZlZaanprcHNIZ09rUElPY0l6MUZwRFkxQmhncG1Hdk9zTkVhUXc4dFlxUDE0YkZkMVVWd0t5VFV2b3NfYW1GUUR1ZGxSdWpyYlJyRw?oc=5",
-      "snippet": "智飞生物(300122.SZ)：重组带状疱疹ZFA01佐剂疫苗(CHO细胞)进入Ⅰ/Ⅱ期临床试验_公司新闻&nbsp;&nbsp;证券之星",
+      "title": "智飞生物：重组带状疱疹ZFA01佐剂疫苗进入Ⅰ/Ⅱ期临床试验 - 东方财富网",
+      "source": "东方财富网",
+      "date": "Mon, 07 Dec 2026 04:27:44 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTjdqSmNIZ1RYQThGTVVDSmhTc29oOUFaSE1WbTNNN1lJZXpXYmRZVGJqNV9sbzZPVFZKcWtYLWVtb09pZDhiMVZjYnhjbXZxaHBOWnBSUHBZaGJ3QUlNOVRMTXlnZw?oc=5",
+      "snippet": "智飞生物：重组带状疱疹ZFA01佐剂疫苗进入Ⅰ/Ⅱ期临床试验&nbsp;&nbsp;东方财富网",
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
@@ -149,11 +141,11 @@
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
-      "title": "BioNTech拟收购CureVac以终结全球mRNA专利纠纷-专利|欧盟 - 中国知识产权律师网",
-      "source": "中国知识产权律师网",
-      "date": "Tue, 17 Jun 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03U1Y1U0dZVHNHdTc5VXdYY2NXU2lBdGtIRlNYTHRIQWZBLUVKT0NFa2hOOUtzMmZrZkhvZ0hUR3cwbW9uV2FqSXg2R29Mc2Y4YnY2b2tiTFQ?oc=5",
-      "snippet": "BioNTech拟收购CureVac以终结全球mRNA专利纠纷-专利|欧盟&nbsp;&nbsp;中国知识产权律师网",
+      "title": "制药史上最高?! Moderna 22.5亿美元解新冠疫苗LNP专利诉讼 - 中国医药创新促进会",
+      "source": "中国医药创新促进会",
+      "date": "Mon, 09 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WVXNfWkdwZ2xOaTlmYUNMaWdGSTFDVVgwQ3lma3dTODZTY09jeUNkQlNBUE1zdWI3ZDhpWU5aV2wyeGxwYTBaNzEtSWdoUU9LZGMwbEgyZEdkNjJZSFZnQ3RmQXE0cDFOQV9CUGNMWTJjYnpZcHFZWWhn?oc=5",
+      "snippet": "制药史上最高?! Moderna 22.5亿美元解新冠疫苗LNP专利诉讼&nbsp;&nbsp;中国医药创新促进会",
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
@@ -187,6 +179,14 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbVV1Y0xweFBjUXRueGNsblhUNXZYRVRsMk1zVU5jb2QxeUVtdFVZY3ZGb3EtZEZCME1qUXZEeGpVS0JzZ1ZPTXdZZ1ZNYm9WbkIyd1Jxc0RVV0ptdTQ1Y3RRRnJmUnJIZm9LSHNadXhiMTlCYUpEZFBmaFNGSFo3dl9ZVHdwNW9GWi1vRkhaYmlxYm1uOFo1TmNZYXB6RVdEXzF6OVFkbkNDMjVRNkhLcWFGYkl5dGphRkNQeDVYWGZNd3NXenpnd3Z4TTM?oc=5",
       "snippet": "Eli Lilly’s Vaccine Acquisitions Signal a Strategy of Growth in New Areas&nbsp;&nbsp;MedCity News",
       "matched_query": "VLP vaccine pipeline"
+    },
+    {
+      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
+      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
+      "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
       "title": "The recent advances in vaccine adjuvants - Frontiers",
