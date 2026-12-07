@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 70,
   "items": [
     {
       "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus - Medscape",
@@ -61,28 +61,12 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Peptide Therapies Are Everywhere. What Are They Exactly? - Right as Rain by UW Medicine",
-      "source": "Right as Rain by UW Medicine",
-      "date": "Wed, 07 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVR0QzNIaWFraXB4SjRJR1dtc2lkTjNXLXFac2Z2STVjMkl6ZDU1RXZOOHMzbjNNeUo5Z1NsOUx6UkIyR0FoYUhVMkhmZm5vdnFISnNTZ0x1SnlnTXlldERJWlh3X0tqbmgwN3Y4aGVCd0xyeEVKSi01QnF1UzQ3aUY2c1dZSU0?oc=5",
-      "snippet": "Peptide Therapies Are Everywhere. What Are They Exactly?&nbsp;&nbsp;Right as Rain by UW Medicine",
-      "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
       "title": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+ - Fierce Biotech",
       "source": "Fierce Biotech",
       "date": "Mon, 15 Jun 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlpFWXdUbjJ5LTNtX3dBaEczTTVIejljMTduR1JEQWpmc0FqWHprV3IxMzRXTE0xNlBSUHdnYW84Qm5NQTRVRDFSMFF5UjZtSE56LTUyODdFRURQZTNqUlRySnYtTjBEUzh0cWlLNlNNd1VPWEZUUTN6dGswVUpXa2FSLXlJaThQdVkwNGRJUGhLWlFzbG16bTVCbzFJRmFlNFlVblBFb1k?oc=5",
       "snippet": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+&nbsp;&nbsp;Fierce Biotech",
       "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "AMGEN SECURES PATHWAY FOR U.S. LAUNCH OF BIOSIMILAR TO OPDIVO® FOLLOWING SETTLEMENT AGREEMENT - Amgen",
-      "source": "Amgen",
-      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1gwTndwZVlTdzFNNDBfVm5lLTlEVU93RkhnOXZTWUVkN3MySDFtb3k0SkZUZFl0UzE2MnJOeEdPUzVDYmtOTUkwNHFZNnl0bGdYSjNwSTdnb0Vtb1BMaHZsRWI5Q2o0SHJ1UTNyaGpYd0lmMVQ4OTdGM0ZKNFRHaGx4THZoSFZHMzdCV09HTHpYZFlvckg0TjdOdXRlR1NrX01hT19FNVVtc3J6c0ZLTjhiOGozM1BmajMxWUhJNXIwWjY4VVd4d1dNRmJXTkFpeGNWcnJHNy1Xcy1pSXpv?oc=5",
-      "snippet": "AMGEN SECURES PATHWAY FOR U.S. LAUNCH OF BIOSIMILAR TO OPDIVO® FOLLOWING SETTLEMENT AGREEMENT&nbsp;&nbsp;Amgen",
-      "matched_query": "biosimilar patent settlement"
     },
     {
       "title": "Antibody-drug conjugate patents uk: 2026 guide - Global Advisory Experts",
@@ -189,12 +173,28 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Peptide therapy triumphs in Phase I Parkinson’s trials - BioXconomy",
-      "source": "BioXconomy",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRl8zVnd5WndYSnZfUDZKSVpkb3VQUkNVQi0tb2tJSEZHaWJOLS1adk1veUFDZHlEQjhqOXN0alBaS2dwcEJYVFNIUHVYeU5OalcwaWIxcXlvSjhwYVFzYkVLOVRMOTdnaFdVV2JfcGplYmltS3pCZTJKR2loYjJtLWFlWmh3RUR3T0JRLURZNURhaU1OWnUw?oc=5",
-      "snippet": "Peptide therapy triumphs in Phase I Parkinson’s trials&nbsp;&nbsp;BioXconomy",
-      "matched_query": "peptide therapeutic clinical trial"
+      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
+      "source": "IPWatchdog",
+      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
+      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
+      "matched_query": "antibody patent litigation"
+    },
+    {
+      "title": "Korean biotech AbTis prevails in AppClick patent challenges in Korea, U.S. - 더파마뉴스",
+      "source": "더파마뉴스",
+      "date": "Wed, 25 Nov 2026 06:45:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5Unh5T1lidU5oa3hTVGxval80OVhFZ1hkaERJUkdCTlpTeDVBR1NVcjdyaVp1enh3Z1k2SHp1d2NScVlRSGtmclF5ZUtETGR2MXZjdmprcVFxdHJjUDlsYjgtdlVOU2ZSUnRyRGNNc1MySzQ1?oc=5",
+      "snippet": "Korean biotech AbTis prevails in AppClick patent challenges in Korea, U.S.&nbsp;&nbsp;더파마뉴스",
+      "matched_query": "ADC patent dispute"
+    },
+    {
+      "title": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期 - 京报网",
+      "source": "京报网",
+      "date": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yRFhhVW9fT2E5ZGsxdzBab0pHS2lVWmJfTFoxQThTQ0cyUG5iUHJqVmg2d1pEQVk2czJoN291TjIySTB4V0FmenRFbEVONXQxc3N6amZlWFdGYzJJNVhfdXpBNTNMNUNzX3NfWkJIY1FsQQ?oc=5",
+      "snippet": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期&nbsp;&nbsp;京报网",
+      "matched_query": "重组蛋白 抗体 专利 授权"
     }
   ]
 }
