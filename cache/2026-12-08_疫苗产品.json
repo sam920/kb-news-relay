@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 90,
+  "total_raw": 95,
   "items": [
     {
       "title": "FDA withdraws publication of COVID, shingles vaccine research findings - ABC News - Breaking News, Latest News and Videos",
@@ -101,6 +101,14 @@
       "matched_query": "self-amplifying mRNA vaccine approval"
     },
     {
+      "title": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 06 Mar 2026 12:45:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2FwNU12aUI1RjhYeDRiTmZZSDBLamZIOEgwWDBONFgtbUJxdUZLM255aW9NQWkwTV9ScmxUdEhLV09MQi1UVUg0Nnpmb2pKRGVBYjJBd1U0eWdmYTI4X3lrcEkySklJOFo2cl9fVDhaRzBkYkZpOWJwUmk2WlFkTVJmR201TkJRa19FT3VuQjZKdw?oc=5",
+      "snippet": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases&nbsp;&nbsp;Frontiers",
+      "matched_query": "circular RNA vaccine therapeutic"
+    },
+    {
       "title": "双鹭药业：公司长效GLP-1处于审评审批阶段 - 大河财立方",
       "source": "大河财立方",
       "date": "Tue, 08 Dec 2026 03:50:35 GMT",
@@ -125,11 +133,11 @@
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
-      "title": "GIL 2026 | 威斯津生物宋相容博士：tLNP平台驱动in vivo CAR-T临床转化探索 - frostchina.com",
-      "source": "frostchina.com",
-      "date": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUFrN21iS29Xa0w3N2dia1VBUFd3TEZBWWR4djRUR3RYcllHbmpzU2FUSlBoTjJxVXliTXVrTXlpVXNPX0NBSF9Rc1MzMEdadWhEZFIyYzB6VFhELWpUdEZReFFYSmRRSzRJalB2aWF5Vjg2dkNDTFNNVU5nVjlKZw?oc=5",
-      "snippet": "GIL 2026 | 威斯津生物宋相容博士：tLNP平台驱动in vivo CAR-T临床转化探索&nbsp;&nbsp;frostchina.com",
+      "title": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床 - www.caiwennews.com",
+      "source": "www.caiwennews.com",
+      "date": "Tue, 08 Dec 2026 07:15:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PWERyM3JwaldHRklUcXlMUjFuVjkycUlaMU00Z3lWV3Q3bVJTR20xSjdoUFBKdHdxdU1WaXViNFdJZHlzOFJzMkZ3QWRhMk03RU9yaWRFSy1Yc1FE?oc=5",
+      "snippet": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床&nbsp;&nbsp;www.caiwennews.com",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -187,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
       "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Sanofi joins the mRNA vaccine patent wars - European Biotechnology Magazine",
-      "source": "European Biotechnology Magazine",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbloyWE8tV05QcU05cW1ueVJoYnBxYU8ta0lFbDNEUlZZN29fOUprdDNzRTlaaDdCU2IyT2ROUEFqVWJqUjRoMHhxOEljSWZadEZWdE5kUGZUWklCdE9KZG9kMUN3MTJKbmJnTDBCQWE2X0c2X3NuZFJERFNET0J1S3N2NGxuTWlLUFBwNEFGQXZTLVU?oc=5",
-      "snippet": "Sanofi joins the mRNA vaccine patent wars&nbsp;&nbsp;European Biotechnology Magazine",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
