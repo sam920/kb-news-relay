@@ -1,15 +1,15 @@
 {
   "date": "2026-12-08",
   "topic": "肽类产品",
-  "total": 20,
-  "total_raw": 20,
+  "total": 24,
+  "total_raw": 25,
   "items": [
     {
-      "title": "Eli Lilly says its next-generation weight loss drug beat Zepbound in head-to-head clinical trial - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Mon, 07 Dec 2026 16:12:59 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTdnaGpscmU4VXJfVE5oSDEzX2wxd3ozNTVIOTZDY3dOVUZlOE1UTE1uZmpmY0lmVkhKS19ya1hLS3lMNHBwQVp6VFZORlNROVFRTGFvNmtFSmhaTElzSF84Tldzb2E0eVg4MFJzem9ROGtIWUw1Z0hrNTV3TlVUUDJaMnllSEhYUXJDQ2E0Zm9vSEE1aF9vRDVmZ1FhUdIBowFBVV95cUxOeUw3WXVSX1hOYnkxbjludnNSdXd2N2owUVRjZUh1Z1dZRk9uTlJVUmhVZUFiYjVOc0lXeWstQkZnNWtLV3VTZlF2RFF6WmRUYVJROG84MWM2R1FiWHM0WHh2YlJuckdtYms1WVlkanR1eGtQWVRQNFZuTENXVW5HeEdQUnRUd1FESkhocTNSaldxeVh6al9oR3M5QmVZRF9pTVVZ?oc=5",
-      "snippet": "Eli Lilly says its next-generation weight loss drug beat Zepbound in head-to-head clinical trial&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds - BioPharma Dive",
+      "source": "BioPharma Dive",
+      "date": "Tue, 08 Dec 2026 14:03:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0RxZ3l0RGRNVl94Zkd1N1kxUEM4ekhuak1DWC1PRGZyem9GNUtoV1dfMmt0YUxCTEYyT0RrSnlMUFdvU0dEYkRwWjNNRWNGUXpZMUZTREUzY2FabFNtOE52amZGWlNuaVJORVYzTWxmdFhPU3VpSnk1T2p6TEJHc1poWXlpbHRUd0NjY2RHZ05WdTdlbkxPcmt0bTQ?oc=5",
+      "snippet": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds&nbsp;&nbsp;BioPharma Dive",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -19,6 +19,14 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVR0QzNIaWFraXB4SjRJR1dtc2lkTjNXLXFac2Z2STVjMkl6ZDU1RXZOOHMzbjNNeUo5Z1NsOUx6UkIyR0FoYUhVMkhmZm5vdnFISnNTZ0x1SnlnTXlldERJWlh3X0tqbmgwN3Y4aGVCd0xyeEVKSi01QnF1UzQ3aUY2c1dZSU0?oc=5",
       "snippet": "Peptide Therapies Are Everywhere. What Are They Exactly?&nbsp;&nbsp;Right as Rain by UW Medicine",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products - TradingView",
+      "source": "TradingView",
+      "date": "Tue, 08 Dec 2026 15:18:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
+      "snippet": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products&nbsp;&nbsp;TradingView",
+      "matched_query": "semaglutide tirzepatide news"
     },
     {
       "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings - AJMC",
@@ -37,11 +45,11 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes - AJMC",
-      "source": "AJMC",
-      "date": "Thu, 03 Dec 2026 19:44:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDR2Z3hsQjNtbnVaazhvYnMwTVZWWm1iZUtLLW5iVHdOLTJuUkJYeEg5YTljN2JuOE93TG1KeGFuWmsyS0U4LTllZDBHR3hLLTRSd0h4cHZxRW40LXRKb1dGSHZ6NW1uYWxzbUxLUC1MV3dBbDlXalA2ZXBaLW0zMlhwc3ZtTFVIU2l0U2J3eVVCc3c?oc=5",
-      "snippet": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes&nbsp;&nbsp;AJMC",
+      "title": "Eli Lilly says its next-generation weight loss drug beat Zepbound in head-to-head clinical trial - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Mon, 07 Dec 2026 16:12:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTdnaGpscmU4VXJfVE5oSDEzX2wxd3ozNTVIOTZDY3dOVUZlOE1UTE1uZmpmY0lmVkhKS19ya1hLS3lMNHBwQVp6VFZORlNROVFRTGFvNmtFSmhaTElzSF84Tldzb2E0eVg4MFJzem9ROGtIWUw1Z0hrNTV3TlVUUDJaMnllSEhYUXJDQ2E0Zm9vSEE1aF9vRDVmZ1FhUdIBowFBVV95cUxOeUw3WXVSX1hOYnkxbjludnNSdXd2N2owUVRjZUh1Z1dZRk9uTlJVUmhVZUFiYjVOc0lXeWstQkZnNWtLV3VTZlF2RFF6WmRUYVJROG84MWM2R1FiWHM0WHh2YlJuckdtYms1WVlkanR1eGtQWVRQNFZuTENXVW5HeEdQUnRUd1FESkhocTNSaldxeVh6al9oR3M5QmVZRF9pTVVZ?oc=5",
+      "snippet": "Eli Lilly says its next-generation weight loss drug beat Zepbound in head-to-head clinical trial&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -51,6 +59,14 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRl8zVnd5WndYSnZfUDZKSVpkb3VQUkNVQi0tb2tJSEZHaWJOLS1adk1veUFDZHlEQjhqOXN0alBaS2dwcEJYVFNIUHVYeU5OalcwaWIxcXlvSjhwYVFzYkVLOVRMOTdnaFdVV2JfcGplYmltS3pCZTJKR2loYjJtLWFlWmh3RUR3T0JRLURZNURhaU1OWnUw?oc=5",
       "snippet": "Peptide therapy triumphs in Phase I Parkinson’s trials&nbsp;&nbsp;BioXconomy",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs - Cleveland Clinic Newsroom",
+      "source": "Cleveland Clinic Newsroom",
+      "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWZIWExUS1A2TUNHalRGOFAxdGtDYUZiajdtQy1USHlDT1I0eS1WeXN3MlEtYXNHU0tlUWFTcjNkcHY0Z0x5dGUyMG01X2JOeUdNMml4TmxwVmxLNkJUbWgySjlEMUhRTTlMeWFWeDJuNGtrS0l5bmVRYlZKSHI5YjFPdmRPYmQtNnpORFBtRksyN3NUNW5JLWtrVnBzVmQ3aUVpUnlfZTVUd3dpcHhGaDJnZGxBY1MyMjRndTF4bUFzWlYzOUFHUktHMkpGN2U0dnlvTHpyMno1ZTNVZzNia3hhTGY?oc=5",
+      "snippet": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs&nbsp;&nbsp;Cleveland Clinic Newsroom",
+      "matched_query": "semaglutide tirzepatide news"
     },
     {
       "title": "Diabetes to MASH: the specimens behind GLP-1’s widening roster - Drug Discovery & Development",
@@ -69,11 +85,11 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial - BioPharma Dive",
-      "source": "BioPharma Dive",
-      "date": "Mon, 07 Dec 2026 16:47:26 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm1SWXFDdjRxclhkSUFhZGNKSlFZdTRvbkJ4T3dKdXZrWXlDRlo1MTRyaVM3LTE5Q3RTTzNKR2F6b1FNNzEzSGFLQ2RscnpCZWd1dnhwdXlkb0duM25xckpJNUMzdzNiMzlQT2ZidXAyM0pWMUJlODVsUTNIWEM2LUNZd0UzN0NUUXZ2VVppM2swTDk1T2tBX2tHYVM2NFpYQjNfdA?oc=5",
-      "snippet": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial&nbsp;&nbsp;BioPharma Dive",
+      "title": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes - AJMC",
+      "source": "AJMC",
+      "date": "Thu, 03 Dec 2026 19:44:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDR2Z3hsQjNtbnVaazhvYnMwTVZWWm1iZUtLLW5iVHdOLTJuUkJYeEg5YTljN2JuOE93TG1KeGFuWmsyS0U4LTllZDBHR3hLLTRSd0h4cHZxRW40LXRKb1dGSHZ6NW1uYWxzbUxLUC1MV3dBbDlXalA2ZXBaLW0zMlhwc3ZtTFVIU2l0U2J3eVVCc3c?oc=5",
+      "snippet": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes&nbsp;&nbsp;AJMC",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -83,6 +99,14 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbHVMNGRzMndZMTZrWFk5NXo4SUdpdXdrZWU5OFhRQklZZlRNWVFNeEZ4SS1kWjdCejZfRV9vaWxYZFVsV3dwdTVFOVAyaEw0Q3Z5QzlNbXM2NUhsSS10dUFIajNKYlFhLU9UQUxGcU9jOHBXdmF1NUROeE9xcUlhbFFCZ2RrYUk1UVljSC1XMV92RU9YM3VsV0l3b1hHUHVpNzBMZVBlTTJwY0cxVU1VLVhXQTJvTzFGVHJUXzhFWm44NDRrWm5McW5PZ0tLVmREcGtz?oc=5",
       "snippet": "Peptide Therapy and the Lower Extremity: What Every Podiatrist Should Know&nbsp;&nbsp;HMP Global Learning Network",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "GLP-1s 101: What the science says about weight loss, side effects, safety - Stanford Medicine",
+      "source": "Stanford Medicine",
+      "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0owX0NETTlzMHc3OVVNN2hfMWxhdG05Znd5amREZHVLQi16M3lsc3l2N2pkS0FHeGxJSzh4TXhOYVpHZEtRUjllMGNnMjVZeFlZYjY3Q2xmMUZmZ2hWcmMyTklWWVJMV3JzajF2OXB3MlhPR00xQkpsejFkaXBYSFk0TlJCa2toSnhzdUxZWFFzSFZYYXZJX3l2QUEwbDNXT01YVXBsbEtwU0VGb2xZTGhMQTdCMFIwV0Fv?oc=5",
+      "snippet": "GLP-1s 101: What the science says about weight loss, side effects, safety&nbsp;&nbsp;Stanford Medicine",
+      "matched_query": "semaglutide tirzepatide news"
     },
     {
       "title": "GLP-1s: Policy And Access Trends In A Rapidly Evolving Landscape - Health Affairs",
@@ -117,6 +141,14 @@
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
+      "title": "Semaglutide vs. Tirzepatide vs. Orforglipron for Weight Loss - US News Health",
+      "source": "US News Health",
+      "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTYzM0U1cW5GWXUxVGtHZjFQMnJLU0hKdVRUNW9wOHNBUUhRZkRza3o1Sk9sdlU3cWdla2tLRVd0MERGLUNyZHMxSUhFbjRTak03TVhjMGgyYW41ZWctZ2xYN1p3YlVjc3JDYjBobm5yTHVrdkhpc3lvV2xPbGp1UWdtaXlVd09hY2c?oc=5",
+      "snippet": "Semaglutide vs. Tirzepatide vs. Orforglipron for Weight Loss&nbsp;&nbsp;US News Health",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
       "title": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge - KFF",
       "source": "KFF",
       "date": "Mon, 11 May 2026 07:00:00 GMT",
@@ -149,20 +181,20 @@
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
+      "title": "What the gut says about tirzepatide and semaglutide - Asia Research News |",
+      "source": "Asia Research News |",
+      "date": "Tue, 01 Dec 2026 05:03:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGoxb1dlSU9hNFFvSi1iZVR5cFpuaEd0Vkw5RHpnVE5ZRzFJUTAwajV4R0N6YzZFYVc4XzFlYWl6bWRpTVBnQzZFYlU2ZDU0MnRNVWdNTzRldE5Zc0k3OEw0OGJuejN3R0FFX2duWHNLV1lfbHBvNVBxcFpwaUtjUVpuNkEyWEROR3UwTl8wNE1GQQ?oc=5",
+      "snippet": "What the gut says about tirzepatide and semaglutide&nbsp;&nbsp;Asia Research News |",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
       "title": "What can GLP-1s do beside treat diabetes and obesity? - Labiotech.eu",
       "source": "Labiotech.eu",
       "date": "Mon, 21 Sep 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3TkRQZ0xjUDVuSS1JbWVHZkNqT2dGdXRkOUh3YnNlUzJqU3IyUERTem9jSjhmQ2hKNmRMZ3NUSGo3em9HdXRnaEZDOXhCLXhsUGRyQnM4M1pxTDhsOUp3b0dkeUVUUzA?oc=5",
       "snippet": "What can GLP-1s do beside treat diabetes and obesity?&nbsp;&nbsp;Labiotech.eu",
       "matched_query": "GLP-1 obesity diabetes new indication"
-    },
-    {
-      "title": "礼来 vs 罗氏：GLP-1战略的错失与逆袭 - 中国医药创新促进会",
-      "source": "中国医药创新促进会",
-      "date": "Sat, 18 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93Yl9na0xWSTJCMjBSVnlITlNPMWw2MUNzOFZuSDZwV0dEMzJqT25uXzNIZWJOc3JQeHdma2EyektDQl9reW1GNHRVcE91eFU3LXZGSEx4MjAwdm83UVNMWXN1RlVjS190cUpnWVBZeHNUdjRYWDN2OTR3?oc=5",
-      "snippet": "礼来 vs 罗氏：GLP-1战略的错失与逆袭&nbsp;&nbsp;中国医药创新促进会",
-      "matched_query": "GLP-1 多肽药物 审批"
     }
   ]
 }
