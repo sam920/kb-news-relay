@@ -2,14 +2,14 @@
   "date": "2026-12-09",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 92,
+  "total_raw": 88,
   "items": [
     {
-      "title": "Pioneering mRNA technology - Moderna",
-      "source": "Moderna",
-      "date": "Sun, 06 Dec 2026 03:31:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZXcybmNfSUlLRFlPMGZSc3NsemtPZVA1eGxVZTBvRWRtMjF5UUhoLW43MlNWQ0QxOWZzcjdSazk0UC1EZkJtVjdPdkN0cXFwQ05mTTA3bHU1RzI0d0JmRFk2RHczMUEwQ3paNG1MdndPbU0?oc=5",
-      "snippet": "Pioneering mRNA technology&nbsp;&nbsp;Moderna",
+      "title": "FDA withdraws publication of COVID, shingles vaccine research findings - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Sun, 06 Dec 2026 23:50:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1luU2MyUEU1d2VpSnlVOTZRQnhDMWFja0Y0NF9VRFdlYndqWXFIYzQ2QUdYUWNXdzlwQm11XzhLX0oxOFlXQnNrSVMtdGVHTTd1dFJXaXZnYVk2NTc4czc5ZklLNjlOb2psUmtHQzFLUFBfS2JoemxRN245ak4ySzZzbjdkVlpBLVJwUU9GaFktR3ZmbFd1V0tUTG5FbXJ1M3RROWk1Y29QMVl6ZUlV0gG0AUFVX3lxTE40TlpfeHNocXlRYXBEX3l4WHpUc0JNdFF6Yzdod2pCMmhSMFBPcU9rbkNQYUxhN1h3UlVFbWZiMENLaV9TR2RPalNndzhFSnh4THNuUU83d3dIZDFGT2pBcFVkbTlUTDRJLXlpbF9PYndXUTlMZUt6VXlwb050WjZ4TUZGb0hIdGc4MlRHM2NrUU1aSDZwRk5QLXBIb0ZRLTJuNmRtV3BNUjRBQ3pnM3E4RFAwLQ?oc=5",
+      "snippet": "FDA withdraws publication of COVID, shingles vaccine research findings&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
@@ -19,6 +19,14 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
       "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
       "matched_query": "mRNA vaccine new development"
+    },
+    {
+      "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
+      "source": "Genetic Engineering and Biotechnology News",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
+      "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
@@ -61,36 +69,12 @@
       "matched_query": "vaccine patent expiration"
     },
     {
-      "title": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmEzMWdoSUpyS01henNtSWZfSG5VeVdaaXQtZ1VlMU1oSjhlQUlTSktIT25tWmlpQVlGWTF2QzdOQ3htSFpXbEZTRmRLU3AydE9qZFpmXzZKZlJzWGdTWkQ3UWwxMU9zRjBKcVJfUGhRR3p0VlczQWpPUGU5UGdIN2ZoTHlVd2VQS3dEdWo4SzdzMTRma1pBTg?oc=5",
-      "snippet": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
-    },
-    {
       "title": "The mRNA wars are escalating with new claims from Arbutus - JUVE Patent",
       "source": "JUVE Patent",
       "date": "Tue, 18 Aug 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1lkODdtbDJyOFlHcGhCaTlBMkZ6dWpZWXFWZzV6bEpPem9ZM1hBSzFucDdfcVFEa1RVdnBhZS1qN3dmdFNXWl9vMklWWjFpQmthMTY3WG1QeHlUeFVjM1pHdlRfMjkyNkxJZ1FkY3ozQTRxamR2cDFXY3p5ZG54ZGwyVktrWlN2aUkzUXdZWEd3WEtMUUpZ?oc=5",
       "snippet": "The mRNA wars are escalating with new claims from Arbutus&nbsp;&nbsp;JUVE Patent",
-      "matched_query": "Pfizer BioNTech LNP patent litigation 2026"
-    },
-    {
-      "title": "Moderna, Merck vaccine cuts recurrence and spread of melanoma, raising new treatment hope - Reuters",
-      "source": "Reuters",
-      "date": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV1VaQ05TQmRfMmJzTUkwU2puSHBUcE9FdzY2OW5SaXVFc2FpR25rclJEY1NHS1lrYWdaWE5OUVdhZ2VfTGVHak45akZnYm0wbEZVdXpOYjJEYkpVc3VXaDRrQnZBMDlJbWJLZUY2M2dFc0lycDc1LUtiSmxEWnlsVThSY1RRRG5WM050bEZLR1puWlhDMGlJczRZM0tXb2lHYzlSSmxTRFlQdm52THFDbG1zZlBWLUNUZG9qVjFoQlI?oc=5",
-      "snippet": "Moderna, Merck vaccine cuts recurrence and spread of melanoma, raising new treatment hope&nbsp;&nbsp;Reuters",
-      "matched_query": "vaccine adjuvant China patent authorization"
-    },
-    {
-      "title": "mRNA Therapeutics Market Size to Hit USD 83.49 Billion by 2035 - BioSpace",
-      "source": "BioSpace",
-      "date": "Tue, 28 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkh1OUZybE9pRlZnZ0pQejIyTGJqcHB3V2tYNDNpX1VRWjh3bDBYUnF5a3VTREpHY3RWN0ltWVlKTlJuaFlGdlVLNnFjR2lEQXFxd3NYQTBNdXRoWGFZQmtKTVVobzFSZ2NGeUVGSVJZZU9YZElvT1FObGJTTzZ0WkJtQVZHa0duakV2TDlGcFdZTmR5Nk5XbVZzV3lxQUk0dmY1UQ?oc=5",
-      "snippet": "mRNA Therapeutics Market Size to Hit USD 83.49 Billion by 2035&nbsp;&nbsp;BioSpace",
-      "matched_query": "mRNA vaccine market size forecast 2026"
+      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     },
     {
       "title": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership - AllSci",
@@ -149,19 +133,19 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务 - 证券时报网",
-      "source": "证券时报网",
-      "date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GeU5LYUl0WWFSb2FLNl9LS2szaHVNalotMVdILW9zbjlWdnVvellxc2NQMlRSX0RXNXdzNDJweEpiNkNDQTVITzA0a0UyMmFLSUt3a0hNVlEzbzl2?oc=5",
-      "snippet": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务&nbsp;&nbsp;证券时报网",
+      "title": "2026年肿瘤疫苗行业调研报告：从实验室到商业化：mRNA肿瘤疫苗迈出最关键一步 - 财富号",
+      "source": "财富号",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdVRoXzRkZENPVzZDVDljQXctSkttNTZWc2ZhVHd2OGtYWG9iYVU5bEJMZVJYOTNmc2NRTzk3Skc3T0JJY0xEcWZSOTJRU1FzZE5tYU0ycnhZWDFhWTRxQzBlSVU1ekhWUEJjUTlkOVE1V0xWcDJNT3JnaVRMZ214OTljM202NXdLNzVYdEpBNUR3bkY5aVpXU2tUWEdaYU5Yd185UEd1ak1kZ2M1eEFQRXktLTBpSzZWY0d2V05TbWFlT2p0YkNzVWUzbEdjb2FZUW5SbERWcnhTVnlWcVM3aFJ5eWdLZjJ0YndSek5NMjdlYTdkU1hob2xic05lbk0?oc=5",
+      "snippet": "2026年肿瘤疫苗行业调研报告：从实验室到商业化：mRNA肿瘤疫苗迈出最关键一步&nbsp;&nbsp;财富号",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
-      "title": "FDA withdraws publication of COVID, shingles vaccine research findings - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Sun, 06 Dec 2026 23:50:33 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc1luU2MyUEU1d2VpSnlVOTZRQnhDMWFja0Y0NF9VRFdlYndqWXFIYzQ2QUdYUWNXdzlwQm11XzhLX0oxOFlXQnNrSVMtdGVHTTd1dFJXaXZnYVk2NTc4czc5ZklLNjlOb2psUmtHQzFLUFBfS2JoemxRN245ak4ySzZzbjdkVlpBLVJwUU9GaFktR3ZmbFd1V0tUTG5FbXJ1M3RROWk1Y29QMVl6ZUlV0gG0AUFVX3lxTE40TlpfeHNocXlRYXBEX3l4WHpUc0JNdFF6Yzdod2pCMmhSMFBPcU9rbkNQYUxhN1h3UlVFbWZiMENLaV9TR2RPalNndzhFSnh4THNuUU83d3dIZDFGT2pBcFVkbTlUTDRJLXlpbF9PYndXUTlMZUt6VXlwb050WjZ4TUZGb0hIdGc4MlRHM2NrUU1aSDZwRk5QLXBIb0ZRLTJuNmRtV3BNUjRBQ3pnM3E4RFAwLQ?oc=5",
-      "snippet": "FDA withdraws publication of COVID, shingles vaccine research findings&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "title": "Clinical trials: New mRNA cancer vaccine plus Keytruda sharply improves melanoma survival - UCHealth",
+      "source": "UCHealth",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2xFZE9EdnhQZmh3VThOUzVpZlBDeENfZktVX2ZIYjJhYzg4RDU4Ym8xckxuMm56MmhFc2xoQnhaNnVKU0NXNUxXb19SQTk1b18zQTZkaWhhdkdKcktoZldPN3A5WVo0ampTNnJkZFI2UFNiSV9xVC00SkZsTzNYS1VkcW9FcDRJWEpuRW9kUm5UQkhoWi1JdWVQXzhNWEVUM2c?oc=5",
+      "snippet": "Clinical trials: New mRNA cancer vaccine plus Keytruda sharply improves melanoma survival&nbsp;&nbsp;UCHealth",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
@@ -171,6 +155,14 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDJ0TV9LRU0xQ0xxVFVsTEtsMmM0b3IwVGFFRzMxT1R0UE1kT0xpZV9BNnhURkpUUUtRS21uRFdpd1BJeVZqdkdxZ2dyT0k3X1BGaFEwSUh6cmZtR1pCNnc2QnMxUUs5eGw0dnlSeWtWdk9JV2R1TDR6R2dlUjlKeFo5UkswOTIxWS1NaVUxSWIwZw?oc=5",
       "snippet": "How the mRNA Flu Vaccine Compares to Traditional Shots&nbsp;&nbsp;Johns Hopkins Bloomberg School of Public Health",
       "matched_query": "mRNA vaccine new development"
+    },
+    {
+      "title": "Vaccine Company to be acquired by Lilly to advance best-in-class vaccine candidates for Epstein-Barr Virus and other infectious diseases - PR Newswire",
+      "source": "PR Newswire",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeld0eGtHRTQzV05RSE1iLUJRc0JENElMWUFQY3MxSVEwUkY4WlRKZVBIRmJ6QjRiYnhpXzRUMzNhc0VRcnRKYUc3LUFtZ2dhdXMyRWhlSXFkN21kYXpseDdiN2o0S3pCVXFMVmpzcDRIVkoxWndLY2diWnR6d180bHo0dGV4NFZwdEktLTZwNGthc0dTcmJBaHFMZ0huUm40Z2RfZTJIdC1ra3laN2U3RlVlNktwcHV4QVZ0WDBfWkdLc2picGpuTnVFaFAyWTlLUjhtZUt3M25IeE5wQ3h1bXZueWpaUVFhRjVvTDNMaTRuZHJHTTZRR3VWTmhFUnhRbzMyVXdsamVvdkZTdHNsLUhBV0I2aHpPRGxtQQ?oc=5",
+      "snippet": "Vaccine Company to be acquired by Lilly to advance best-in-class vaccine candidates for Epstein-Barr Virus and other infectious diseases&nbsp;&nbsp;PR Newswire",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbloyWE8tV05QcU05cW1ueVJoYnBxYU8ta0lFbDNEUlZZN29fOUprdDNzRTlaaDdCU2IyT2ROUEFqVWJqUjRoMHhxOEljSWZadEZWdE5kUGZUWklCdE9KZG9kMUN3MTJKbmJnTDBCQWE2X0c2X3NuZFJERFNET0J1S3N2NGxuTWlLUFBwNEFGQXZTLVU?oc=5",
       "snippet": "Sanofi joins the mRNA vaccine patent wars&nbsp;&nbsp;European Biotechnology Magazine",
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
+    },
+    {
+      "title": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access - GenomeWeb",
+      "source": "GenomeWeb",
+      "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9ucTVIZnp4RHBINmNNUDQtd0N2SC1rNk9SaU9BN0Q4cU9XSU1WeU1ZN1JhdTdqSm5SclcyWTF2dzVmOVdjc0JSUlliUUhhRUU4LU1lV0VVN0dra1NvazVGQmdHd1VOLXkybWpLajd2c3BDOGtlM0hrY3hZNzhjaUhyZFYwTVd5dFN0U1d2UGRveXdZZmc?oc=5",
+      "snippet": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access&nbsp;&nbsp;GenomeWeb",
+      "matched_query": "vaccine adjuvant patent"
     }
   ]
 }
