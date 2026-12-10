@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 90,
+  "total_raw": 95,
   "items": [
     {
       "title": "The Greek behind the effort for a leukemia vaccine - eKathimerini.com",
@@ -53,11 +53,11 @@
       "matched_query": "vaccine adjuvant patent"
     },
     {
-      "title": "BioNTech Files Suit Against Moderna for Patent Infringement - PharmExec.com",
-      "source": "PharmExec.com",
-      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0NLZldENGl1UkFfcEVJdGNfcVlKbnA0MVZ0SGxEMTNKSVhZcjVNZzI2c0Y2UDMyTDJ2Z1BVMFYzY2E2RFNVNUNoRkRGcThUTTlZUUExQnhHVjIxTlR3bm5STDZXUjI5N0V6TW9yTnhGalh0R0FVVVJoN3VjQTYtT0dXTjJkNWxaSUJoaS1Zcw?oc=5",
-      "snippet": "BioNTech Files Suit Against Moderna for Patent Infringement&nbsp;&nbsp;PharmExec.com",
+      "title": "CureVac sues Moderna for patent infringement over COVID-19 vaccines - Reuters",
+      "source": "Reuters",
+      "date": "Fri, 24 Apr 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVXo1ZWNwR3hBbTM4X0tLVTM0bG5wSFZVc0trSnBuMmZUbFZHYXNqQUI1TlJJYklOYzVOQnpyYWVybEREM0RRYm13YTI0QXBhUW9uN0hIcmlsYWo2RTVYZnlhNUhLUERPb205eUhsYnRxclZEd1pGRnVleTAtNXhnajYzSE5MeThOSjlpYWs5eGxJVGtjMFlHMFk4LUgwVkVFaUNRb3d0WDM4ZGtOX3A0clQ4bDNTdVk?oc=5",
+      "snippet": "CureVac sues Moderna for patent infringement over COVID-19 vaccines&nbsp;&nbsp;Reuters",
       "matched_query": "vaccine patent infringement lawsuit"
     },
     {
@@ -99,6 +99,14 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25CeEE3NGNkMkY3dVBzdVM5SWQ0WXBuem5wejJ5SEtwLWFpTlV1bHI0NWRveUlteTdMQ0doS0lBR2t5NlYwUU9TTE4zbUpxcmdKd3IyU2dES1MtYzNyUXBmOEI4T0E4d0RkR0lFN0N2UnlxbTZGMlN1eVlrcGNMUGt1Uy0xOVFPLUhPcDV4YXZKRGV0c2FIUlFWM3VjY0k?oc=5",
       "snippet": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership&nbsp;&nbsp;AllSci",
       "matched_query": "self-amplifying mRNA vaccine approval"
+    },
+    {
+      "title": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 06 Mar 2026 12:45:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2FwNU12aUI1RjhYeDRiTmZZSDBLamZIOEgwWDBONFgtbUJxdUZLM255aW9NQWkwTV9ScmxUdEhLV09MQi1UVUg0Nnpmb2pKRGVBYjJBd1U0eWdmYTI4X3lrcEkySklJOFo2cl9fVDhaRzBkYkZpOWJwUmk2WlFkTVJmR201TkJRa19FT3VuQjZKdw?oc=5",
+      "snippet": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases&nbsp;&nbsp;Frontiers",
+      "matched_query": "circular RNA vaccine therapeutic"
     },
     {
       "title": "双鹭药业：公司长效GLP-1处于审评审批阶段 - 大河财立方",
@@ -187,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
       "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3V2clF1LUloc1lzRUR2NTJxVFdPOXluTnlQSUI3MjlVVzkzUk9ndkw5WExtZVJUeFg2TktINGV2dnJybTUxNENfaHUwQ0tEVHVaXzFTY3VCYTlabGRhWE5nODlZenZkeWNndnVzZ2Fzd2tmVWRRaEQ1LXBsZS1GTXQ0NGN5ZXJaQlZuRVRiaHk3czgzOUp4ckctMVdndnBtRmdXYXJiZFhERjg?oc=5",
-      "snippet": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
