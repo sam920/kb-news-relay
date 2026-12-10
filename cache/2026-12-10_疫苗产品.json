@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 95,
+  "total_raw": 90,
   "items": [
     {
       "title": "The Greek behind the effort for a leukemia vaccine - eKathimerini.com",
@@ -101,14 +101,6 @@
       "matched_query": "self-amplifying mRNA vaccine approval"
     },
     {
-      "title": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 06 Mar 2026 12:45:24 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2FwNU12aUI1RjhYeDRiTmZZSDBLamZIOEgwWDBONFgtbUJxdUZLM255aW9NQWkwTV9ScmxUdEhLV09MQi1UVUg0Nnpmb2pKRGVBYjJBd1U0eWdmYTI4X3lrcEkySklJOFo2cl9fVDhaRzBkYkZpOWJwUmk2WlFkTVJmR201TkJRa19FT3VuQjZKdw?oc=5",
-      "snippet": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases&nbsp;&nbsp;Frontiers",
-      "matched_query": "circular RNA vaccine therapeutic"
-    },
-    {
       "title": "双鹭药业：公司长效GLP-1处于审评审批阶段 - 大河财立方",
       "source": "大河财立方",
       "date": "Tue, 08 Dec 2026 03:50:35 GMT",
@@ -133,11 +125,11 @@
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
-      "title": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床 - www.caiwennews.com",
-      "source": "www.caiwennews.com",
-      "date": "Tue, 08 Dec 2026 07:15:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PWERyM3JwaldHRklUcXlMUjFuVjkycUlaMU00Z3lWV3Q3bVJTR20xSjdoUFBKdHdxdU1WaXViNFdJZHlzOFJzMkZ3QWRhMk03RU9yaWRFSy1Yc1FE?oc=5",
-      "snippet": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床&nbsp;&nbsp;www.caiwennews.com",
+      "title": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床 - SmartHey",
+      "source": "SmartHey",
+      "date": "Tue, 08 Dec 2026 07:14:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYnEwQWtsdzZDWTdiMENUX3ZLQmpLUzJEdzZXaUZwWXlqdDE4b3pvRVlpalNPdUZ2Z3JuMGJSOUpEa01fMktZSmVMSFUwUFhaLUlQV2tpUzhIV2lFT3c?oc=5",
+      "snippet": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床&nbsp;&nbsp;SmartHey",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
       "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+    },
+    {
+      "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
+      "source": "Fierce Pharma",
+      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3V2clF1LUloc1lzRUR2NTJxVFdPOXluTnlQSUI3MjlVVzkzUk9ndkw5WExtZVJUeFg2TktINGV2dnJybTUxNENfaHUwQ0tEVHVaXzFTY3VCYTlabGRhWE5nODlZenZkeWNndnVzZ2Fzd2tmVWRRaEQ1LXBsZS1GTXQ0NGN5ZXJaQlZuRVRiaHk3czgzOUp4ckctMVdndnBtRmdXYXJiZFhERjg?oc=5",
+      "snippet": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas&nbsp;&nbsp;Fierce Pharma",
+      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
