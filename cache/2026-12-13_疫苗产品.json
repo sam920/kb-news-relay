@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 96,
+  "total_raw": 94,
   "items": [
     {
       "title": "FDA approves Moderna's mRNA seasonal flu vaccine - ABC News - Breaking News, Latest News and Videos",
@@ -77,20 +77,12 @@
       "matched_query": "vaccine patent expiration"
     },
     {
-      "title": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmEzMWdoSUpyS01henNtSWZfSG5VeVdaaXQtZ1VlMU1oSjhlQUlTSktIT25tWmlpQVlGWTF2QzdOQ3htSFpXbEZTRmRLU3AydE9qZFpmXzZKZlJzWGdTWkQ3UWwxMU9zRjBKcVJfUGhRR3p0VlczQWpPUGU5UGdIN2ZoTHlVd2VQS3dEdWo4SzdzMTRma1pBTg?oc=5",
-      "snippet": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
-    },
-    {
       "title": "The mRNA wars are escalating with new claims from Arbutus - JUVE Patent",
       "source": "JUVE Patent",
       "date": "Tue, 18 Aug 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1lkODdtbDJyOFlHcGhCaTlBMkZ6dWpZWXFWZzV6bEpPem9ZM1hBSzFucDdfcVFEa1RVdnBhZS1qN3dmdFNXWl9vMklWWjFpQmthMTY3WG1QeHlUeFVjM1pHdlRfMjkyNkxJZ1FkY3ozQTRxamR2cDFXY3p5ZG54ZGwyVktrWlN2aUkzUXdZWEd3WEtMUUpZ?oc=5",
       "snippet": "The mRNA wars are escalating with new claims from Arbutus&nbsp;&nbsp;JUVE Patent",
-      "matched_query": "Pfizer BioNTech LNP patent litigation 2026"
+      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     },
     {
       "title": "Moderna, Merck vaccine cuts recurrence and spread of melanoma, raising new treatment hope - Reuters",
@@ -165,11 +157,11 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "修饰核苷酸类似物市场展望2035：mRNA疗法推动14%–18%复合增长 - 新闻和统计 - IndexBox",
-      "source": "IndexBox",
-      "date": "Sat, 12 Dec 2026 11:41:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1d4ekU3bVNWbTdweXU1X2RZd1J1LUhOdTBRS2s3a29JeHRUZWhRcjIyZEdHODZybWx2RVlOZ1dZdGx6bkdnSmZzUmtpQlFKQ05obHNIb3QyNTJnWFdDVzV1SmhWQlZhdm9oV1lJTzdqY2dMd1RkQXBBX1pJUlFxcjRTRjVkVUtQdzM3djVLSnVheHc4UjlZem1OVmFiR1VIVUs3Y1J1MFNMTmR0X0VtRVF6U1FKdEtvZXUtaWJodll5RDlwMW5ubFAzZmY?oc=5",
-      "snippet": "修饰核苷酸类似物市场展望2035：mRNA疗法推动14%–18%复合增长 - 新闻和统计&nbsp;&nbsp;IndexBox",
+      "title": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务 - 证券时报",
+      "source": "证券时报",
+      "date": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GeU5LYUl0WWFSb2FLNl9LS2szaHVNalotMVdILW9zbjlWdnVvellxc2NQMlRSX0RXNXdzNDJweEpiNkNDQTVITzA0a0UyMmFLSUt3a0hNVlEzbzl2?oc=5",
+      "snippet": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务&nbsp;&nbsp;证券时报",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
       "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
       "matched_query": "VLP vaccine pipeline"
+    },
+    {
+      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
+      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
+      "matched_query": "vaccine adjuvant novel adjuvant system"
     }
   ]
 }
