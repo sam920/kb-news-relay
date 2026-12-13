@@ -2,12 +2,12 @@
   "date": "2026-12-13",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 94,
+  "total_raw": 92,
   "items": [
     {
       "title": "FDA approves Moderna's mRNA seasonal flu vaccine - ABC News - Breaking News, Latest News and Videos",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Fri, 11 Dec 2026 00:01:49 GMT",
+      "date": "Fri, 11 Dec 2026 09:16:37 GMT",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
       "snippet": "FDA approves Moderna's mRNA seasonal flu vaccine&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
       "matched_query": "vaccine FDA approval clinical trial"
@@ -35,14 +35,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRFNMTVVxRmxnNmlaMndSR0lIWGsyWkVLd0xLMWI4QUdFRmI1OXFFd2E4Z3hLM1psc19VOG5LNUZianFTdHc3YTVDczRvaTgzLWZuMnJYNng1U3RiR0I0?oc=5",
       "snippet": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles&nbsp;&nbsp;Nature",
       "matched_query": "vaccine adjuvant novel adjuvant system"
-    },
-    {
-      "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
-      "source": "Nature",
-      "date": "Wed, 19 Jul 2023 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
-      "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
-      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
     },
     {
       "title": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit - Life Sciences IP Review",
@@ -125,11 +117,11 @@
       "matched_query": "疫苗 审批 临床试验 2026"
     },
     {
-      "title": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道 - 摩熵医药",
-      "source": "摩熵医药",
-      "date": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EcHZtOHgyN0hnWXl1ams0eG91NEVCTk05c3UyN0JGVDM2VEFMY09CbnpPcWNvcW5adTJEVWNoRHkySjRTN0hZcnhacUpfSlVqNG92YUp5cG53QQ?oc=5",
-      "snippet": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道&nbsp;&nbsp;摩熵医药",
+      "title": "从\"首个获批\"到\"持续输出\"沃森冻干带状疱疹病毒mRNA疫苗正式启动I期临床试验 - 京报网",
+      "source": "京报网",
+      "date": "Sat, 17 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvelNxbko4Y2tzOGtOQnV2bUczTERnM0RkYW1VaHFpTlIzLUNZWk53ZDd3TTRKSUk4My1CU19DZUFvWXZTcjZiQWVoU0hORGtpS0JTZlNOMUJzYUE1NWc?oc=5",
+      "snippet": "从\"首个获批\"到\"持续输出\"沃森冻干带状疱疹病毒mRNA疫苗正式启动I期临床试验&nbsp;&nbsp;京报网",
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
@@ -157,19 +149,19 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务 - 证券时报",
-      "source": "证券时报",
-      "date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GeU5LYUl0WWFSb2FLNl9LS2szaHVNalotMVdILW9zbjlWdnVvellxc2NQMlRSX0RXNXdzNDJweEpiNkNDQTVITzA0a0UyMmFLSUt3a0hNVlEzbzl2?oc=5",
-      "snippet": "mRNA癌症疫苗取得突破，龙头大涨！这些A股公司已布局相关业务&nbsp;&nbsp;证券时报",
+      "title": "疫苗市场规模、份额|全球增长报告 [2034] - Fortune Business Insights",
+      "source": "Fortune Business Insights",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRjNiRi1Ia3hJN19yT2J0SlFiUXoxbF8ySklMeVBWazVtUFFodkFCd1AtWFdXWXJ5eWk3VWhCcUxDZTJWLWJSb1BmU0dSNTNKa3poUDNYRnc4NmpYX214ek0zRFA3RC10M0xvY0NhM3lZMkU5LUdEWVdjTUtsYnYyRGdHdlIzcTEtUHc?oc=5",
+      "snippet": "疫苗市场规模、份额|全球增长报告 [2034]&nbsp;&nbsp;Fortune Business Insights",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
-      "title": "CSPC Pharmaceutical's Mpox mRNA Vaccine SYS6037 Wins Chinese Clinical Trial Approval, After FDA Clearance in August - BigGo Finance",
-      "source": "BigGo Finance",
-      "date": "Fri, 11 Dec 2026 10:25:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USm1OSmNWaUxPcUFMbDlXS3VybVRmeUw3al9kX21qQUJBM3E0NjVXWnhYRU1oNTMwZUY3aU1hWUZCdDlSV3MzQ0tfVEM0LVRjdG5qUXBTYzNmcXBERU96bTQ5STNSUG1JVDMtUlFQOUJWRE44Smc?oc=5",
-      "snippet": "CSPC Pharmaceutical's Mpox mRNA Vaccine SYS6037 Wins Chinese Clinical Trial Approval, After FDA Clearance in August&nbsp;&nbsp;BigGo Finance",
+      "title": "Promising New Results for Melanoma mRNA Vaccine - Memorial Sloan Kettering Cancer Center",
+      "source": "Memorial Sloan Kettering Cancer Center",
+      "date": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VeFl0WkcxeU52dVMwTU1KZmVxbzZGMkJzX2ZLc3laZG0zVEphOVVjVW1qYmpXSV9BYXA3S0pNZXFpcVZTX2JLaDh2M1VWVXYzUzJNS3haa09oWDBOVU9mQ2FuYU9QVjJKWGVDdWNUb1ZuZ3k1enEzVXR3?oc=5",
+      "snippet": "Promising New Results for Melanoma mRNA Vaccine&nbsp;&nbsp;Memorial Sloan Kettering Cancer Center",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
       "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
       "matched_query": "vaccine adjuvant novel adjuvant system"
+    },
+    {
+      "title": "What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2VCRkFvXzhPWEVMeDZhSnRLRkJqVmplcUdFT3Y5TzlyWTQwYldfZXpNOW01RFZ2WHdJTHRsby13akxha3JEQml0R01TbmpQeW1xY1A0ZEJuaVZmc3pGSXpaVUU3dEptR2NPYXNmNUtjTE0zMEY4N0RPV2VjaS1DVXVCd1dlMmphRHUwaGF1NDNJTGpIbTZrdw?oc=5",
+      "snippet": "What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits?&nbsp;&nbsp;Yahoo Finance",
+      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
