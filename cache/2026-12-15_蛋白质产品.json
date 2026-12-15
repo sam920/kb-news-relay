@@ -2,16 +2,8 @@
   "date": "2026-12-15",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 75,
   "items": [
-    {
-      "title": "FDA Approves Khondaya for Sjögren's Disease - PharmExec.com",
-      "source": "PharmExec.com",
-      "date": "Tue, 15 Dec 2026 14:46:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdTF1QUQ1b2FkYy1ldFgxLXJxNHF4RHo3VlNNcXZFWTFTZTFrNFQ3cXlDU01oXzBJM2pjUVpDLVJlYjk4VDV5amJodWczMDJfUDF1UFZNZnFxdHZROVVqMkF3ZFRFVHVvTkVMNEg3Ulh3N0FnOUZN?oc=5",
-      "snippet": "FDA Approves Khondaya for Sjögren's Disease&nbsp;&nbsp;PharmExec.com",
-      "matched_query": "monoclonal antibody FDA approval"
-    },
     {
       "title": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial - University of Miami",
       "source": "University of Miami",
@@ -37,11 +29,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "Supreme Court: Biosimilar Applicants May Provide Commercial Marketing Notice Before FDA Approval - Legal 500",
-      "source": "Legal 500",
-      "date": "Tue, 15 Dec 2026 03:42:25 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWHlvMWpPUmEzSUcxdDY5OWY3M2haS04xcndCYUs1ODZUM1lfdmpwVmUtN2xfRnlqd3dIbUwxdnNTNURGZ2licEdJY2E2WE9yLV9UalZsUk9Db09iOHpMc1l4SDUzYWVtUllLcENVcUJRM3N2bUdCdlV0Ym1aSlFVZnV2aFMyU0kzU09xd3kyOFVSQnVhbXVYU05Ldk9qMnhPLUtkaU9ES2ZueVZweUd4VXFSd1MzUk5VZ1hycnE5NW1YZzhXam8yOTI3UEE5VnlBM2hDcXZtV1YwdVY1TkZwYnNRRVFmMTZfNy0yZzdIYmVoNmh2SlA0anVaQUJXZ3QyQzltbkl3TlBlWVZfWGJmSg?oc=5",
-      "snippet": "Supreme Court: Biosimilar Applicants May Provide Commercial Marketing Notice Before FDA Approval&nbsp;&nbsp;Legal 500",
+      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
+      "source": "Ophthalmology Times",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
       "matched_query": "biosimilar approval"
     },
     {
@@ -103,7 +95,7 @@
     {
       "title": "一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相 - 摩熵医药",
       "source": "摩熵医药",
-      "date": "Tue, 15 Dec 2026 02:53:58 GMT",
+      "date": "Tue, 15 Dec 2026 02:53:59 GMT",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfVldUVUpJVlRPdGNLYTVuMDEyNU5XNm11TTBqQVdzeWVTVVh6ZFN1emlSQzFCNjBCbjBTdWl6LUk5bExqbnJ2MUVqZ1VWckhQT2Vaa01aQ0N6UQ?oc=5",
       "snippet": "一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相&nbsp;&nbsp;摩熵医药",
       "matched_query": "抗体药物 审批 临床 2026"
@@ -133,14 +125,6 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults - Reuters",
-      "source": "Reuters",
-      "date": "Tue, 15 Dec 2026 13:43:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWJRcXNFcHFFRmRkdnZHQ2Q5dGJkVjU2VndiNFNMdGNyWHBSdmwyVzJPSXR6Q1R0QW1qSmRKbjVUXzBBM0Ywa2dobWo0TGxqVVlFRE9BMDhZM0NKSHh3ejJNVE94MTFxOUR4aFAtZ1NzdnpKNWhZUkdEdzRveFNQXzJRVl9TQzZCQ1AwTTk1b255M3VvNmFYUE1MVlFLVU9Jei0ydzE1bVF0bEJxWWhwN2lXU1pPYjFrNFpMQVpIRHZ5djRKTDhtaElaNzdJQQ?oc=5",
-      "snippet": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults&nbsp;&nbsp;Reuters",
-      "matched_query": "monoclonal antibody FDA approval"
-    },
-    {
       "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
       "source": "The ASCO Post",
       "date": "Mon, 14 Dec 2026 15:32:42 GMT",
@@ -165,11 +149,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
-      "source": "Ophthalmology Times",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
-      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
+      "title": "U.S. Senate Eliminates Separate Interchangeability Review for Biosimilars: Opportunity and Burden for Celltrion, Samsung Bioepis - BigGo Finance",
+      "source": "BigGo Finance",
+      "date": "Tue, 15 Dec 2026 06:05:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRE1SQlFqUlZKd1EyNGY1RVR3U0dWSkptRVRUQXpxQU5KYXF3VjVTUTFUWUFocmR4dXBRQ2RRanlkUWNZcWhZQzlBYUVuRmRzT2tBMkV1R2d1NkVodDNoSElaSk5nUlhJek1yV3VIUDV6UHNrSFE?oc=5",
+      "snippet": "U.S. Senate Eliminates Separate Interchangeability Review for Biosimilars: Opportunity and Burden for Celltrion, Samsung Bioepis&nbsp;&nbsp;BigGo Finance",
       "matched_query": "biosimilar approval"
     },
     {
@@ -195,6 +179,22 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZENJQUJRWmtPamhXNlJjMXl6TU5Da1dBZ3RsMlEzNDFyMWtMbVIzNEo1WTZva2NVcmpaNmtJckZhSWFnQk81Qi1UY1FOVVAwYzRqOGZGR2NRUkRkc3lrbWRGRjctem5XTzlMY1BXa1M4VllueDdvZkM2SHZvTGJnN202R3psbkhxWmhRZy1qdmhzLVlPM1JNUGJLWEhIbGZUeFBVb2wtLTNXM2VVSkgzY3pR?oc=5",
       "snippet": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer&nbsp;&nbsp;citybiz",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
+      "source": "IPWatchdog",
+      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
+      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
+      "matched_query": "antibody patent litigation"
+    },
+    {
+      "title": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch - NAVLIN DAILY",
+      "source": "NAVLIN DAILY",
+      "date": "Thu, 10 Dec 2026 19:35:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUNZVEdBT2FnX2FXZEdPak5YRVFjZHZMTm5WaVhjZzAwUlRWb2NhMjI4aTlZcWdxcHFqYlR6LVc1VGI2cTdpU1FITDJ1Vi0zX29pRGI5djc4c1kxTFM2ZHVYZ1ptdEdPTnB6dnpuNHc2bXBKQUJrVFFSeVFOYk5oMGM4NU9jLUt4cUJlMzd6Nk50eDRsb3p6TnIzTmItLVNCMHhlZENkWHlyZ3Frcndn?oc=5",
+      "snippet": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch&nbsp;&nbsp;NAVLIN DAILY",
+      "matched_query": "biosimilar patent settlement"
     }
   ]
 }
