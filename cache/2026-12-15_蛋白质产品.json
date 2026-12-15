@@ -2,8 +2,16 @@
   "date": "2026-12-15",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 75,
+  "total_raw": 80,
   "items": [
+    {
+      "title": "FDA Approves Ianalumab for Sjögren Disease - Medscape",
+      "source": "Medscape",
+      "date": "Tue, 15 Dec 2026 17:41:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGRfdjF3UVFac1psRDlEMXRNUmtSVFJ0Z2hkUEc1VDRVNFExWVpWOEdhZzR6aDJRSmFFLTJQRk9FUVB5Nng0RTlPS2lGWWVJWVRXZ2hLYjA5RERLR1ktT3kyVmFjX05Ic0V1VWhvTF9vWno2cXJ4RVIzY0s4MEVEUzRscTF2QmNFQURGT1RteWdJVUtoc3BWbQ?oc=5",
+      "snippet": "FDA Approves Ianalumab for Sjögren Disease&nbsp;&nbsp;Medscape",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
     {
       "title": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial - University of Miami",
       "source": "University of Miami",
@@ -21,27 +29,27 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
-      "source": "BioSpace",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
-      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
+      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
+      "source": "BioTechniques",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
+      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
-      "source": "Ophthalmology Times",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
-      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
+      "title": "U.S. House Passes Three Bills Aimed at Expanding Generic, Biosimilar Access - Drug Store News",
+      "source": "Drug Store News",
+      "date": "Tue, 15 Dec 2026 19:05:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamVuSE81ZWQ2MUhxNWFYN1pZN0VRaDJucnJuaXFUUGg0LVhDaTNqVHU0OFhha002ZmY3aC02OTdzS0NCdmt1d2FOdF9yWnowbmE2NVpzLVlwdFFNejh4Q2hxdEZjQjVYRmtVRzZmblZYS1EzX1RXWVhieWVCVWJlcFgxYWJjSGx2dEgwVy1VZFppZEZKSzg4R1VSRQ?oc=5",
+      "snippet": "U.S. House Passes Three Bills Aimed at Expanding Generic, Biosimilar Access&nbsp;&nbsp;Drug Store News",
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "FDA Expands Approval of GLP-1 Pill Foundayo (Orforglipron) to Include Type 2 Diabetes Treatment - Everyday Health",
-      "source": "Everyday Health",
-      "date": "Mon, 14 Dec 2026 22:05:11 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFNRUGF1S2hKWEtCZHFXTzNZS29BV19GamFQbGVXbzJ6V1JjNGZvOV9aT1RKOXFyV1duanA4ZTR0Z2NqNFNueXJtdG9HZFNldWl2QzJxVFJTSklRMlpfUVlLZjVIT3RQa3ZCcTE0UG1HRlpZbmlxNEpESVRxQ2NXdnR0cVJnVHVjZjYyLVZpT2FTQmh5TkF0Uw?oc=5",
-      "snippet": "FDA Expands Approval of GLP-1 Pill Foundayo (Orforglipron) to Include Type 2 Diabetes Treatment&nbsp;&nbsp;Everyday Health",
+      "title": "Type 2 Diabetes: FDA Approves Foundayo as Oral GLP-1 Treatment - Healthline",
+      "source": "Healthline",
+      "date": "Tue, 15 Dec 2026 19:48:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMGFXWmx2S2NkR25jT1N4VF9Ib0lzR0Nta1dDR25SUnZzZEc4R3l0OHV4RnoyVjhHcHRXQmlVeUpLZlY5ZmhOWTdyYnp4TF9FRXNZVW00WW1IcEFyYnJCd193dGljdk1SV2o3QjRueUltTEZWYVNUQ0x0QzRMdWNUMDBhVXVyem80MHdMMXJxSXNGNzQ?oc=5",
+      "snippet": "Type 2 Diabetes: FDA Approves Foundayo as Oral GLP-1 Treatment&nbsp;&nbsp;Healthline",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -53,11 +61,11 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Peptide Therapy for Prediabetes: What a New Trial Reveals - Diabetes In Control",
-      "source": "Diabetes In Control",
-      "date": "Thu, 10 Dec 2026 14:01:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yM1FLaUFVdDNHdEVlYlpkMDNqeFc2UjI3NGUtYzQ2T29Ha0pPbXRmUlJGQThRRjAwTFdMbDJyZ3lEUHlyNjFBb0tuYlc3UFc2cFRlenhSeHhWdGV0RUdIbVFrNnk0bTBFNUY1UkhzOG9zNlJm?oc=5",
-      "snippet": "Peptide Therapy for Prediabetes: What a New Trial Reveals&nbsp;&nbsp;Diabetes In Control",
+      "title": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer - citybiz",
+      "source": "citybiz",
+      "date": "Tue, 15 Dec 2026 13:12:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZENJQUJRWmtPamhXNlJjMXl6TU5Da1dBZ3RsMlEzNDFyMWtMbVIzNEo1WTZva2NVcmpaNmtJckZhSWFnQk81Qi1UY1FOVVAwYzRqOGZGR2NRUkRkc3lrbWRGRjctem5XTzlMY1BXa1M4VllueDdvZkM2SHZvTGJnN202R3psbkhxWmhRZy1qdmhzLVlPM1JNUGJLWEhIbGZUeFBVb2wtLTNXM2VVSkgzY3pR?oc=5",
+      "snippet": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer&nbsp;&nbsp;citybiz",
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
@@ -125,6 +133,14 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
+      "title": "FDA Approves Khondaya for Sjögren's Disease - PharmExec.com",
+      "source": "PharmExec.com",
+      "date": "Tue, 15 Dec 2026 14:46:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdTF1QUQ1b2FkYy1ldFgxLXJxNHF4RHo3VlNNcXZFWTFTZTFrNFQ3cXlDU01oXzBJM2pjUVpDLVJlYjk4VDV5amJodWczMDJfUDF1UFZNZnFxdHZROVVqMkF3ZFRFVHVvTkVMNEg3Ulh3N0FnOUZN?oc=5",
+      "snippet": "FDA Approves Khondaya for Sjögren's Disease&nbsp;&nbsp;PharmExec.com",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
+    {
       "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
       "source": "The ASCO Post",
       "date": "Mon, 14 Dec 2026 15:32:42 GMT",
@@ -141,27 +157,27 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "title": "Molecular engineering approaches to half-life extension of therapeutic biomolecules - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 20 Mar 2026 11:46:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxQNXlqY3h6RHdDRHhCWHdpZ1JhdjUwSV9YWk1fWXFaOTBkTVFrZEx1bGU1QnZ2T1N1SzF4d3BaM2RJZVdRV250VExqV3BJd095MTNVR25iSTlBQmJtTFJNbEJKOW9ET2Z6UFdDaHFLNEp0cVFPNlZnVDV6bV91d1R4bXZJZFBQR0dsTGVNVXd0UHZo?oc=5",
+      "snippet": "Molecular engineering approaches to half-life extension of therapeutic biomolecules&nbsp;&nbsp;Frontiers",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "U.S. Senate Eliminates Separate Interchangeability Review for Biosimilars: Opportunity and Burden for Celltrion, Samsung Bioepis - BigGo Finance",
-      "source": "BigGo Finance",
-      "date": "Tue, 15 Dec 2026 06:05:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRE1SQlFqUlZKd1EyNGY1RVR3U0dWSkptRVRUQXpxQU5KYXF3VjVTUTFUWUFocmR4dXBRQ2RRanlkUWNZcWhZQzlBYUVuRmRzT2tBMkV1R2d1NkVodDNoSElaSk5nUlhJek1yV3VIUDV6UHNrSFE?oc=5",
-      "snippet": "U.S. Senate Eliminates Separate Interchangeability Review for Biosimilars: Opportunity and Burden for Celltrion, Samsung Bioepis&nbsp;&nbsp;BigGo Finance",
+      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
+      "source": "Ophthalmology Times",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "Lilly’s GLP-1 pill wins another FDA approval - STAT",
-      "source": "STAT",
-      "date": "Mon, 14 Dec 2026 17:58:34 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVlBb1U5Rlk1OE44S1N0Y0piUDFaemVyeWdhMTBaR1JqOHltd0xQZFFtM2FLN1lJVkxQSlh5dHh5OUVlNW80cFhrNDlmZ0tSR1pvX0RqVlp1SkEzRW9WV2txNE81Q3VlRlRMZ0FKOHJYcGxUNktkNTF6cUJzY010Mkp2Z2g1V1UyTXNCaDdWNWtINTdtbnVjOUN6YzQ?oc=5",
-      "snippet": "Lilly’s GLP-1 pill wins another FDA approval&nbsp;&nbsp;STAT",
+      "title": "FDA Approves Oral GLP-1 Orforglipron for Adults With T2D - Drug Topics",
+      "source": "Drug Topics",
+      "date": "Mon, 14 Dec 2026 14:24:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc25ielZfcFpkc2J2dTctZEJjZlFraXZ6eU0zQm1NZUNhbENTbnFmSE1MaWplZHdpVE1PS1VqVVhvSXBhSWRjcjlLSDFjQ2h6Ql80YUVSbXY2a2tKWHBJcUhYSk1oVnhpdk1IdFR4clVHUzI2ZnV0Ump1UkQ1bm95aldFVzlUYnFmXzRxekVJU0dOZw?oc=5",
+      "snippet": "FDA Approves Oral GLP-1 Orforglipron for Adults With T2D&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -173,28 +189,12 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer - citybiz",
-      "source": "citybiz",
-      "date": "Tue, 15 Dec 2026 13:12:25 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZENJQUJRWmtPamhXNlJjMXl6TU5Da1dBZ3RsMlEzNDFyMWtMbVIzNEo1WTZva2NVcmpaNmtJckZhSWFnQk81Qi1UY1FOVVAwYzRqOGZGR2NRUkRkc3lrbWRGRjctem5XTzlMY1BXa1M4VllueDdvZkM2SHZvTGJnN202R3psbkhxWmhRZy1qdmhzLVlPM1JNUGJLWEhIbGZUeFBVb2wtLTNXM2VVSkgzY3pR?oc=5",
-      "snippet": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer&nbsp;&nbsp;citybiz",
+      "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development - Wiley Online Library",
+      "source": "Wiley Online Library",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMkdkTHFPd0J5TU91a250WXZ3VTFnZ05FTzRULXBIYkU3RzRkVXVCS0NGaGl0TGFKdFFlR3lhdDJsZmdNZDR0ZFpuM1lzd1k5NmxXa2Jva3pvVlFJT0JlcV9uTWgtaGY0V3c?oc=5",
+      "snippet": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development&nbsp;&nbsp;Wiley Online Library",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
-      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch - NAVLIN DAILY",
-      "source": "NAVLIN DAILY",
-      "date": "Thu, 10 Dec 2026 19:35:36 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUNZVEdBT2FnX2FXZEdPak5YRVFjZHZMTm5WaVhjZzAwUlRWb2NhMjI4aTlZcWdxcHFqYlR6LVc1VGI2cTdpU1FITDJ1Vi0zX29pRGI5djc4c1kxTFM2ZHVYZ1ptdEdPTnB6dnpuNHc2bXBKQUJrVFFSeVFOYk5oMGM4NU9jLUt4cUJlMzd6Nk50eDRsb3p6TnIzTmItLVNCMHhlZENkWHlyZ3Frcndn?oc=5",
-      "snippet": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch&nbsp;&nbsp;NAVLIN DAILY",
-      "matched_query": "biosimilar patent settlement"
     }
   ]
 }
