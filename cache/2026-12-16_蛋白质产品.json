@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 75,
+  "total_raw": 80,
   "items": [
     {
       "title": "FDA Approves Ianalumab for Sjögren Disease - Medscape",
@@ -13,11 +13,11 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial - University of Miami",
-      "source": "University of Miami",
-      "date": "Tue, 15 Dec 2026 13:32:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHE5d2l2VkF5RWRGZk9QSS10eG5WOEhqeGNjd1dyX0FFOVVZN3p0QWRnMFl3ZmxHRjFwMUN2eUZYd3RjbE83bFZWZlNocEFXTGFOZXBQS2xWejljRC1vdXZuMnRIUmk1VzYyZGQ1cV9tQkl0YldSLVR0VUhOLWtiTWQxNWlEWVdTM0JRLVV3cGZERDB0RzJv?oc=5",
-      "snippet": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial&nbsp;&nbsp;University of Miami",
+      "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
+      "source": "The ASCO Post",
+      "date": "Mon, 14 Dec 2026 15:32:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGpFcHdSMjBuRVA0WFhCMlE5MGNnQ0VrajFHOUVWUFJCbTRtYWVETHgzT1RtWUk1NjgzTkM2em1BaU9hR19xOXZOS2tQb2tJVFdEVjE5bEM3VjhXTG1KZ1JNTm9RYVlYbTFULXBiQVczdEJyUTBCQlNuUzVId0FxNloxVHFDRElkTXFxVEtTNHgtTTFBRDRPUkx2ZzY5VmktaVRMeWIwaDltSkQ2SjBKR3BRUS0?oc=5",
+      "snippet": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;The ASCO Post",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
@@ -29,11 +29,11 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
-      "source": "BioSpace",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
-      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
+      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
+      "source": "BioTechniques",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
+      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
@@ -67,6 +67,14 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
       "snippet": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know&nbsp;&nbsp;Medical Economics",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Protecting Antibody Innovations In Europe (Video) - Legal 500",
+      "source": "Legal 500",
+      "date": "Wed, 16 Dec 2026 08:23:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGZDOW91RXR1S2FadXdmbVhoNnlzY2VVR1JfQmJPNGtFNzh4dDZQU2VFN0JuVEFmenZfcXg1eEIwSi1BeFNyNFdEckpGcDhxMTZuWUo1UzZVVmVuZWk3WXgwVVZSbTVzMk4wR2RfNkRzaVdHdkhvakRZSENiUVk1dFpwZ0w5dUpzSGkzWkNjdkwzN3ozdmQ3VkJ0ZjlqV2lKM1FDN3BoNkZURmtZVWdYMExULW5ONmVsTEFFUVBB?oc=5",
+      "snippet": "Protecting Antibody Innovations In Europe (Video)&nbsp;&nbsp;Legal 500",
+      "matched_query": "antibody patent litigation"
     },
     {
       "title": "AMGEN SECURES PATHWAY FOR U.S. LAUNCH OF BIOSIMILAR TO OPDIVO® FOLLOWING SETTLEMENT AGREEMENT - Amgen",
@@ -133,11 +141,11 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
-      "source": "The ASCO Post",
-      "date": "Mon, 14 Dec 2026 15:32:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGpFcHdSMjBuRVA0WFhCMlE5MGNnQ0VrajFHOUVWUFJCbTRtYWVETHgzT1RtWUk1NjgzTkM2em1BaU9hR19xOXZOS2tQb2tJVFdEVjE5bEM3VjhXTG1KZ1JNTm9RYVlYbTFULXBiQVczdEJyUTBCQlNuUzVId0FxNloxVHFDRElkTXFxVEtTNHgtTTFBRDRPUkx2ZzY5VmktaVRMeWIwaDltSkQ2SjBKR3BRUS0?oc=5",
-      "snippet": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;The ASCO Post",
+      "title": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial - University of Miami",
+      "source": "University of Miami",
+      "date": "Tue, 15 Dec 2026 13:32:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHE5d2l2VkF5RWRGZk9QSS10eG5WOEhqeGNjd1dyX0FFOVVZN3p0QWRnMFl3ZmxHRjFwMUN2eUZYd3RjbE83bFZWZlNocEFXTGFOZXBQS2xWejljRC1vdXZuMnRIUmk1VzYyZGQ1cV9tQkl0YldSLVR0VUhOLWtiTWQxNWlEWVdTM0JRLVV3cGZERDB0RzJv?oc=5",
+      "snippet": "New Immunotherapy Slows Multiple Myeloma Progression in Phase 3 Trial&nbsp;&nbsp;University of Miami",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
@@ -149,11 +157,11 @@
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
+      "source": "BioSpace",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
+      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
@@ -187,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZENJQUJRWmtPamhXNlJjMXl6TU5Da1dBZ3RsMlEzNDFyMWtMbVIzNEo1WTZva2NVcmpaNmtJckZhSWFnQk81Qi1UY1FOVVAwYzRqOGZGR2NRUkRkc3lrbWRGRjctem5XTzlMY1BXa1M4VllueDdvZkM2SHZvTGJnN202R3psbkhxWmhRZy1qdmhzLVlPM1JNUGJLWEhIbGZUeFBVb2wtLTNXM2VVSkgzY3pR?oc=5",
       "snippet": "TwoStep Therapeutics Appoints Dr. Lauren Harshman as Chief Medical Officer&nbsp;&nbsp;citybiz",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch - NAVLIN DAILY",
-      "source": "NAVLIN DAILY",
-      "date": "Thu, 10 Dec 2026 19:35:36 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUNZVEdBT2FnX2FXZEdPak5YRVFjZHZMTm5WaVhjZzAwUlRWb2NhMjI4aTlZcWdxcHFqYlR6LVc1VGI2cTdpU1FITDJ1Vi0zX29pRGI5djc4c1kxTFM2ZHVYZ1ptdEdPTnB6dnpuNHc2bXBKQUJrVFFSeVFOYk5oMGM4NU9jLUt4cUJlMzd6Nk50eDRsb3p6TnIzTmItLVNCMHhlZENkWHlyZ3Frcndn?oc=5",
-      "snippet": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch&nbsp;&nbsp;NAVLIN DAILY",
-      "matched_query": "biosimilar patent settlement"
     }
   ]
 }
