@@ -2,8 +2,16 @@
   "date": "2026-12-17",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 45,
+  "total_raw": 65,
   "items": [
+    {
+      "title": "FDA Approves Ianalumab for Sjögren Disease - Medscape",
+      "source": "Medscape",
+      "date": "Tue, 15 Dec 2026 17:41:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGRfdjF3UVFac1psRDlEMXRNUmtSVFJ0Z2hkUEc1VDRVNFExWVpWOEdhZzR6aDJRSmFFLTJQRk9FUVB5Nng0RTlPS2lGWWVJWVRXZ2hLYjA5RERLR1ktT3kyVmFjX05Ic0V1VWhvTF9vWno2cXJ4RVIzY0s4MEVEUzRscTF2QmNFQURGT1RteWdJVUtoc3BWbQ?oc=5",
+      "snippet": "FDA Approves Ianalumab for Sjögren Disease&nbsp;&nbsp;Medscape",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
     {
       "title": "Single-Agent Bispecific Antibody for R/R Myeloma Improves PFS Versus Combination - MedPage Today",
       "source": "MedPage Today",
@@ -11,6 +19,14 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnWDhrUEMtMWJ4d2h0WkF5dWg5dWctVTNhZGJQTW4wZjdhUFBwSXgtY0JoZmc5UjluemxaRU5ZcDhVZHlOd3hiMGFqVVBiWlFiWDg3blRSS19QV01vTjctaWxjUVRNVG5vTXg4RS1idjZzVDQ?oc=5",
       "snippet": "Single-Agent Bispecific Antibody for R/R Myeloma Improves PFS Versus Combination&nbsp;&nbsp;MedPage Today",
       "matched_query": "bispecific antibody clinical trial"
+    },
+    {
+      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
+      "source": "BioTechniques",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
+      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "matched_query": "recombinant protein therapeutic approval"
     },
     {
       "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
@@ -45,11 +61,19 @@
       "matched_query": "antibody patent litigation"
     },
     {
-      "title": "The ADC patent cliff: a turning point for rare cancer treatment｜Beyond Biotech - finance.biggo.com",
-      "source": "finance.biggo.com",
-      "date": "Fri, 20 Nov 2026 10:13:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwNEtNVW1KT3drd3BWTmg1VE5jay1Hb3l1d093UmllN29MeTFCY0RnN0U0dUVSeW9HOWtrWTRVa0RFNmhmbkZxVFBqc0h6VDVRSUNaZnA4OEgxMTVhN0xV?oc=5",
-      "snippet": "The ADC patent cliff: a turning point for rare cancer treatment｜Beyond Biotech&nbsp;&nbsp;finance.biggo.com",
+      "title": "Is Amgen (AMGN) Fully Valued As Its OPDIVO Biosimilar Patent Settlement Clears The Way? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2VuX0N5VzA2cVpLbE5DUDZBVVlRMjNlWjlhaGxYMEs3U1VObmZ0ZWVDQmk0c1IyTC1aSnNibkh0ZUVHNnNqNGVjMzBzN3NYZ3NEV2ZfekFjTWxTNEdMREhMLTRBemROQ1BpWUFyRWFIQ3hNRlNObnVGUW1TWjZyRWVPQ1lYSWlLblBabVdEUVdsbUktUWc?oc=5",
+      "snippet": "Is Amgen (AMGN) Fully Valued As Its OPDIVO Biosimilar Patent Settlement Clears The Way?&nbsp;&nbsp;Yahoo Finance",
+      "matched_query": "biosimilar patent settlement"
+    },
+    {
+      "title": "Key Patent Considerations for Antibody Drug Conjugates (ADCs) - JD Supra",
+      "source": "JD Supra",
+      "date": "Wed, 09 Apr 2025 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVdYaUFzQVhUc0d2Z2I4Z3o3NXdRc2JmcDNnZk8wdGVKWUNQQkxWS3NYSFJSZmxRUDJTNTltY2FnMXN2TGIyN2RqU3Bka0d5NjhhNHdZMDhLZ0FRTnZ0NnF0elY4QWFxUlMzRi00ek9ZVFJEbklfeW1ZSkdfaWRUVVU4bXdkMEEy?oc=5",
+      "snippet": "Key Patent Considerations for Antibody Drug Conjugates (ADCs)&nbsp;&nbsp;JD Supra",
       "matched_query": "ADC patent dispute"
     },
     {
@@ -59,6 +83,14 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfVldUVUpJVlRPdGNLYTVuMDEyNU5XNm11TTBqQVdzeWVTVVh6ZFN1emlSQzFCNjBCbjBTdWl6LUk5bExqbnJ2MUVqZ1VWckhQT2Vaa01aQ0N6UQ?oc=5",
       "snippet": "一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相&nbsp;&nbsp;摩熵医药",
       "matched_query": "抗体药物 审批 临床 2026"
+    },
+    {
+      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富网",
+      "source": "东方财富网",
+      "date": "Mon, 23 Nov 2026 10:07:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Vy10X2xfWkU2V3RUQmFwZlJkb2lDMnQ5TXQ3Z3hkd1YxM3hhWENXVXlUY0dsOXN1Zk9KSVZXSklmWmhWWVh6ZGFrYmRvcUd5emVHdGRVaXU4MFFUbndkUVdnaHpUQQ?oc=5",
+      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富网",
+      "matched_query": "生物类似药 上市 进展"
     },
     {
       "title": "石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地 - 摩熵医药",
@@ -77,12 +109,28 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
+      "title": "FDA Approves Khondaya for Sjögren's Disease - PharmExec.com",
+      "source": "PharmExec.com",
+      "date": "Tue, 15 Dec 2026 14:46:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdTF1QUQ1b2FkYy1ldFgxLXJxNHF4RHo3VlNNcXZFWTFTZTFrNFQ3cXlDU01oXzBJM2pjUVpDLVJlYjk4VDV5amJodWczMDJfUDF1UFZNZnFxdHZROVVqMkF3ZFRFVHVvTkVMNEg3Ulh3N0FnOUZN?oc=5",
+      "snippet": "FDA Approves Khondaya for Sjögren's Disease&nbsp;&nbsp;PharmExec.com",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
+    {
       "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
       "source": "The ASCO Post",
       "date": "Mon, 14 Dec 2026 15:32:42 GMT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGpFcHdSMjBuRVA0WFhCMlE5MGNnQ0VrajFHOUVWUFJCbTRtYWVETHgzT1RtWUk1NjgzTkM2em1BaU9hR19xOXZOS2tQb2tJVFdEVjE5bEM3VjhXTG1KZ1JNTm9RYVlYbTFULXBiQVczdEJyUTBCQlNuUzVId0FxNloxVHFDRElkTXFxVEtTNHgtTTFBRDRPUkx2ZzY5VmktaVRMeWIwaDltSkQ2SjBKR3BRUS0?oc=5",
       "snippet": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;The ASCO Post",
       "matched_query": "bispecific antibody clinical trial"
+    },
+    {
+      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
+      "source": "BioSpace",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
+      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
+      "matched_query": "recombinant protein therapeutic approval"
     },
     {
       "title": "U.S. House Passes Three Bills Aimed at Expanding Generic, Biosimilar Access - Drug Store News",
@@ -117,11 +165,19 @@
       "matched_query": "antibody patent litigation"
     },
     {
-      "title": "Key Patent Considerations for Antibody Drug Conjugates (ADCs) - JD Supra",
-      "source": "JD Supra",
-      "date": "Wed, 09 Apr 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVdYaUFzQVhUc0d2Z2I4Z3o3NXdRc2JmcDNnZk8wdGVKWUNQQkxWS3NYSFJSZmxRUDJTNTltY2FnMXN2TGIyN2RqU3Bka0d5NjhhNHdZMDhLZ0FRTnZ0NnF0elY4QWFxUlMzRi00ek9ZVFJEbklfeW1ZSkdfaWRUVVU4bXdkMEEy?oc=5",
-      "snippet": "Key Patent Considerations for Antibody Drug Conjugates (ADCs)&nbsp;&nbsp;JD Supra",
+      "title": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch - NAVLIN DAILY",
+      "source": "NAVLIN DAILY",
+      "date": "Thu, 10 Dec 2026 19:35:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUNZVEdBT2FnX2FXZEdPak5YRVFjZHZMTm5WaVhjZzAwUlRWb2NhMjI4aTlZcWdxcHFqYlR6LVc1VGI2cTdpU1FITDJ1Vi0zX29pRGI5djc4c1kxTFM2ZHVYZ1ptdEdPTnB6dnpuNHc2bXBKQUJrVFFSeVFOYk5oMGM4NU9jLUt4cUJlMzd6Nk50eDRsb3p6TnIzTmItLVNCMHhlZENkWHlyZ3Frcndn?oc=5",
+      "snippet": "Amgen Reaches Settlement with BMS Regarding Opdivo Biosimilar Launch&nbsp;&nbsp;NAVLIN DAILY",
+      "matched_query": "biosimilar patent settlement"
+    },
+    {
+      "title": "The ADC patent cliff: a turning point for rare cancer treatment｜Beyond Biotech - finance.biggo.com",
+      "source": "finance.biggo.com",
+      "date": "Fri, 20 Nov 2026 09:41:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwNEtNVW1KT3drd3BWTmg1VE5jay1Hb3l1d093UmllN29MeTFCY0RnN0U0dUVSeW9HOWtrWTRVa0RFNmhmbkZxVFBqc0h6VDVRSUNaZnA4OEgxMTVhN0xV?oc=5",
+      "snippet": "The ADC patent cliff: a turning point for rare cancer treatment｜Beyond Biotech&nbsp;&nbsp;finance.biggo.com",
       "matched_query": "ADC patent dispute"
     },
     {
@@ -133,68 +189,12 @@
       "matched_query": "抗体药物 审批 临床 2026"
     },
     {
-      "title": "禾元生物自研产品重组人白蛋白注射液（水稻）纳入国家医保目录 - 凤凰网财经",
-      "source": "凤凰网财经",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sNUZ3bzJWRXVqOTZfX0lhT0xCd3ByQUxrZzF5Qjk2OU9HekFKNjhBNWc0V1BRM2t3MWZoWnBrbi1FY3FHVldTZGhjTDBVQUs0?oc=5",
-      "snippet": "禾元生物自研产品重组人白蛋白注射液（水稻）纳入国家医保目录&nbsp;&nbsp;凤凰网财经",
-      "matched_query": "重组蛋白 药物 研发"
-    },
-    {
-      "title": "暴涨的GLP-1：减肥药未到，上游先吃饱 - 中国医药创新促进会",
-      "source": "中国医药创新促进会",
-      "date": "Wed, 11 Oct 2023 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rX09lc2xTSDdzR1Y4b3dyOWU4bWlhZmZ0Qm5JYVczZVZaczBhdXNIOUhhYUVsZzhzYjM4bXJtb0dGS25WMmFSNFJRRTZIVlNqcHlucHpjNWd1by1GRUpUdXgzdWt2WWZPNl8yVXVULWQ0b29vTjZqLXZB?oc=5",
-      "snippet": "暴涨的GLP-1：减肥药未到，上游先吃饱&nbsp;&nbsp;中国医药创新促进会",
-      "matched_query": "GLP-1 多肽药物 审批"
-    },
-    {
-      "title": "Lung Cancer Antibody Review Finds Progress, but Global Survival Evidence Remains Mixed - Bioengineer.org",
-      "source": "Bioengineer.org",
-      "date": "Wed, 16 Dec 2026 23:46:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQW0tdlczanM3MnJrdUx2LW1yMU80U3Jrd0RqUWZmcEZ6V3Z2ZjBqVmczblpBYVpLVGNNNERQdU11WkliaDJyWU1FTkhESmRmd3hBWkhIdEZyOFRYS2xMa2x2VHZCcndQcXVhMFluakJUbDlaTFdzOEF6RlY4dHBNVGkwRjBrcmhhdmVtMXJxM3R4S09vOUJpR0taX3ZWQVpicG1lMjVyZDBmT1QzdDE0?oc=5",
-      "snippet": "Lung Cancer Antibody Review Finds Progress, but Global Survival Evidence Remains Mixed&nbsp;&nbsp;Bioengineer.org",
-      "matched_query": "bispecific antibody clinical trial"
-    },
-    {
-      "title": "Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals - Nasdaq",
-      "source": "Nasdaq",
-      "date": "Mon, 07 Dec 2026 14:14:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVZ0OC1TTTgxWXQweWRsc1B6bnpvNDJJZXBIUkV3SVotS0NZQmhBZ3RoS3FqWE9lcV9VcjNQYXBqbVhLZS13dHpLdXpIV21kQjFIZGh6Ulc3bkJJdy1Gb252ZmJXWUxBSGRjUW9TaHZRc0dLVm9mdDFlSUdOcW50VEdodzd4UXlSZ1BLRWVoWnA?oc=5",
-      "snippet": "Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals&nbsp;&nbsp;Nasdaq",
-      "matched_query": "biosimilar approval"
-    },
-    {
-      "title": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs - Cleveland Clinic Newsroom",
-      "source": "Cleveland Clinic Newsroom",
-      "date": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWZIWExUS1A2TUNHalRGOFAxdGtDYUZiajdtQy1USHlDT1I0eS1WeXN3MlEtYXNHU0tlUWFTcjNkcHY0Z0x5dGUyMG01X2JOeUdNMml4TmxwVmxLNkJUbWgySjlEMUhRTTlMeWFWeDJuNGtrS0l5bmVRYlZKSHI5YjFPdmRPYmQtNnpORFBtRksyN3NUNW5JLWtrVnBzVmQ3aUVpUnlfZTVUd3dpcHhGaDJnZGxBY1MyMjRndTF4bUFzWlYzOUFHUktHMkpGN2U0dnlvTHpyMno1ZTNVZzNia3hhTGY?oc=5",
-      "snippet": "Cleveland Clinic Study Identifies Best Treatment Strategies for Weight Loss After Stopping GLP-1 Drugs&nbsp;&nbsp;Cleveland Clinic Newsroom",
-      "matched_query": "semaglutide tirzepatide news"
-    },
-    {
-      "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development - Wiley Online Library",
-      "source": "Wiley Online Library",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMkdkTHFPd0J5TU91a250WXZ3VTFnZ05FTzRULXBIYkU3RzRkVXVCS0NGaGl0TGFKdFFlR3lhdDJsZmdNZDR0ZFpuM1lzd1k5NmxXa2Jva3pvVlFJT0JlcV9uTWgtaGY0V3c?oc=5",
-      "snippet": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development&nbsp;&nbsp;Wiley Online Library",
-      "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "Amgen owes $20.2 million in antibody patent lawsuit, US jury says - Reuters",
-      "source": "Reuters",
-      "date": "Fri, 12 Jun 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk54b1g2SXZ6cFo2ejVzMlJ6N0tabXJFV1E4MXpfYVc0QjYtNGh6Q204WEZ5Wi0wTmkyVHc5SENJZG5XSkZUUks2eFJmbE44MEcyT0tfaHJWYU5fdk1tMUhPNGRrTWJFUnJiN0QwVWJMc1ZEeFZMSi03STVtaGJKMEt2RTFDSmJYZWY3blVzR0hTM3hpVF94UTFRTXZrRXNuV016d05GZTA2eGot?oc=5",
-      "snippet": "Amgen owes $20.2 million in antibody patent lawsuit, US jury says&nbsp;&nbsp;Reuters",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Daiichi Sankyo Wins $47M in ADC Patent Arbitration With Seagen, Pfizer Dispute Looms - BioSpace",
-      "source": "BioSpace",
-      "date": "Mon, 01 Jul 2024 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRm5mOFNPdjA2UHg4eE1MUWEtc1U0dldXRnp6dTk5d1A2YzRVNkJ1aW53OTB5Y1VwbWlwcXNhaTVlaFpRUlp3NzI3TlNUVHcxZnRiLU45bHhLUDY4dk1LVWRWMXdGa2dFdTV4TzJwMVVEeGItRmFvY1Zua3NEbmo3ZU5xcG9OcE1fN05BT0p5RGo1MjlDRXJ6am9IT3lBRmNnLS11VXFXSUZvMndTaGJpSlFzek1FNTQ?oc=5",
-      "snippet": "Daiichi Sankyo Wins $47M in ADC Patent Arbitration With Seagen, Pfizer Dispute Looms&nbsp;&nbsp;BioSpace",
-      "matched_query": "ADC patent dispute"
+      "title": "初代明星创新药PD-1进入竞争新时代 - Jiemian.com",
+      "source": "Jiemian.com",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WODF1R1VFdC1NekVSRFdwdHlDNWdwWXJvY2RJS1NyTzd0TlBEVGhleGlVbk41RFRnU1phck45c3lPUGF6d3lvYVVPTFdLemdUejdnTnBR?oc=5",
+      "snippet": "初代明星创新药PD-1进入竞争新时代&nbsp;&nbsp;Jiemian.com",
+      "matched_query": "生物类似药 上市 进展"
     }
   ]
 }

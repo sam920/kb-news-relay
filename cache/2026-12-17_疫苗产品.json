@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 87,
+  "total_raw": 85,
   "items": [
     {
       "title": "Promising New Results for Melanoma mRNA Vaccine - Memorial Sloan Kettering Cancer Center",
@@ -21,6 +21,14 @@
       "matched_query": "mRNA vaccine new development"
     },
     {
+      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
+      "source": "FirstWord Pharma",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
+      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
+      "matched_query": "VLP vaccine pipeline"
+    },
+    {
       "title": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles - Nature",
       "source": "Nature",
       "date": "Mon, 24 Aug 2026 07:00:00 GMT",
@@ -37,14 +45,6 @@
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
     },
     {
-      "title": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit - Life Sciences IP Review",
-      "source": "Life Sciences IP Review",
-      "date": "Thu, 10 Dec 2026 20:59:29 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnF5VzZpcmRhT0NncmJSSGYxWW9ZMTREZkdFaFl5Nlh0REtLcXNab1p5bkVXaFZ5clJVOW5HZGxFME5NTHMybU5KWU9HeFdqeWZJVFJqd0E3Rm12LVp2ZFdyekFKak1VMGI3cEw3U0kwY0FFdXRCV2VHX2tadDRQemxOWmpuMUNaVFQyS203bDFmalhUV2lyMWpvaUEyaERCcUJRSnV3aXZxZnRyb3hWVExwUQ?oc=5",
-      "snippet": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit&nbsp;&nbsp;Life Sciences IP Review",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
-    },
-    {
       "title": "The Indian Gensing ‘Ashwagandha,’ Gets US Patent For Vaccine Adjuvant - Legal 500",
       "source": "Legal 500",
       "date": "Thu, 24 Sep 2026 05:51:38 GMT",
@@ -53,11 +53,11 @@
       "matched_query": "vaccine adjuvant patent"
     },
     {
-      "title": "Moderna asks US appeals court to revive COVID-19 shot patents in Pfizer dispute - Reuters",
-      "source": "Reuters",
-      "date": "Wed, 09 Dec 2026 21:21:38 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenV1Q1pDWFdNQzIyQktMR1cwLTJDc1pQbmh6YjhqT0kxQnFYM1l1UDF6RmFTRGN2bVA0LVVLTmJLcVd0XzNCeUc1WnpKeGlOd3A2aEIyWFRhdU9iV2VhemVRclNIYW1ZVnVlTlFOWWxHUkhFNmhKU21nQlQ0cVdfYzZGVGR2ZGhzaG1STXh0UURhRktZTkpfVVVKWWlqUzY2N1ZnWUxkamx6eGp2WU1nb3c3VzJiemlSS2tLN1pHY01OcTB1TkdRdg?oc=5",
-      "snippet": "Moderna asks US appeals court to revive COVID-19 shot patents in Pfizer dispute&nbsp;&nbsp;Reuters",
+      "title": "BioNTech Files Suit Against Moderna for Patent Infringement - PharmExec.com",
+      "source": "PharmExec.com",
+      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0NLZldENGl1UkFfcEVJdGNfcVlKbnA0MVZ0SGxEMTNKSVhZcjVNZzI2c0Y2UDMyTDJ2Z1BVMFYzY2E2RFNVNUNoRkRGcThUTTlZUUExQnhHVjIxTlR3bm5STDZXUjI5N0V6TW9yTnhGalh0R0FVVVJoN3VjQTYtT0dXTjJkNWxaSUJoaS1Zcw?oc=5",
+      "snippet": "BioNTech Files Suit Against Moderna for Patent Infringement&nbsp;&nbsp;PharmExec.com",
       "matched_query": "vaccine patent infringement lawsuit"
     },
     {
@@ -101,14 +101,6 @@
       "matched_query": "mRNA vaccine market size forecast 2026"
     },
     {
-      "title": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership - AllSci",
-      "source": "AllSci",
-      "date": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25CeEE3NGNkMkY3dVBzdVM5SWQ0WXBuem5wejJ5SEtwLWFpTlV1bHI0NWRveUlteTdMQ0doS0lBR2t5NlYwUU9TTE4zbUpxcmdKd3IyU2dES1MtYzNyUXBmOEI4T0E4d0RkR0lFN0N2UnlxbTZGMlN1eVlrcGNMUGt1Uy0xOVFPLUhPcDV4YXZKRGV0c2FIUlFWM3VjY0k?oc=5",
-      "snippet": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership&nbsp;&nbsp;AllSci",
-      "matched_query": "self-amplifying mRNA vaccine approval"
-    },
-    {
       "title": "Circular RNA therapeutics: a new class of long-acting RNA medicines for oncology, immunology, and rare diseases - Frontiers",
       "source": "Frontiers",
       "date": "Fri, 06 Mar 2026 12:45:24 GMT",
@@ -141,11 +133,11 @@
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
-      "title": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床 - SmartHey",
-      "source": "SmartHey",
-      "date": "Tue, 08 Dec 2026 07:14:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYnEwQWtsdzZDWTdiMENUX3ZLQmpLUzJEdzZXaUZwWXlqdDE4b3pvRVlpalNPdUZ2Z3JuMGJSOUpEa01fMktZSmVMSFUwUFhaLUlQV2tpUzhIV2lFT3c?oc=5",
-      "snippet": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床&nbsp;&nbsp;SmartHey",
+      "title": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床 - QQ News",
+      "source": "QQ News",
+      "date": "Tue, 08 Dec 2026 07:18:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mREVvdGFUelhXSFNoSm1hRTRvVzhwaExDNjYyM2NoOEstd2VzTFpsVll1eXJ0eTRZY1VudEF6RDd0SlZVME5mbTNTaVJvNjBPajZZb3dR?oc=5",
+      "snippet": "智飞生物带状疱疹疫苗进入Ⅰ/Ⅱ期临床&nbsp;&nbsp;QQ News",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -179,6 +171,14 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yNHUxOC13Yl8wOE1sRkxiVkpWTmpDeUhkczI3S0dZVlFsdC0wTS1IUGpwOWtfaVFab1J4MjZDYjg1eEFFSlgwXzZpQ3lZS3pZY25YZXdtUkJ4WVk5?oc=5",
       "snippet": "COVID-19 vaccine mRNA and spike examined for potential effects on tumor signaling&nbsp;&nbsp;EurekAlert!",
       "matched_query": "mRNA vaccine new development"
+    },
+    {
+      "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
+      "source": "Genetic Engineering and Biotechnology News",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
+      "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
