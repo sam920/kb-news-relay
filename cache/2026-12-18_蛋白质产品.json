@@ -2,14 +2,14 @@
   "date": "2026-12-18",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 79,
+  "total_raw": 80,
   "items": [
     {
-      "title": "Your rundown: 2026 FDA approvals - Glance by Eyes On Eyecare",
-      "source": "Glance by Eyes On Eyecare",
-      "date": "Thu, 17 Dec 2026 21:00:30 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFJfWEw3QWc3VnZwd2ZGY05wa0lNdDM3aUZncE5IcTloQ3B4QWFTdDJrVFRrOHlHdHhJMjBMRHVMYlBsMi1Uc3VRdC1sT094R2ZZcTJQZVNBZnpQR0pWSWQwMUV1dWZ4X3FEcjl0aDVIS1VKck9LcjFseUQ0WF9EQ3paeVBOdDFVVm50bQ?oc=5",
-      "snippet": "Your rundown: 2026 FDA approvals&nbsp;&nbsp;Glance by Eyes On Eyecare",
+      "title": "FDA Approves Ianalumab for Sjögren Disease - Medscape",
+      "source": "Medscape",
+      "date": "Tue, 15 Dec 2026 17:41:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGRfdjF3UVFac1psRDlEMXRNUmtSVFJ0Z2hkUEc1VDRVNFExWVpWOEdhZzR6aDJRSmFFLTJQRk9FUVB5Nng0RTlPS2lGWWVJWVRXZ2hLYjA5RERLR1ktT3kyVmFjX05Ic0V1VWhvTF9vWno2cXJ4RVIzY0s4MEVEUzRscTF2QmNFQURGT1RteWdJVUtoc3BWbQ?oc=5",
+      "snippet": "FDA Approves Ianalumab for Sjögren Disease&nbsp;&nbsp;Medscape",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
@@ -21,27 +21,27 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Switching the Payload, Not Just the Target, May Guide ADC Sequencing in Breast Cancer - Pharmacy Times",
-      "source": "Pharmacy Times",
-      "date": "Thu, 17 Dec 2026 19:36:30 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNXRHkxSFh2YUpzdFktRHQtUGQtOWY0OUZoQWlqeGRQTzEzY3RYaGFGLU5PbGdOZGp3d0RYOGJFbnd6aV9kNC1xNHk2Q0pSWmd2RVdTVUpoMXkzRWxYQmUtT0ktUzlVMXRheHl2RmtyMVVnNF9uMm8wLTBvVUFsZjN1ZGlOdi0ybGVaR3dpYmJHMk9IWUdKX3lhRHhIN2p1SFFfdkFQR3d4OGh5Ym16VzRVX3dZczJVWEE?oc=5",
-      "snippet": "Switching the Payload, Not Just the Target, May Guide ADC Sequencing in Breast Cancer&nbsp;&nbsp;Pharmacy Times",
+      "title": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech - Endpoints News",
+      "source": "Endpoints News",
+      "date": "Thu, 17 Dec 2026 16:17:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2tmOVlwLU9ObEtUT2NmanZEQlprRmFudjRmRk9Bend5d1BUQjBLQVBlcG9yNVZfeTEzUEFpa3k2dkpjOXFNdHhMX0xaNTZocGJPOFZSak1WYlJBUjFXd3BfQk5zZXNDVG9WRXY4TnU0OThyTTQ3Y3psRGhYNkkwY050cE9BbWFnQVZtNXBqWklHWnEza25XVm1xWV8?oc=5",
+      "snippet": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech&nbsp;&nbsp;Endpoints News",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
-      "source": "BioSpace",
-      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
-      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
+      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
+      "source": "BioTechniques",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
+      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "U.S. Congress Speeds Up Biosimilar Substitution Bill - 조선일보",
-      "source": "조선일보",
-      "date": "Thu, 17 Dec 2026 15:33:01 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3RGQUxQRWtsZlEwZ2szT0p5TVpRWnJwaTJNOVNJTFl3Y05FX3Uxb0k0aHBOSWZZZ3RGNjhaY2Z0SV9RMEVXRGNDMmtBV0Z3MUk2NGd3MHVkWC1TM1ExTDMxMnF1WUZ5bEtGVmk4S3FkSnlielNDem40ZXVZdEZxRHBSbkFpX3lr?oc=5",
-      "snippet": "U.S. Congress Speeds Up Biosimilar Substitution Bill&nbsp;&nbsp;조선일보",
+      "title": "CMS Discusses Medicare Implications Of FDA Approval Of First Biosimilar Product - Legal 500",
+      "source": "Legal 500",
+      "date": "Thu, 17 Dec 2026 20:58:28 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUkpHZmpTREhTXzRuMFZiUFc2YjE2YkdUN2N2T05DMmpVLWVubWxDVkE4aEVlV2FiTXBYeVdEX0hoTUhXR0lJb3pzMWw1ejBEOERNekpGUVBLZW8yS09aS1M4OS1RYXlSR1VraC0wT1NaeF9jeUVuTUN2YjFpSDEyNVlrNk9QZzdTV3VUd0pMdk5sd05WM1dNcEZjRUpzTE9Pcy1SWDhyOW5DT2JiUVA3YmllOEFOODZZQS0tcDAyOXpPMWFqa0o0WHVRcFFRcjB6cHFPbGFSbHFObUlEX2QzUF9IX0Y4VkpqSF8zZEdkM2JSa2FGdVpOaVB6MA?oc=5",
+      "snippet": "CMS Discusses Medicare Implications Of FDA Approval Of First Biosimilar Product&nbsp;&nbsp;Legal 500",
       "matched_query": "biosimilar approval"
     },
     {
@@ -69,11 +69,11 @@
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
-      "title": "Double Patenting Decision Delivers Bitter Pill To Antibody Patent - Legal 500",
+      "title": "Protecting Antibody Innovations In Europe (Video) - Legal 500",
       "source": "Legal 500",
-      "date": "Fri, 18 Dec 2026 06:15:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRWVPbDRfbC1KaFFXQVRBVmJHTnRPV2FraU1CZ25fMzU2c1ZnQTZIcWNBb3k4bmpwYUdYLWRfY0pZRVFESXVJZDJmZlhrSkY3WTR2cFpiREZzYnZMNUlqa04tOW5LcEVxdUJ3OTJ5QXpKaHllbHNibFJvZUdoVkN3Ump2bDhNNFplRU1xRVdmMXloaVJJWWduWlM5b04tcHQwX3lUN0pKRHJ1WlQ1Ti11MFl5TE1idGlvSHlCY3VTRXlPSUVCV0FyWVlSam54UGViaG1SNDZR?oc=5",
-      "snippet": "Double Patenting Decision Delivers Bitter Pill To Antibody Patent&nbsp;&nbsp;Legal 500",
+      "date": "Wed, 16 Dec 2026 08:23:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGZDOW91RXR1S2FadXdmbVhoNnlzY2VVR1JfQmJPNGtFNzh4dDZQU2VFN0JuVEFmenZfcXg1eEIwSi1BeFNyNFdEckpGcDhxMTZuWUo1UzZVVmVuZWk3WXgwVVZSbTVzMk4wR2RfNkRzaVdHdkhvakRZSENiUVk1dFpwZ0w5dUpzSGkzWkNjdkwzN3ozdmQ3VkJ0ZjlqV2lKM1FDN3BoNkZURmtZVWdYMExULW5ONmVsTEFFUVBB?oc=5",
+      "snippet": "Protecting Antibody Innovations In Europe (Video)&nbsp;&nbsp;Legal 500",
       "matched_query": "antibody patent litigation"
     },
     {
@@ -109,11 +109,11 @@
       "matched_query": "抗体药物 审批 临床 2026"
     },
     {
-      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富网",
-      "source": "东方财富网",
+      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富",
+      "source": "东方财富",
       "date": "Mon, 23 Nov 2026 10:07:50 GMT",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80Vy10X2xfWkU2V3RUQmFwZlJkb2lDMnQ5TXQ3Z3hkd1YxM3hhWENXVXlUY0dsOXN1Zk9KSVZXSklmWmhWWVh6ZGFrYmRvcUd5emVHdGRVaXU4MFFUbndkUVdnaHpUQQ?oc=5",
-      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富网",
+      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富",
       "matched_query": "生物类似药 上市 进展"
     },
     {
@@ -133,51 +133,51 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA Approves Ianalumab for Sjögren Disease - Medscape",
-      "source": "Medscape",
-      "date": "Tue, 15 Dec 2026 17:41:03 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGRfdjF3UVFac1psRDlEMXRNUmtSVFJ0Z2hkUEc1VDRVNFExWVpWOEdhZzR6aDJRSmFFLTJQRk9FUVB5Nng0RTlPS2lGWWVJWVRXZ2hLYjA5RERLR1ktT3kyVmFjX05Ic0V1VWhvTF9vWno2cXJ4RVIzY0s4MEVEUzRscTF2QmNFQURGT1RteWdJVUtoc3BWbQ?oc=5",
-      "snippet": "FDA Approves Ianalumab for Sjögren Disease&nbsp;&nbsp;Medscape",
+      "title": "FDA Approves Khondaya for Sjögren's Disease - PharmExec.com",
+      "source": "PharmExec.com",
+      "date": "Tue, 15 Dec 2026 14:46:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdTF1QUQ1b2FkYy1ldFgxLXJxNHF4RHo3VlNNcXZFWTFTZTFrNFQ3cXlDU01oXzBJM2pjUVpDLVJlYjk4VDV5amJodWczMDJfUDF1UFZNZnFxdHZROVVqMkF3ZFRFVHVvTkVMNEg3Ulh3N0FnOUZN?oc=5",
+      "snippet": "FDA Approves Khondaya for Sjögren's Disease&nbsp;&nbsp;PharmExec.com",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug - MedCity News",
-      "source": "MedCity News",
-      "date": "Thu, 17 Dec 2026 22:50:37 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTWpuV2N6WHhUaGRFV0lCWVVhNHlGMkZaQXJla2tyVldiTzgtQV90cmZlYVRLSG9BSDVLRW1lQjJaakZNSWlLZ3d3QXBIeTBZdG1zbmZ5eWcybnhxbUUyYVFMZmUyME1UZzZQSnZoSnhVTG1GRHY4Z2hoNl9NNkNlODNXUUJfanZVRnhhU0VBN2J2RGFyeVdFZ3NzTG5Qc3VtUkFn?oc=5",
-      "snippet": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug&nbsp;&nbsp;MedCity News",
+      "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma - The ASCO Post",
+      "source": "The ASCO Post",
+      "date": "Mon, 14 Dec 2026 15:32:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGpFcHdSMjBuRVA0WFhCMlE5MGNnQ0VrajFHOUVWUFJCbTRtYWVETHgzT1RtWUk1NjgzTkM2em1BaU9hR19xOXZOS2tQb2tJVFdEVjE5bEM3VjhXTG1KZ1JNTm9RYVlYbTFULXBiQVczdEJyUTBCQlNuUzVId0FxNloxVHFDRElkTXFxVEtTNHgtTTFBRDRPUkx2ZzY5VmktaVRMeWIwaDltSkQ2SjBKR3BRUS0?oc=5",
+      "snippet": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;The ASCO Post",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "CStone starts first-in-human trial of ITGB4 ADC CS5006 in Australia, wins China IND clearance - AllSci",
-      "source": "AllSci",
-      "date": "Thu, 17 Dec 2026 11:05:58 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHBqd1ZkLUMtUGd6cXBZUGF1ekM3TVJsOWtCSVNzSHFsTFBCZEtlWW9QSHVqUERtTk1VNVJ0dEJaOE1tVXBraWhGUTRwWXFsZDlSWExvY2l6akJxSlJCVkpPSGlNT2VQR0dDY0xPMEJJMDA4U1I4am1IdXNVWlpsNnY4bDI5bzRxMzBYQ09DSUhmQm5OcXQ2VmZn?oc=5",
-      "snippet": "CStone starts first-in-human trial of ITGB4 ADC CS5006 in Australia, wins China IND clearance&nbsp;&nbsp;AllSci",
+      "title": "Can AstraZeneca Sustain Its Strong Oncology Growth in 2027? - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "date": "Thu, 17 Dec 2026 14:44:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnVzbVZ0RThOd01lZ21FYVUxM2xvRFRhamEwdWJlRjVZeW9jOE0zNWh5Qmt3bUkyeUFiT05YOEJHajRCM3BFdTgtd1JpWExwbTRVYlU5bm9kZ2RRR0ZuVzNnUlRMdm1YRU9BWGxYNzRMaUx0SlAxdm9xVzhYWkFjSzhJNE1uVlN0bHc2X3JJTVhkN0xjM0N1amFCU1RsLWpfUFpjRElR?oc=5",
+      "snippet": "Can AstraZeneca Sustain Its Strong Oncology Growth in 2027?&nbsp;&nbsp;Yahoo Finance",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
+      "source": "BioSpace",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
+      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "What Are The FDA's Requirements For Biosimilar Approval? - Legal 500",
-      "source": "Legal 500",
-      "date": "Thu, 17 Dec 2026 05:41:56 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzFnWmNFVHFCWlBoSXpHSGdRLWVRdktyd3Zrd2ZrLXNWQWFZVGU5N1dfaS1pRjJyM0ZWY1JFaXVaOTZ6N1FZOVZ1ZnY5bjRZcW8xcnpsU051cU9MOWhWbTNVR3B3Ulp1V0gwZUhnVm1GYXZUVHAxQURJTndUT0N1NDlIbmtCOFEzaW56dXdON3ktNjRaUlYxMS1WVXdsampsTUhjLWFNOUx4ai1CVUw0SmZjTDNwTXBNeGJYakNUN2kzeWpJMW13d0RqT3pIQXZJeVpPcWJIQ1ZaOFk?oc=5",
-      "snippet": "What Are The FDA's Requirements For Biosimilar Approval?&nbsp;&nbsp;Legal 500",
+      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
+      "source": "Ophthalmology Times",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "FDA Approves Glemway for Obesity - Novo Nordisk",
-      "source": "Novo Nordisk",
-      "date": "Thu, 17 Dec 2026 22:46:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanJqWVJXbkR6eER2b202cFdPeG9WdGFMQlV0RkJUYmpuMzJDTFZULXdYa2RjOE1qTUEydk9vemI2WGFrSkdTcnNyUGhzU2VRcmFveWxfN0sxVENHVFFfYVRPYXZwUkxsdkFQazJWYUNtdndwUVVxeTNLWVhqbVUxOWpvQk02dFRZOWQ1N1ZB?oc=5",
-      "snippet": "FDA Approves Glemway for Obesity&nbsp;&nbsp;Novo Nordisk",
+      "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Fri, 18 Dec 2026 16:15:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5",
+      "snippet": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight&nbsp;&nbsp;TODAY.com",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
@@ -189,11 +189,11 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Review charts promise and limits of targeted cancer radionuclide therapies - Bioengineer.org",
-      "source": "Bioengineer.org",
-      "date": "Fri, 18 Dec 2026 12:35:37 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcDZGSm84a0hEbDVCcGR5OExzMGlUM21CSS1EMHZiVzdIajlDM210Y09HT2Qwb0lzM2lta2pkNVE4VWFqc1dJY3lmemQtVk43bUdRSHI1ZjNSV2F2YVhLZnVxRGlmeWMyWmtyUmc5VnRWWm8tSWFnbmhnLXktZ2J1TXVoX0hyYXNWRXpwX21PbWdnNlNiSkVXaFhkVlBKcEJ1?oc=5",
-      "snippet": "Review charts promise and limits of targeted cancer radionuclide therapies&nbsp;&nbsp;Bioengineer.org",
+      "title": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
+      "source": "Medical Economics",
+      "date": "Fri, 11 Dec 2026 10:07:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
+      "snippet": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know&nbsp;&nbsp;Medical Economics",
       "matched_query": "peptide therapeutic clinical trial"
     }
   ]
