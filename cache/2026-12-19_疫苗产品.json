@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 85,
+  "total_raw": 92,
   "items": [
     {
       "title": "Roswell Park-developed brain cancer vaccine reaches major milestone, offers new hope to patients - WGRZ",
@@ -11,6 +11,14 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaGV3MGVhQWVlZHczRVNYT3EyYy1ZWlNEYnhzOVpvSXhIZ3JKWEhWYmdUOTMwNVoyVmZ5VUhIbF9BQXJkM0RKWi02WEFnYVdFVzMtU2Q5bDdTcndqWXJDQWl0RXdORXJRWEV0Nk1JTTFma25GZHhwdHR6VnhJbkJNMTFxY1Yzb0dVVWhyV09HSjl6YzRaMHdjelB6VVhPaXFSYWw4LU1IaExFQ2RqaENtRFN4bTZDN0x3Ni1wZi1UbWJBcjM5b182NmxNYUIyOEFjRUQxVnRoVWZFcVotYVhrYlNB?oc=5",
       "snippet": "Roswell Park-developed brain cancer vaccine reaches major milestone, offers new hope to patients&nbsp;&nbsp;WGRZ",
       "matched_query": "vaccine FDA approval clinical trial"
+    },
+    {
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
+      "source": "Science Daily",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
+      "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
+      "matched_query": "mRNA vaccine new development"
     },
     {
       "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
@@ -27,6 +35,14 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRFNMTVVxRmxnNmlaMndSR0lIWGsyWkVLd0xLMWI4QUdFRmI1OXFFd2E4Z3hLM1psc19VOG5LNUZianFTdHc3YTVDczRvaTgzLWZuMnJYNng1U3RiR0I0?oc=5",
       "snippet": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles&nbsp;&nbsp;Nature",
       "matched_query": "vaccine adjuvant novel adjuvant system"
+    },
+    {
+      "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
+      "source": "Nature",
+      "date": "Wed, 19 Jul 2023 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
+      "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
+      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
     },
     {
       "title": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit - Life Sciences IP Review",
@@ -165,36 +181,20 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
+      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
+      "source": "CEPI",
+      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
+      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
+      "matched_query": "mRNA vaccine new development"
+    },
+    {
       "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
       "source": "Genetic Engineering and Biotechnology News",
       "date": "Tue, 26 May 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
       "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
       "matched_query": "VLP vaccine pipeline"
-    },
-    {
-      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
-      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
-      "matched_query": "vaccine adjuvant novel adjuvant system"
-    },
-    {
-      "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3V2clF1LUloc1lzRUR2NTJxVFdPOXluTnlQSUI3MjlVVzkzUk9ndkw5WExtZVJUeFg2TktINGV2dnJybTUxNENfaHUwQ0tEVHVaXzFTY3VCYTlabGRhWE5nODlZenZkeWNndnVzZ2Fzd2tmVWRRaEQ1LXBsZS1GTXQ0NGN5ZXJaQlZuRVRiaHk3czgzOUp4ckctMVdndnBtRmdXYXJiZFhERjg?oc=5",
-      "snippet": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
-    },
-    {
-      "title": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access - GenomeWeb",
-      "source": "GenomeWeb",
-      "date": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9ucTVIZnp4RHBINmNNUDQtd0N2SC1rNk9SaU9BN0Q4cU9XSU1WeU1ZN1JhdTdqSm5SclcyWTF2dzVmOVdjc0JSUlliUUhhRUU4LU1lV0VVN0dra1NvazVGQmdHd1VOLXkybWpLajd2c3BDOGtlM0hrY3hZNzhjaUhyZFYwTVd5dFN0U1d2UGRveXdZZmc?oc=5",
-      "snippet": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access&nbsp;&nbsp;GenomeWeb",
-      "matched_query": "vaccine adjuvant patent"
     }
   ]
 }
