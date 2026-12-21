@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "topic": "肽类产品",
-  "total": 20,
-  "total_raw": 20,
+  "total": 24,
+  "total_raw": 25,
   "items": [
     {
       "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
@@ -13,11 +13,19 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo - EIN News",
-      "source": "EIN News",
-      "date": "Sun, 20 Dec 2026 21:04:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
-      "snippet": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo&nbsp;&nbsp;EIN News",
+      "title": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions - Nature",
+      "source": "Nature",
+      "date": "Sun, 20 Dec 2026 14:32:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtRVhRRXBfM0hOSHIwbnBKcWgwQk5jR0NObldwaWNCelpQUi1JMVU4UXZDSEoxSGhBODBibWh1ejJPMWdhSEREbEJVbURmMlNKdUR0SzdXUHV3X0g2SEFV?oc=5",
+      "snippet": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions&nbsp;&nbsp;Nature",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
+      "source": "News-Medical",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
+      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -37,19 +45,27 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss - KIMT",
-      "source": "KIMT",
-      "date": "Fri, 18 Dec 2026 01:01:15 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTkFkREZYcF93S1J1REZjZ2o3TlQxS2tvYjRoU0NNbm5oaWMtbUtaY1FEN1JlaUVPWllPMW1GT25JRHl3LVBQaDRQRWEzcEVDb1pKWWFhcGk5SUNpRUkta1ZMWVpTYXhqVmlRN1gxeDBfVmtDdW4tdWtURFJXOGUyMkwwZF8xQU10aG52WDNUNk04RUxJNXQweGpXdURYR2dYaWJMeGR0OHVKSzM1V2lRM01XV3BGY1lPNlU1eXhnM2JFaG9KNk00cVp0OWJYb2JBQmdSNWc5am5JcGlpb0ZsLVZQRQ?oc=5",
-      "snippet": "FDA approves combination GLP-1 drug, offering a new option for weight loss&nbsp;&nbsp;KIMT",
+      "title": "FDA Approves First GLP-1, Amylin Combination for Obesity - Drug Topics",
+      "source": "Drug Topics",
+      "date": "Mon, 21 Dec 2026 15:24:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5",
+      "snippet": "FDA Approves First GLP-1, Amylin Combination for Obesity&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
-      "source": "News-Medical",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
-      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
+      "title": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks. - National Academy of Medicine | NAM",
+      "source": "National Academy of Medicine | NAM",
+      "date": "Wed, 16 Dec 2026 16:10:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
+      "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo - EIN News",
+      "source": "EIN News",
+      "date": "Sun, 20 Dec 2026 21:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
+      "snippet": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo&nbsp;&nbsp;EIN News",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -69,12 +85,20 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA approves new combination weight loss drug from Novo Nordisk - NBC News",
-      "source": "NBC News",
-      "date": "Thu, 17 Dec 2026 22:55:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHVfazU4Q0doRU1ZOVVHSVBQUmJvMy1nOHJWVVFhX25UMXI5UVM2clFtQTVSWlIzS0ozaDcxRm5vbEVCUXBWSDZxOGZUeDRNeWh1SkFiSWo2RXh4SWIyZ3FOSFhKZENadzVwX1lidFB1bTN1T2FEYjA2Zl9rekZIM3dBU3dXeW11X0E5NlQ3ZGlXTF9xbzhuelJWdnNfMDhROWFtYzRyd1l3ajJiS2d4MUlsQ3NlWWVyOFE?oc=5",
-      "snippet": "FDA approves new combination weight loss drug from Novo Nordisk&nbsp;&nbsp;NBC News",
+      "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss - KIMT",
+      "source": "KIMT",
+      "date": "Fri, 18 Dec 2026 01:01:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTkFkREZYcF93S1J1REZjZ2o3TlQxS2tvYjRoU0NNbm5oaWMtbUtaY1FEN1JlaUVPWllPMW1GT25JRHl3LVBQaDRQRWEzcEVDb1pKWWFhcGk5SUNpRUkta1ZMWVpTYXhqVmlRN1gxeDBfVmtDdW4tdWtURFJXOGUyMkwwZF8xQU10aG52WDNUNk04RUxJNXQweGpXdURYR2dYaWJMeGR0OHVKSzM1V2lRM01XV3BGY1lPNlU1eXhnM2JFaG9KNk00cVp0OWJYb2JBQmdSNWc5am5JcGlpb0ZsLVZQRQ?oc=5",
+      "snippet": "FDA approves combination GLP-1 drug, offering a new option for weight loss&nbsp;&nbsp;KIMT",
       "matched_query": "GLP-1 drug FDA approval"
+    },
+    {
+      "title": "Medical toxicologist answers seven common questions about trending peptide therapies - News-Medical",
+      "source": "News-Medical",
+      "date": "Thu, 17 Dec 2026 17:21:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSU1uRWlMdC1ObjZNdXZEMlJnVGtWUFgwUmdBa3BxLVdJaUtWTUl5b0dva0lRUVVJbEdzU2hIVnZ2dUk0LXIwV29PSFlTaVh6NjZJeEs4aVVzQndPQnBLN2ZKQmZoc2VMTUZwUXRreFBqbVp6Y1ZkbzhRUWN1S180eS1UbWFjZXJfQ1EyM1FFRjlWUC1GQ2g5VzkyWTdZSjNabC10YlR2enJrUXBWRFhYOWgyVFJfTUktZXNqV2czTHFOZWliRHRURE9GVTg?oc=5",
+      "snippet": "Medical toxicologist answers seven common questions about trending peptide therapies&nbsp;&nbsp;News-Medical",
+      "matched_query": "peptide therapeutic clinical trial"
     },
     {
       "title": "What the gut says about tirzepatide and semaglutide - Medical Xpress",
@@ -109,6 +133,14 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
+      "title": "New Drug Design Helps Experimental Alzheimer’s Treatment Reach the Brain - University of Utah Health Academic Medical Center",
+      "source": "University of Utah Health Academic Medical Center",
+      "date": "Thu, 17 Dec 2026 17:35:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2gwSFFxY09ZeG94cmZ1WVdDblE1Z2UzMUIxcUNVR1FrSU5fbllTbG95T1p3OG9lTkJrUkxOem40UTdybk9GVzRUT0xzazJXUTdnZzBVbTNRLTU0bThKZEdxejlxZnM1endZYWZTMHo0dWF4X1lMVXgzUEdfNkhzTDNPbTBORnBhQUEyYzFLVkpieVJvZjVqeUptZFVTR3AySnp5eXhqNUo3NlZBMldUc0RmajBNMmEx?oc=5",
+      "snippet": "New Drug Design Helps Experimental Alzheimer’s Treatment Reach the Brain&nbsp;&nbsp;University of Utah Health Academic Medical Center",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
       "title": "Russia experiencing semaglutide and tirzepatide sales boom - The Pharma Letter",
       "source": "The Pharma Letter",
       "date": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -133,12 +165,20 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss - The New York Times",
-      "source": "The New York Times",
-      "date": "Thu, 17 Dec 2026 22:43:10 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
-      "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
+      "title": "FDA approves new combination weight loss drug from Novo Nordisk - NBC News",
+      "source": "NBC News",
+      "date": "Thu, 17 Dec 2026 22:55:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHVfazU4Q0doRU1ZOVVHSVBQUmJvMy1nOHJWVVFhX25UMXI5UVM2clFtQTVSWlIzS0ozaDcxRm5vbEVCUXBWSDZxOGZUeDRNeWh1SkFiSWo2RXh4SWIyZ3FOSFhKZENadzVwX1lidFB1bTN1T2FEYjA2Zl9rekZIM3dBU3dXeW11X0E5NlQ3ZGlXTF9xbzhuelJWdnNfMDhROWFtYzRyd1l3ajJiS2d4MUlsQ3NlWWVyOFE?oc=5",
+      "snippet": "FDA approves new combination weight loss drug from Novo Nordisk&nbsp;&nbsp;NBC News",
       "matched_query": "GLP-1 drug FDA approval"
+    },
+    {
+      "title": "Peptide drug conjugates: How the Indena and Chemi partnership is delivering - Clinical Trials Arena",
+      "source": "Clinical Trials Arena",
+      "date": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2VvRlpSSEFRT3V1OVFCM0ZHaXVuRVFDMVRkWlNGcl9GdGN4NnB1WEpZdnd2dHZoeXdMdFFkWVh3T21pZjlCRjB4elVycG9PY0tUWGJyX0FTdjRCYzJURGFadkQ5d2RSQ3hKeEszemFvSDk4bHpfNGVlSllOVl9PLU1NN2c3NndaemUxVEQ5Vy1oT2prWHNxUWFXbnJWRTNKT3dEbmZZV0JKNXZjNkVmS1loa290LVZxTWNnR1BR?oc=5",
+      "snippet": "Peptide drug conjugates: How the Indena and Chemi partnership is delivering&nbsp;&nbsp;Clinical Trials Arena",
+      "matched_query": "peptide therapeutic clinical trial"
     },
     {
       "title": "Tirzepatide Beats Semaglutide for Weight Loss, Not Safety - Medscape",
@@ -155,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUZvcDJHUERpWHFHV0duQl9RREZvMWdlYkJxQVZ6aF9SMmg1dzVfZW5ub3RZRXYtRkZ0dUtXS29BcHVDOWxnUkc5bVpwWE9zMDFqSE9NQkQ5Zl80V3hWb0Z0ODJUaktZVkJyTTFpaEh1T3UwVVZfWEllc19FR0hpcEtudWYyTTZEaVRHTlhlemkwQjJ1YTYtU2hjX2hnLTdrUDhoRw?oc=5",
       "snippet": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge&nbsp;&nbsp;KFF",
       "matched_query": "GLP-1 obesity diabetes new indication"
-    },
-    {
-      "title": "礼来 vs 罗氏：GLP-1战略的错失与逆袭 - 中国医药创新促进会",
-      "source": "中国医药创新促进会",
-      "date": "Sat, 18 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93Yl9na0xWSTJCMjBSVnlITlNPMWw2MUNzOFZuSDZwV0dEMzJqT25uXzNIZWJOc3JQeHdma2EyektDQl9reW1GNHRVcE91eFU3LXZGSEx4MjAwdm83UVNMWXN1RlVjS190cUpnWVBZeHNUdjRYWDN2OTR3?oc=5",
-      "snippet": "礼来 vs 罗氏：GLP-1战略的错失与逆袭&nbsp;&nbsp;中国医药创新促进会",
-      "matched_query": "GLP-1 多肽药物 审批"
     }
   ]
 }
