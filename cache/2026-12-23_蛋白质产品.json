@@ -2,14 +2,14 @@
   "date": "2026-12-23",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 75,
+  "total_raw": 80,
   "items": [
     {
-      "title": "FDA Approves Anito-Cel for R/R Multiple Myeloma - OncLive",
-      "source": "OncLive",
-      "date": "Tue, 22 Dec 2026 20:21:47 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJYQjBlTXh4YUtvUVIwaEgyYnNUb2NvYVFwTEZvaGZhbC1lS2FDYm9IaEI3Qll0NlFtc1lSNm51c2dHLTJmUFBJOEtQdC1JMWdhbWZzQ1VBbldnUzQ5TVM2RzVyVlR4RmJ6OUQ4a2Ntck1kZlA2YzNJR3lCTDBYWm5R?oc=5",
-      "snippet": "FDA Approves Anito-Cel for R/R Multiple Myeloma&nbsp;&nbsp;OncLive",
+      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
+      "source": "Oncology News Central",
+      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
+      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
@@ -77,6 +77,14 @@
       "matched_query": "antibody patent litigation"
     },
     {
+      "title": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar - Reuters",
+      "source": "Reuters",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
+      "snippet": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar&nbsp;&nbsp;Reuters",
+      "matched_query": "biosimilar patent settlement"
+    },
+    {
       "title": "Cancer Drugs: Antibody-Drug Conjugate Litigation - Legal 500",
       "source": "Legal 500",
       "date": "Tue, 22 Dec 2026 20:45:05 GMT",
@@ -125,11 +133,11 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
-      "source": "Oncology News Central",
-      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
-      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
+      "title": "FDA Approves Anito-Cel for R/R Multiple Myeloma - OncLive",
+      "source": "OncLive",
+      "date": "Tue, 22 Dec 2026 20:21:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmJYQjBlTXh4YUtvUVIwaEgyYnNUb2NvYVFwTEZvaGZhbC1lS2FDYm9IaEI3Qll0NlFtc1lSNm51c2dHLTJmUFBJOEtQdC1JMWdhbWZzQ1VBbldnUzQ5TVM2RzVyVlR4RmJ6OUQ4a2Ntck1kZlA2YzNJR3lCTDBYWm5R?oc=5",
+      "snippet": "FDA Approves Anito-Cel for R/R Multiple Myeloma&nbsp;&nbsp;OncLive",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
@@ -141,11 +149,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Ipsen strengthens ADC pipeline with $880M deal for preclinical blood cancer asset - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "date": "Mon, 21 Dec 2026 12:40:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3VOdWxKUUdXT0RDMGp6QVMyWWZYYTZ1Yk1mMnpDTEpEOEZ3c1RiX3AyMnQtdUdPd2NSOFJsNkpPUkRhYmhXYTF4RUVYRU9CZXFvY1dQSmZSaHV3LWFGMHNFc2lYZ2IxbXlYYzB6TjdMa0RBOFFuZEdrV1pITWQwMG1acU9ZTkdHd0pEVUJpUWY2ZHdCWVZ3WWk5Rl92UmtERnhHVXFrOHFaYllUWWc?oc=5",
-      "snippet": "Ipsen strengthens ADC pipeline with $880M deal for preclinical blood cancer asset&nbsp;&nbsp;Fierce Biotech",
+      "title": "Ipsen strengthens oncology pipeline through exclusive - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "date": "Mon, 21 Dec 2026 06:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUFdqV0tGNWZPSmR1OHN6VmdEZTY4M19VTDMxaVBfamNMbjg0Q0VOc2Z0RWVXU3hrSjdscEw4c1dkRWgwNzhxTG9MdW91Y1JGV3Z3ZG5pSUNMcWVOUW5IZUtZV0EzTC1rY29NVWIzVUYwN184RHVabDhkX2JFTmNaWUl2WllPX196dDRxYzdXVnBkYWg1UmpoTjV3VkhJWm54bVNCWnl5dHpmV2NXTTF4MUZYR0hhRzgtREFBTzdDWmJUWHdpWTBNUnpja3JRWnJvTGNtNnhjZE9zU3NfeWdmdEprdzlNYk4tX091ZkRXVFByLUhBS0RPOXFiV0JNZjZnYzBzUGpvbFVob19FLWtnU3M1eEQ0QlMwR3RlaE9vQzlCUVVOQk9HNnphUU1yUDVUSERF?oc=5",
+      "snippet": "Ipsen strengthens oncology pipeline through exclusive&nbsp;&nbsp;GlobeNewswire",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -173,11 +181,11 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "What the gut says about tirzepatide and semaglutide - Medical Xpress",
-      "source": "Medical Xpress",
-      "date": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5",
-      "snippet": "What the gut says about tirzepatide and semaglutide&nbsp;&nbsp;Medical Xpress",
+      "title": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo - EIN News",
+      "source": "EIN News",
+      "date": "Sun, 20 Dec 2026 21:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
+      "snippet": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo&nbsp;&nbsp;EIN News",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -187,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+ - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlpFWXdUbjJ5LTNtX3dBaEczTTVIejljMTduR1JEQWpmc0FqWHprV3IxMzRXTE0xNlBSUHdnYW84Qm5NQTRVRDFSMFF5UjZtSE56LTUyODdFRURQZTNqUlRySnYtTjBEUzh0cWlLNlNNd1VPWEZUUTN6dGswVUpXa2FSLXlJaThQdVkwNGRJUGhLWlFzbG16bTVCbzFJRmFlNFlVblBFb1k?oc=5",
-      "snippet": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+&nbsp;&nbsp;Fierce Biotech",
-      "matched_query": "antibody patent litigation"
     }
   ]
 }
