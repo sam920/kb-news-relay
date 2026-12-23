@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 75,
   "items": [
     {
       "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
@@ -13,19 +13,11 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "AstraZeneca Discontinues Volrustomig Program - PharmExec.com",
-      "source": "PharmExec.com",
-      "date": "Wed, 23 Dec 2026 14:43:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFhNRjJVamlrbEl6aENqMlZOTElsLUxaUS0wSFNwVjNIcEdDTThSb2xPZE8yTlhLQUt4LXpOZWE3TEUtVzRKNjhmN0t4ZHZ2OUt6SXBTM1R2cTE0Yzg3MG9kY1RCRllfc01ubHAxU0lITDNBWlJXTlhOQ0Y4OFF4NA?oc=5",
-      "snippet": "AstraZeneca Discontinues Volrustomig Program&nbsp;&nbsp;PharmExec.com",
-      "matched_query": "bispecific antibody clinical trial"
-    },
-    {
-      "title": "GSK halts enrollment for 5 ADC trials amid safety review - BioSpace",
-      "source": "BioSpace",
-      "date": "Tue, 22 Dec 2026 02:43:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2lJaWY0NDVYWGlyU3VjS2Q0LU1ud0laV1dWbTM4SkJmNmFJNFo3SkQ0SXR3Q05MdnAyM0VTeXlGMUtYazFQdzNrMF9hZnlhZTBTQnpRaGxRSWJPTEZXVHhieUJXRXFvYmNCWVdlOWlUT2V3eEs2WGhxcktySFV2UFJNNUdhdTliMGNEYUJNazdjTzFDSmtmd2VKV0F6REk?oc=5",
-      "snippet": "GSK halts enrollment for 5 ADC trials amid safety review&nbsp;&nbsp;BioSpace",
+      "title": "GSK pauses enrollment in all trials of much-hyped ADC to investigate cases of fatal sepsis - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "date": "Mon, 21 Dec 2026 14:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0d6WTJSajB2R3hpajVoZkJIMFI4RXdJTGp3bDJDTjdIc082bnVlLTZMajVHOU9nLTdXMEZHYU1Bdm9RV3hxWk9NRHZUS3A1VUF6MUp0dVpmYTY2WDlSOHNuQ3FGUWVmRmxoZ2QxMExhS1pDTkZ4Y1BVSlY5UmRDLWNiRzN0MkxhdmZ0QWxQSFRJelBmaUxqbXp0LTNuM09haW14bk1yRFg?oc=5",
+      "snippet": "GSK pauses enrollment in all trials of much-hyped ADC to investigate cases of fatal sepsis&nbsp;&nbsp;Fierce Biotech",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -53,11 +45,11 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
-      "source": "News-Medical",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
-      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
+      "title": "9 of 26 Online Compounded Tirzepatide and Semaglutide - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "date": "Wed, 23 Dec 2026 18:45:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQU3Vob3BvaUhMZUMwdTduNE1QOWM2QjhPR2d2eWN1N3FsMkNEczVwSjI0T0h4enhRU2pCS0FPUzNmV2VUR2lIa3IxNTdtVWl0SFFlekZlcFNQTkpFYm9uZ3RsYUdCanlDM2NJQy0ybDRoS1JDQTRWdllZSWR1SmZNcHBVbXVzbzB2djEzczM5aEJYSE14T0E5WFlNM0tnUVQ4Ni1vV21NejFRVWlJNTdnTE1rNEItLTM2czFMR1AwanBOMWFFcEJndTRMREExbFhrOGduZ3FHUndzWUthZTZIUEJVamRBSkltQ09jbWsxc3R6aERpbEY1ZjYzLW8zSlhkRmNUSnpqSkZrLWdSblJsLVRHR0dibGhYeXRF?oc=5",
+      "snippet": "9 of 26 Online Compounded Tirzepatide and Semaglutide&nbsp;&nbsp;GlobeNewswire",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -77,11 +69,11 @@
       "matched_query": "antibody patent litigation"
     },
     {
-      "title": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar - Reuters",
-      "source": "Reuters",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
-      "snippet": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar&nbsp;&nbsp;Reuters",
+      "title": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar - scanx.trade",
+      "source": "scanx.trade",
+      "date": "Wed, 23 Dec 2026 19:08:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVBweFgxQlFOMnRaUElnVmZtYTNha0RSVXlnRWZfam5mZTJ0YW10Mnh5UjRWWm56dkxXWC10QkdiYnhDYUN5S1ZwWjZNZ3pOR1lPYzMxclRZMFV4cUhPZFlmYnlXeVFFaE54MTJBODcyMEdveklfUThaTHVna2VXNGttdWNUSVpkMWJvejdXQkFtbXM2aTlPZlVubWFTT3h6SGdLR29PeXJaVjJhVzJnckE0cXY1cm15bXpR?oc=5",
+      "snippet": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar&nbsp;&nbsp;scanx.trade",
       "matched_query": "biosimilar patent settlement"
     },
     {
@@ -125,11 +117,11 @@
       "matched_query": "重组蛋白 药物 研发"
     },
     {
-      "title": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品 - 摩熵医药",
+      "title": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽 - 摩熵医药",
       "source": "摩熵医药",
-      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
-      "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRWpwSzRiMW16Z2xPaEtGMWxnNEdfX3UtZ0YxaDl3emNjanJsWEtuakFlTkk3RkdLNnJtSlZKajQzR0l0MGNVOUZlaTItNUZzYmVtdkdISQ?oc=5",
+      "snippet": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
@@ -141,19 +133,11 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "New Immunotherapy Slows Multiple Myeloma Progression in Phase III Trial - Cancer Health",
-      "source": "Cancer Health",
-      "date": "Tue, 22 Dec 2026 09:13:07 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmlJVHJ1M1JJTnJlRTQxNUhvMFF1cjEtVXNaR0xxOHVRUjBubG5EdkdHSk1fMHVONnpqM2NBNnVRZHV3WDJ6b1lhUWN5azNsTExnTm9IRWpmNFU1MkUyRGdZZm5VWGk1alFXOXJvX3l2dktGRFFyVHhIOVNJZEtsUF9iZjY1RkJLaFdkSU5TM2lvbEduWDFmbnVvczdsa2RYMkhoQVhZckw?oc=5",
-      "snippet": "New Immunotherapy Slows Multiple Myeloma Progression in Phase III Trial&nbsp;&nbsp;Cancer Health",
-      "matched_query": "bispecific antibody clinical trial"
-    },
-    {
-      "title": "Ipsen strengthens oncology pipeline through exclusive - GlobeNewswire",
-      "source": "GlobeNewswire",
-      "date": "Mon, 21 Dec 2026 06:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUFdqV0tGNWZPSmR1OHN6VmdEZTY4M19VTDMxaVBfamNMbjg0Q0VOc2Z0RWVXU3hrSjdscEw4c1dkRWgwNzhxTG9MdW91Y1JGV3Z3ZG5pSUNMcWVOUW5IZUtZV0EzTC1rY29NVWIzVUYwN184RHVabDhkX2JFTmNaWUl2WllPX196dDRxYzdXVnBkYWg1UmpoTjV3VkhJWm54bVNCWnl5dHpmV2NXTTF4MUZYR0hhRzgtREFBTzdDWmJUWHdpWTBNUnpja3JRWnJvTGNtNnhjZE9zU3NfeWdmdEprdzlNYk4tX091ZkRXVFByLUhBS0RPOXFiV0JNZjZnYzBzUGpvbFVob19FLWtnU3M1eEQ0QlMwR3RlaE9vQzlCUVVOQk9HNnphUU1yUDVUSERF?oc=5",
-      "snippet": "Ipsen strengthens oncology pipeline through exclusive&nbsp;&nbsp;GlobeNewswire",
+      "title": "GSK halts enrollment for 5 ADC trials amid safety review - BioSpace",
+      "source": "BioSpace",
+      "date": "Tue, 22 Dec 2026 02:43:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2lJaWY0NDVYWGlyU3VjS2Q0LU1ud0laV1dWbTM4SkJmNmFJNFo3SkQ0SXR3Q05MdnAyM0VTeXlGMUtYazFQdzNrMF9hZnlhZTBTQnpRaGxRSWJPTEZXVHhieUJXRXFvYmNCWVdlOWlUT2V3eEs2WGhxcktySFV2UFJNNUdhdTliMGNEYUJNazdjTzFDSmtmd2VKV0F6REk?oc=5",
+      "snippet": "GSK halts enrollment for 5 ADC trials amid safety review&nbsp;&nbsp;BioSpace",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -173,19 +157,19 @@
       "matched_query": "biosimilar approval"
     },
     {
-      "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss - The New York Times",
-      "source": "The New York Times",
-      "date": "Thu, 17 Dec 2026 22:43:10 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
-      "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
+      "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss - CNN",
+      "source": "CNN",
+      "date": "Fri, 18 Dec 2026 01:01:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RbEw5NE9zYjBkVlhWYmQwcmxuZDg1eHo0dnBJR2J4T1BleHB2V2trMHJJZ2tDT0FPNnZWZHRzWlNQWlpZUk1XZ3NVTjZCTmtFUlVtT3J1RTJNT3dtLXhNbjVJUjQtN08tSmVxTXFRN1pqeVZO?oc=5",
+      "snippet": "FDA approves combination GLP-1 drug, offering a new option for weight loss&nbsp;&nbsp;CNN",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo - EIN News",
-      "source": "EIN News",
-      "date": "Sun, 20 Dec 2026 21:04:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUDlucTlfOVA0MFQ4aFBNc09JTEQ2X3NVOGwwTFlReUR4YUZfZE1rc29fQVRtdEpoUVYzMzJ5cUlTNWtjRGU2OHRxV0lOUzRITXVCTGFjMUlzSkRsTGt2aW82WWp6NDZMdi1vLXYxaUFyQUtfckduU0Vhd2otYmJoMmp0WnZoT0daWm1hYThPY3ZxSG9nRlhJTUZJT3BNN1BsWUJLVklzd3UwU3YwaWU5ZHhXTlQyYnlfUzFqMXZRMG5rb3FiY25yUmdyRjJkX1FoR1pqSFpWTktQYWtDczFWcGhYeFVYUkpvOS1NTXVzaFM?oc=5",
-      "snippet": "Men’s and Women’s Telemed Champion Personalized Weight Loss With Semaglutide, Tirzepatide, Zepbound, Wegovy and Foundayo&nbsp;&nbsp;EIN News",
+      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
+      "source": "News-Medical",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
+      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -195,6 +179,22 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+ - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlpFWXdUbjJ5LTNtX3dBaEczTTVIejljMTduR1JEQWpmc0FqWHprV3IxMzRXTE0xNlBSUHdnYW84Qm5NQTRVRDFSMFF5UjZtSE56LTUyODdFRURQZTNqUlRySnYtTjBEUzh0cWlLNlNNd1VPWEZUUTN6dGswVUpXa2FSLXlJaThQdVkwNGRJUGhLWlFzbG16bTVCbzFJRmFlNFlVblBFb1k?oc=5",
+      "snippet": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+&nbsp;&nbsp;Fierce Biotech",
+      "matched_query": "antibody patent litigation"
+    },
+    {
+      "title": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar - Reuters",
+      "source": "Reuters",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
+      "snippet": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar&nbsp;&nbsp;Reuters",
+      "matched_query": "biosimilar patent settlement"
     }
   ]
 }
