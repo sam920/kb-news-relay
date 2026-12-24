@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 65,
+  "total_raw": 80,
   "items": [
     {
       "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
@@ -21,11 +21,19 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Molecular engineering approaches to half-life extension of therapeutic biomolecules - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 20 Mar 2026 11:46:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxQNXlqY3h6RHdDRHhCWHdpZ1JhdjUwSV9YWk1fWXFaOTBkTVFrZEx1bGU1QnZ2T1N1SzF4d3BaM2RJZVdRV250VExqV3BJd095MTNVR25iSTlBQmJtTFJNbEJKOW9ET2Z6UFdDaHFLNEp0cVFPNlZnVDV6bV91d1R4bXZJZFBQR0dsTGVNVXd0UHZo?oc=5",
-      "snippet": "Molecular engineering approaches to half-life extension of therapeutic biomolecules&nbsp;&nbsp;Frontiers",
+      "title": "GSK halts enrollment for 5 ADC trials amid safety review - BioSpace",
+      "source": "BioSpace",
+      "date": "Tue, 22 Dec 2026 02:43:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2lJaWY0NDVYWGlyU3VjS2Q0LU1ud0laV1dWbTM4SkJmNmFJNFo3SkQ0SXR3Q05MdnAyM0VTeXlGMUtYazFQdzNrMF9hZnlhZTBTQnpRaGxRSWJPTEZXVHhieUJXRXFvYmNCWVdlOWlUT2V3eEs2WGhxcktySFV2UFJNNUdhdTliMGNEYUJNazdjTzFDSmtmd2VKV0F6REk?oc=5",
+      "snippet": "GSK halts enrollment for 5 ADC trials amid safety review&nbsp;&nbsp;BioSpace",
+      "matched_query": "ADC antibody drug conjugate news"
+    },
+    {
+      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
+      "source": "BioTechniques",
+      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
+      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
@@ -45,11 +53,11 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk - The American Journal of Managed Care",
-      "source": "The American Journal of Managed Care",
-      "date": "Wed, 23 Dec 2026 21:24:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWpUVExtb3JLblAwMHNzMGNvZUJwYW5RUnRoNUhEd1J5YzZyM2JiT01qY0JxX2FvMVVEQjd0N2U1VlhkbkdhQTBhWkEyN2VxaF92X3plT3FrNUFXb0o1RDdOb09ESUc2Q192UUh5Qnd1TTA2X0xGSkZHQWZFd0xyMG9vVzh4bXYweUdpeFlRMmt4bmtJRlBUUUpn?oc=5",
-      "snippet": "Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk&nbsp;&nbsp;The American Journal of Managed Care",
+      "title": "Semaglutide and tirzepatide estimated to be cost-effective for overweight and obese patients in the military health system - 2 Minute Medicine",
+      "source": "2 Minute Medicine",
+      "date": "Thu, 24 Dec 2026 19:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUnlfbmw1bWF2eS1vWHJCd3h0X2o5V0RmLWxweVdWSk93cS1mOTlNUHlublQ5SXM3NFdPb1ZUWmdZOEQyQkN4RHpGS0R6NVNqTXBKUkFDT2JDdmhtRGVoNU1qeHlibjUyUEdvV2RBZ3JWSmtKOXB0UFRYeUc2c090WFF5Uzl6MDViTW1iUUhiWmJncm8xTXhiMVAtdWFrSzRpeUFCMEtSZEVkc3BHbEppYXJ0QVU0YUEtOWc4VmFHamFPQWRxRHdxQ09scVhzbW40REh3ai1sb0RpeXFtX20yenp4aHk2YVZuRU53?oc=5",
+      "snippet": "Semaglutide and tirzepatide estimated to be cost-effective for overweight and obese patients in the military health system&nbsp;&nbsp;2 Minute Medicine",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -93,6 +101,22 @@
       "matched_query": "重组蛋白 抗体 专利 授权"
     },
     {
+      "title": "医疗与消费周报——抗体药物：市场扩容与技术路线升级并行 - 证券之星",
+      "source": "证券之星",
+      "date": "Sun, 06 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpa2hsLXJxX3EwX1hGMWtSOVpobENRQTBnVGJOOS1wbkt3NUYtdVQ0QmV1elhPaUdrVGRVVlZ5cmRZU1dNVDNJaGFZbEEtaXJValBiVXplaFUwdVBHck5UQw?oc=5",
+      "snippet": "医疗与消费周报——抗体药物：市场扩容与技术路线升级并行&nbsp;&nbsp;证券之星",
+      "matched_query": "抗体药物 审批 临床 2026"
+    },
+    {
+      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富",
+      "source": "东方财富",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKQVRFN09JMmNHRXJIdm0zRG42bEpGbGR1NHhyTGl2NGw2anplWEhoZy1hZXlXMHZXVWtudjI2STU4dktXY0M1TFVUcnhsZXlEbDVHUGlHVmt6TTd5VVBoNg?oc=5",
+      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富",
+      "matched_query": "生物类似药 上市 进展"
+    },
+    {
       "title": "石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地 - 摩熵医药",
       "source": "摩熵医药",
       "date": "Wed, 30 Sep 2026 07:00:00 GMT",
@@ -117,19 +141,27 @@
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "Bleaching Away Cancer? Disappointments for Big Pharma; Ultrasound for Brain Cancer - MedPage Today",
-      "source": "MedPage Today",
-      "date": "Wed, 23 Dec 2026 20:53:03 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUkZKYkVpXzJJNlpRUkpZazNUeFNiM0VaMFVsQXNMZGZRTVZUaWtNbU9GdDkwZkYzal9aeFotZXFxckpZZEhHOTRlTUZuTmZXbWtaempxUEZkMjc5YmVQUC1BVnVkLUJ4MmZhM01wQkVianJXaXc?oc=5",
-      "snippet": "Bleaching Away Cancer? Disappointments for Big Pharma; Ultrasound for Brain Cancer&nbsp;&nbsp;MedPage Today",
+      "title": "MacroGenics cuts midstage cancer bispecific following serious side effects - Fierce Biotech",
+      "source": "Fierce Biotech",
+      "date": "Tue, 22 Dec 2026 13:28:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3lVdDZVQ1RiLVhTd3Z1dzgtOHdKQ0FvUG1Hek0xSEdVTVozSTRHaU1OSTMyYWxKMWFlUXh5blBpcDc2ZVVHUk85a2xTdlV3QWZJazlrb25nUXMzeENYQ3lMNExsTFVfSTRPSWdhZzRhMGVYcnpsdGxXOFI5ODJRRl9LV1A2QzJoZmRHMVp0c1pQVzhwakppYWEtMG85ZXR6UURsVGh4d1NtSmdrbTNlOUhSaw?oc=5",
+      "snippet": "MacroGenics cuts midstage cancer bispecific following serious side effects&nbsp;&nbsp;Fierce Biotech",
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
+      "title": "Exploring CEA-Targeted Antibody-Drug Conjugate Therapy in Previously Treated Advanced NSCLC - CancerNetwork",
+      "source": "CancerNetwork",
+      "date": "Wed, 23 Dec 2026 13:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN01sSmd0d1MtcldjQ0dBeHdVRFVqZHNFVVRKYVZ6X1NkVkcyczJnZHJLT0owUmZjbFJXZEp2VGJmby02MTZRTk1NZ0tuMFh1bFdMMjRoLVVPTkNtUG5ra00ySFhfLTJpRmZub1RVaThFQkprN1FCenM0OEJud2hsUzNBbVZCQ0VlYklDTDFka0lmWE0wVC05TkZ5MHgtNzZGSHF1VGh0SzB0MWFZUFQ3aHloMWZqTmk5Q0w5cWZqbzNoQ3JtcHJ0Qg?oc=5",
+      "snippet": "Exploring CEA-Targeted Antibody-Drug Conjugate Therapy in Previously Treated Advanced NSCLC&nbsp;&nbsp;CancerNetwork",
+      "matched_query": "ADC antibody drug conjugate news"
+    },
+    {
+      "title": "Unlocking cell surface protein research with site-specific labeling - BioSpace",
+      "source": "BioSpace",
+      "date": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnpkOHk1MERTV1NwSHMxN21oc3hWS1NpNnhwVS1RMHlWeDhRakxyemtGNGYtUmhPUjloZC1Wam42blctaVFMaXFOdHg1dzRud2RvcThLLUpPNHlmbV80Tzc5SjdnV0lsYkI1UXgtZ1NsZ1VrVGdvUVZXQ0dxams2Y094LXhrQXBfUzVjVW9vSTJjbHpRZTM4?oc=5",
+      "snippet": "Unlocking cell surface protein research with site-specific labeling&nbsp;&nbsp;BioSpace",
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
@@ -149,11 +181,11 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
-      "source": "News-Medical",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
-      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
+      "title": "Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk - The American Journal of Managed Care",
+      "source": "The American Journal of Managed Care",
+      "date": "Wed, 23 Dec 2026 21:24:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWpUVExtb3JLblAwMHNzMGNvZUJwYW5RUnRoNUhEd1J5YzZyM2JiT01qY0JxX2FvMVVEQjd0N2U1VlhkbkdhQTBhWkEyN2VxaF92X3plT3FrNUFXb0o1RDdOb09ESUc2Q192UUh5Qnd1TTA2X0xGSkZHQWZFd0xyMG9vVzh4bXYweUdpeFlRMmt4bmtJRlBUUUpn?oc=5",
+      "snippet": "Starting Semaglutide or Tirzepatide Linked to Lower Sleep Apnea Risk&nbsp;&nbsp;The American Journal of Managed Care",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -163,38 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
-      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar - scanx.trade",
-      "source": "scanx.trade",
-      "date": "Wed, 23 Dec 2026 19:08:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVBweFgxQlFOMnRaUElnVmZtYTNha0RSVXlnRWZfam5mZTJ0YW10Mnh5UjRWWm56dkxXWC10QkdiYnhDYUN5S1ZwWjZNZ3pOR1lPYzMxclRZMFV4cUhPZFlmYnlXeVFFaE54MTJBODcyMEdveklfUThaTHVna2VXNGttdWNUSVpkMWJvejdXQkFtbXM2aTlPZlVubWFTT3h6SGdLR29PeXJaVjJhVzJnckE0cXY1cm15bXpR?oc=5",
-      "snippet": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar&nbsp;&nbsp;scanx.trade",
-      "matched_query": "biosimilar patent settlement"
-    },
-    {
-      "title": "Antibody-drug conjugate patents uk: 2026 guide - Global Advisory Experts",
-      "source": "Global Advisory Experts",
-      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQTlzU1Zka1Rpa1RkTG9udElvenRIZUVISFZucVpKN2hfOUhiUmJSaXhJWThVWUlRaWs0MEJ6RXVQOHJTYTlyY3lOSksyWklzbFdyTEdzYm9sWVpjZlRrUDVmY2pZUUJIb0hqY1hIVVZxYkg3cnNvaHVrQ2RKRWFLX3ZHNy00VkpTSGJ3aTVSQldTUm8?oc=5",
-      "snippet": "Antibody-drug conjugate patents uk: 2026 guide&nbsp;&nbsp;Global Advisory Experts",
-      "matched_query": "ADC patent dispute"
-    },
-    {
-      "title": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期 - 京报网",
-      "source": "京报网",
-      "date": "Fri, 27 Mar 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yRFhhVW9fT2E5ZGsxdzBab0pHS2lVWmJfTFoxQThTQ0cyUG5iUHJqVmg2d1pEQVk2czJoN291TjIySTB4V0FmenRFbEVONXQxc3N6amZlWFdGYzJJNVhfdXpBNTNMNUNzX3NfWkJIY1FsQQ?oc=5",
-      "snippet": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期&nbsp;&nbsp;京报网",
-      "matched_query": "重组蛋白 抗体 专利 授权"
     }
   ]
 }
