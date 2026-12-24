@@ -1,17 +1,9 @@
 {
   "date": "2026-12-24",
   "topic": "肽类产品",
-  "total": 24,
-  "total_raw": 25,
+  "total": 20,
+  "total_raw": 20,
   "items": [
-    {
-      "title": "FDA Approves First GLP-1, Amylin Combination for Obesity - Drug Topics",
-      "source": "Drug Topics",
-      "date": "Mon, 21 Dec 2026 15:24:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5",
-      "snippet": "FDA Approves First GLP-1, Amylin Combination for Obesity&nbsp;&nbsp;Drug Topics",
-      "matched_query": "GLP-1 drug FDA approval"
-    },
     {
       "title": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions - Nature",
       "source": "Nature",
@@ -23,17 +15,17 @@
     {
       "title": "Semaglutide and tirzepatide estimated to be cost-effective for overweight and obese patients in the military health system - 2 Minute Medicine",
       "source": "2 Minute Medicine",
-      "date": "Thu, 24 Dec 2026 19:30:00 GMT",
+      "date": "Thu, 24 Dec 2026 19:31:06 GMT",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUnlfbmw1bWF2eS1vWHJCd3h0X2o5V0RmLWxweVdWSk93cS1mOTlNUHlublQ5SXM3NFdPb1ZUWmdZOEQyQkN4RHpGS0R6NVNqTXBKUkFDT2JDdmhtRGVoNU1qeHlibjUyUEdvV2RBZ3JWSmtKOXB0UFRYeUc2c090WFF5Uzl6MDViTW1iUUhiWmJncm8xTXhiMVAtdWFrSzRpeUFCMEtSZEVkc3BHbEppYXJ0QVU0YUEtOWc4VmFHamFPQWRxRHdxQ09scVhzbW40REh3ai1sb0RpeXFtX20yenp4aHk2YVZuRU53?oc=5",
       "snippet": "Semaglutide and tirzepatide estimated to be cost-effective for overweight and obese patients in the military health system&nbsp;&nbsp;2 Minute Medicine",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUl1anVGbWRDTnRCUVVGWkU3V1NLZkI4TVpVamVheHZEWV9DSksyZC11NHpRcGl4b2g3TG9LUjNqcUNGamJYVUxHMWVWNnJZUzJKWFpaMHdqZ01Fb0M3LTJCcHZHR2sxOElyNk0wNFgtOW45endMcjRFcmZNd2ItSUwwSVdsUEN1Tkt6SnNuNGVWeVNjMTM0WW5mYmpoTWxzaVNhdTNLT1RNQQ?oc=5",
-      "snippet": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K&nbsp;&nbsp;Fierce Pharma",
+      "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings - The American Journal of Managed Care",
+      "source": "The American Journal of Managed Care",
+      "date": "Fri, 11 Dec 2026 21:30:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWNPbnhLUjBMSzZQX05CMndYNmVNNFNUUjI2R3ZMLUoyTU94ZGpNMGpOMGFLWHl0MEthYjV5dU5xZmVKOURZUXJkOHNGdkhEcjU5Y21jQjBPXzZrRS1tRTNJdUhqS0R4Ul9LLUQwSjVqUXZpaXBTb2d3aUZoeWpRR205b19PWV9FSnJuYzBDWW1oQ1h4WmlybTAzSHBfdzBjY1QtNUFXYk1Fb00?oc=5",
+      "snippet": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings&nbsp;&nbsp;The American Journal of Managed Care",
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
@@ -43,14 +35,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
       "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
-    },
-    {
-      "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss - The New York Times",
-      "source": "The New York Times",
-      "date": "Thu, 17 Dec 2026 22:43:10 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
-      "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
-      "matched_query": "GLP-1 drug FDA approval"
     },
     {
       "title": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks. - National Academy of Medicine | NAM",
@@ -69,11 +53,11 @@
       "matched_query": "semaglutide tirzepatide news"
     },
     {
-      "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings - The American Journal of Managed Care",
-      "source": "The American Journal of Managed Care",
-      "date": "Fri, 11 Dec 2026 21:30:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWNPbnhLUjBMSzZQX05CMndYNmVNNFNUUjI2R3ZMLUoyTU94ZGpNMGpOMGFLWHl0MEthYjV5dU5xZmVKOURZUXJkOHNGdkhEcjU5Y21jQjBPXzZrRS1tRTNJdUhqS0R4Ul9LLUQwSjVqUXZpaXBTb2d3aUZoeWpRR205b19PWV9FSnJuYzBDWW1oQ1h4WmlybTAzSHBfdzBjY1QtNUFXYk1Fb00?oc=5",
-      "snippet": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings&nbsp;&nbsp;The American Journal of Managed Care",
+      "title": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K - Fierce Pharma",
+      "source": "Fierce Pharma",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUl1anVGbWRDTnRCUVVGWkU3V1NLZkI4TVpVamVheHZEWV9DSksyZC11NHpRcGl4b2g3TG9LUjNqcUNGamJYVUxHMWVWNnJZUzJKWFpaMHdqZ01Fb0M3LTJCcHZHR2sxOElyNk0wNFgtOW45endMcjRFcmZNd2ItSUwwSVdsUEN1Tkt6SnNuNGVWeVNjMTM0WW5mYmpoTWxzaVNhdTNLT1RNQQ?oc=5",
+      "snippet": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K&nbsp;&nbsp;Fierce Pharma",
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
@@ -85,19 +69,11 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA approves new combination weight loss drug from Novo Nordisk - NBC News",
-      "source": "NBC News",
-      "date": "Thu, 17 Dec 2026 22:55:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHVfazU4Q0doRU1ZOVVHSVBQUmJvMy1nOHJWVVFhX25UMXI5UVM2clFtQTVSWlIzS0ozaDcxRm5vbEVCUXBWSDZxOGZUeDRNeWh1SkFiSWo2RXh4SWIyZ3FOSFhKZENadzVwX1lidFB1bTN1T2FEYjA2Zl9rekZIM3dBU3dXeW11X0E5NlQ3ZGlXTF9xbzhuelJWdnNfMDhROWFtYzRyd1l3ajJiS2d4MUlsQ3NlWWVyOFE?oc=5",
-      "snippet": "FDA approves new combination weight loss drug from Novo Nordisk&nbsp;&nbsp;NBC News",
-      "matched_query": "GLP-1 drug FDA approval"
-    },
-    {
-      "title": "Medical toxicologist answers seven common questions about trending peptide therapies - News-Medical",
-      "source": "News-Medical",
-      "date": "Thu, 17 Dec 2026 17:21:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSU1uRWlMdC1ObjZNdXZEMlJnVGtWUFgwUmdBa3BxLVdJaUtWTUl5b0dva0lRUVVJbEdzU2hIVnZ2dUk0LXIwV29PSFlTaVh6NjZJeEs4aVVzQndPQnBLN2ZKQmZoc2VMTUZwUXRreFBqbVp6Y1ZkbzhRUWN1S180eS1UbWFjZXJfQ1EyM1FFRjlWUC1GQ2g5VzkyWTdZSjNabC10YlR2enJrUXBWRFhYOWgyVFJfTUktZXNqV2czTHFOZWliRHRURE9GVTg?oc=5",
-      "snippet": "Medical toxicologist answers seven common questions about trending peptide therapies&nbsp;&nbsp;News-Medical",
+      "title": "Peptide Therapy for Prediabetes: What a New Trial Reveals - Diabetes In Control",
+      "source": "Diabetes In Control",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yM1FLaUFVdDNHdEVlYlpkMDNqeFc2UjI3NGUtYzQ2T29Ha0pPbXRmUlJGQThRRjAwTFdMbDJyZ3lEUHlyNjFBb0tuYlc3UFc2cFRlenhSeHhWdGV0RUdIbVFrNnk0bTBFNUY1UkhzOG9zNlJm?oc=5",
+      "snippet": "Peptide Therapy for Prediabetes: What a New Trial Reveals&nbsp;&nbsp;Diabetes In Control",
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
@@ -125,19 +101,11 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA approves Novo’s Glemway®, the first combination GLP-1 RA and amylin analog treatment for adults with obesity - Novo Nordisk",
-      "source": "Novo Nordisk",
-      "date": "Thu, 17 Dec 2026 22:46:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanJqWVJXbkR6eER2b202cFdPeG9WdGFMQlV0RkJUYmpuMzJDTFZULXdYa2RjOE1qTUEydk9vemI2WGFrSkdTcnNyUGhzU2VRcmFveWxfN0sxVENHVFFfYVRPYXZwUkxsdkFQazJWYUNtdndwUVVxeTNLWVhqbVUxOWpvQk02dFRZOWQ1N1ZB?oc=5",
-      "snippet": "FDA approves Novo’s Glemway®, the first combination GLP-1 RA and amylin analog treatment for adults with obesity&nbsp;&nbsp;Novo Nordisk",
-      "matched_query": "GLP-1 drug FDA approval"
-    },
-    {
-      "title": "Peptide Therapy for Prediabetes: What a New Trial Reveals - Diabetes In Control",
-      "source": "Diabetes In Control",
-      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yM1FLaUFVdDNHdEVlYlpkMDNqeFc2UjI3NGUtYzQ2T29Ha0pPbXRmUlJGQThRRjAwTFdMbDJyZ3lEUHlyNjFBb0tuYlc3UFc2cFRlenhSeHhWdGV0RUdIbVFrNnk0bTBFNUY1UkhzOG9zNlJm?oc=5",
-      "snippet": "Peptide Therapy for Prediabetes: What a New Trial Reveals&nbsp;&nbsp;Diabetes In Control",
+      "title": "Medical toxicologist answers seven common questions about trending peptide therapies - News-Medical",
+      "source": "News-Medical",
+      "date": "Thu, 17 Dec 2026 17:21:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSU1uRWlMdC1ObjZNdXZEMlJnVGtWUFgwUmdBa3BxLVdJaUtWTUl5b0dva0lRUVVJbEdzU2hIVnZ2dUk0LXIwV29PSFlTaVh6NjZJeEs4aVVzQndPQnBLN2ZKQmZoc2VMTUZwUXRreFBqbVp6Y1ZkbzhRUWN1S180eS1UbWFjZXJfQ1EyM1FFRjlWUC1GQ2g5VzkyWTdZSjNabC10YlR2enJrUXBWRFhYOWgyVFJfTUktZXNqV2czTHFOZWliRHRURE9GVTg?oc=5",
+      "snippet": "Medical toxicologist answers seven common questions about trending peptide therapies&nbsp;&nbsp;News-Medical",
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
@@ -165,14 +133,6 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
-      "source": "TODAY.com",
-      "date": "Fri, 18 Dec 2026 16:15:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5",
-      "snippet": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight&nbsp;&nbsp;TODAY.com",
-      "matched_query": "GLP-1 drug FDA approval"
-    },
-    {
       "title": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
       "source": "Medical Economics",
       "date": "Fri, 11 Dec 2026 08:00:00 GMT",
@@ -195,6 +155,14 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclVjUDd2WUdKT2xtRUtFT3ltUHJ0SFQtdjN1Nl93S2F3Qy1ud19iY0M3ZjFnSHJPZF9WTG1XWTBDTVU2RjA2VHZQZDZVaWRKcjh4S04xUGJDV1NqWkI0aVZCdE5sUllwSkpudDdSdEtvcEVVRFRiN2w3STQ0T0RjMm1kWm1kUkxqeTl5Q3N2M3hMX1prY2dpZk9zV3NvU1RC?oc=5",
       "snippet": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 obesity diabetes new indication"
+    },
+    {
+      "title": "礼来“替尔泊肽（穆峰达）”又一新适应症（第5项）申报上市！ - ByDrug",
+      "source": "ByDrug",
+      "date": "Thu, 13 Nov 2025 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zUzJsWlVqQU95cnRMVWRTZmxKZmNqd2pVWmg0d0lwV1NyOTk0Yk9qeHhFOC1ReFU2djduWEkzbmp1WkZfS05PTkZvT0lKSkFndDlTZU9XTlU2ZEgwWW9kOFQzNmNuSVpEdjVZMXcyVmRYeUxuOWFxVzRmZlVsQQ?oc=5",
+      "snippet": "礼来“替尔泊肽（穆峰达）”又一新适应症（第5项）申报上市！&nbsp;&nbsp;ByDrug",
+      "matched_query": "GLP-1 多肽药物 审批"
     }
   ]
 }
