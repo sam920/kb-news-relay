@@ -2,15 +2,31 @@
   "date": "2026-12-25",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 82,
+  "total_raw": 93,
   "items": [
     {
-      "title": "Hiltzik: Years after Trump advocated consuming bleach to kill COVID, his FDA approves a dubious study claiming it can kill cancer - Yahoo",
-      "source": "Yahoo",
-      "date": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDhkamI5M0lieWcwMEU1RnJsR2VaQk1qdy1xWHhrODB3VXdQRFVNUHF4U2doTVYtd0ZTQUszNG00R1NLcnN1dnZYQlZ0MnI4Y1pxcVBxczZLS0xMOExxYW1GR3NJNEltR3dDQ1pmaUNrdGh5dXRfcEJQUjdKb1pQZ0Ywc3FqOWJwMExoX1IwYzZFZTBGMXlNdXNiczNOaDc2?oc=5",
-      "snippet": "Hiltzik: Years after Trump advocated consuming bleach to kill COVID, his FDA approves a dubious study claiming it can kill cancer&nbsp;&nbsp;Yahoo",
+      "title": "FDA Grants Priority Review to Personalized Melanoma Vaccine - AIM at Melanoma Foundation",
+      "source": "AIM at Melanoma Foundation",
+      "date": "Thu, 24 Dec 2026 14:03:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlB4Mmk4ajFETkZVVkcwUGt3WWQ1TzZVdTFrb0NRdldBMjdSM2hjUlM4RTdKZFI3V0I5SWxvOHRDbWxLbjk3ZlI5SHhsUjh2Z0VEV0hfek1pR1BsNW1uV3ZPOGRMdGVBQ284WUZnakwxTlBSd2EwSFZRbWhsS3pENE01V1R5NVRtd25iNTJQTU1mMmdG?oc=5",
+      "snippet": "FDA Grants Priority Review to Personalized Melanoma Vaccine&nbsp;&nbsp;AIM at Melanoma Foundation",
       "matched_query": "vaccine FDA approval clinical trial"
+    },
+    {
+      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
+      "source": "CEPI",
+      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
+      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
+      "matched_query": "mRNA vaccine new development"
+    },
+    {
+      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
+      "source": "FirstWord Pharma",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
+      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles - Nature",
@@ -93,11 +109,11 @@
       "matched_query": "mRNA vaccine market size forecast 2026"
     },
     {
-      "title": "Current status and prospects of self-amplifying messenger RNA (aaRNAm) vaccines against SARS-CoV-2 - www.elsevier.com",
-      "source": "www.elsevier.com",
-      "date": "Fri, 18 Sep 2026 11:40:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTVfdXkwb3Nsc2loVGZNV01XSS1RV3h0TDlOQ0FpVl81YjJVSkhrNjNoVUhHU3diOW1DMzZ1MWQtZzdfSzcwaHZXTFVYSE05NzdVaElENUphTVZkdFQ5b1FMZ0YwMFIwWUYyUG95VXJnS25yR2ZjM3paczNyWTRSVUR3dG9XVWc3dmNVbXA2Uk0wSERmeHVsS1RCMlhGeFdFeFVBajNfMFQ1alBmSnhOUzN3c3dRNmp0MFNYTzJXd0hYMDBCQ29rNEF6aXBtaDR4b1BSYUlCUTJBME5ITGtIZnMtVnlXMEZlY0NHV19R?oc=5",
-      "snippet": "Current status and prospects of self-amplifying messenger RNA (aaRNAm) vaccines against SARS-CoV-2&nbsp;&nbsp;www.elsevier.com",
+      "title": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership - AllSci",
+      "source": "AllSci",
+      "date": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25CeEE3NGNkMkY3dVBzdVM5SWQ0WXBuem5wejJ5SEtwLWFpTlV1bHI0NWRveUlteTdMQ0doS0lBR2t5NlYwUU9TTE4zbUpxcmdKd3IyU2dES1MtYzNyUXBmOEI4T0E4d0RkR0lFN0N2UnlxbTZGMlN1eVlrcGNMUGt1Uy0xOVFPLUhPcDV4YXZKRGV0c2FIUlFWM3VjY0k?oc=5",
+      "snippet": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership&nbsp;&nbsp;AllSci",
       "matched_query": "self-amplifying mRNA vaccine approval"
     },
     {
@@ -117,11 +133,11 @@
       "matched_query": "疫苗 审批 临床试验 2026"
     },
     {
-      "title": "沃森冻干带状疱疹病毒mRNA疫苗启动Ⅰ期临床试验 - 中国科技网",
-      "source": "中国科技网",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14LUpYTTlvWkN0TEhDX3AzMzhJeWQ4dTRqTExxQWN2a3NrdTcxM2hzVGlYS0tFb0lwUHBveWRqUjJ1N1VaeTRDVWU4cG9JdENaSnd1OEt2N2pEQi1qZ1B2a1ZDb0lwZ2IzQnBQak5OaVA?oc=5",
-      "snippet": "沃森冻干带状疱疹病毒mRNA疫苗启动Ⅰ期临床试验&nbsp;&nbsp;中国科技网",
+      "title": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EcHZtOHgyN0hnWXl1ams0eG91NEVCTk05c3UyN0JGVDM2VEFMY09CbnpPcWNvcW5adTJEVWNoRHkySjRTN0hZcnhacUpfSlVqNG92YUp5cG53QQ?oc=5",
+      "snippet": "华兰疫苗新型流感病毒mRNA疫苗临床获批，国内流感疫苗正式进入mRNA技术赛道&nbsp;&nbsp;摩熵医药",
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
@@ -149,52 +165,36 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "mRNA生产与细胞疗法需求支撑全球超纯核苷三磷酸市场增长至2035年 - IndexBox",
-      "source": "IndexBox",
-      "date": "Fri, 25 Dec 2026 01:46:15 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXhtZkQwdUVxNDVWcWJFVzhmR2pUcXNabmJaUGJTSTZWUnpYWERtQklybk9LNWUydWQzaGxBNl93dlhkSklEZm45RFRsQUJXNjZ1YlNwSklsV1h2SjllUHlPeUxycWk5NmtaRi1TT1dRTEVxbXhrSHRlYzdHY1A1RG9WOFBXQWhfUlk4Vk5yRDJrOHJEUTdSeF9sMlA2RXg1U182UXR6TTBzaEFDeGpUaVd4cmtmZmQ0ejdfYWxha1AwU0FVT0trVF9ISXZweERQcS1ZTjdJLTZMYkRXalBYMlczSzlaaFJT?oc=5",
-      "snippet": "mRNA生产与细胞疗法需求支撑全球超纯核苷三磷酸市场增长至2035年&nbsp;&nbsp;IndexBox",
+      "title": "南方财经全媒体集团 - 南方财经",
+      "source": "南方财经",
+      "date": "Fri, 18 Dec 2026 04:16:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyczZhTXVOZXdIZkhISjdsWnF6RjBMZHhxanphTEd5TFpSaklWWVhPU3dhZ1dwSVdpVk1JNVJQdVlmaWYzNEFCN0xpdEwzUnlIcTRveEZZRjlMNXhnd0pOZU1PMFlISUk?oc=5",
+      "snippet": "南方财经全媒体集团&nbsp;&nbsp;南方财经",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
-      "title": "FDA accepts Merck-Moderna’s cancer vaccine, Compass psilocybin treatment - BioSpace",
-      "source": "BioSpace",
-      "date": "Wed, 23 Dec 2026 13:01:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNck5EN3dadWlaZlV6ZzhLaFEtQTNJenFUT3ZBNnVKSmt2aEEtN0NFbHBiQXF6b2hiMEo2TVp2QS1mQ3dCTjZGOGhFczkzY0h2WHhJYnNzTGI3T0RJQWlMbXNSV1FURW55alBCelBSVi1IRF91VkhRbXlSTTI2WlVQLUtVOFctUmpndUU3T015VVdRZTNDbjI2WmZmWUhlWmp1?oc=5",
-      "snippet": "FDA accepts Merck-Moderna’s cancer vaccine, Compass psilocybin treatment&nbsp;&nbsp;BioSpace",
+      "title": "FDA Grants Priority Review to Merck and Moderna’s Personalized Cancer Vaccine for Melanoma - Law Commentary",
+      "source": "Law Commentary",
+      "date": "Tue, 22 Dec 2026 20:35:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1NodE8zMHoydmFNSFZGM0RCNEd0X2poTHBGa3AwaTZ0a293aU5TbkQtdFpnbzFGemFLVFIzQkpKcmNpZU5ncVBMRkp5RVFtbUFoeEpfNkt6SDFVVjQ1SEY0dk5mMm10akF2X19WUlo0T1o2UGhYY1VSMFd4Uy1hZjlqV01POVVoeWg4alcxRWhQOEFNSWNqWnZhdTU?oc=5",
+      "snippet": "FDA Grants Priority Review to Merck and Moderna’s Personalized Cancer Vaccine for Melanoma&nbsp;&nbsp;Law Commentary",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
-      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
-      "matched_query": "vaccine adjuvant novel adjuvant system"
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
+      "source": "Science Daily",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
+      "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
+      "matched_query": "mRNA vaccine new development"
     },
     {
-      "title": "The recent advances in vaccine adjuvants - Frontiers",
-      "source": "Frontiers",
-      "date": "Mon, 12 May 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
-      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
-      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit - Life Sciences IP Review",
-      "source": "Life Sciences IP Review",
-      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnF5VzZpcmRhT0NncmJSSGYxWW9ZMTREZkdFaFl5Nlh0REtLcXNab1p5bkVXaFZ5clJVOW5HZGxFME5NTHMybU5KWU9HeFdqeWZJVFJqd0E3Rm12LVp2ZFdyekFKak1VMGI3cEw3U0kwY0FFdXRCV2VHX2tadDRQemxOWmpuMUNaVFQyS203bDFmalhUV2lyMWpvaUEyaERCcUJRSnV3aXZxZnRyb3hWVExwUQ?oc=5",
-      "snippet": "Moderna fights to revive COVID-19 vaccine patents at Federal Circuit&nbsp;&nbsp;Life Sciences IP Review",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
-    },
-    {
-      "title": "Trinity team to repurpose injectable influenza vaccine into nasally delivered option - Trinity College Dublin",
-      "source": "Trinity College Dublin",
-      "date": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByTGVGX2xSdFlBY0lUTFVPckRZWVZWN1BicjFPOS1KZjNDS20yTjZNeGZQSlY2TTVmM01felF1MGRWOWZwOE9CY0R3cWhFLUh0dTdlR0dBUEVtTHNZMUoxRXJlSGw2U1R4LU11RXh3?oc=5",
-      "snippet": "Trinity team to repurpose injectable influenza vaccine into nasally delivered option&nbsp;&nbsp;Trinity College Dublin",
-      "matched_query": "vaccine adjuvant patent"
+      "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
+      "source": "Genetic Engineering and Biotechnology News",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
+      "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
+      "matched_query": "VLP vaccine pipeline"
     }
   ]
 }
