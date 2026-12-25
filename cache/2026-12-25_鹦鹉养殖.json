@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "topic": "鹦鹉养殖",
   "total": 24,
-  "total_raw": 72,
+  "total_raw": 69,
   "items": [
     {
       "title": "Nearly a million birds shipped from Africa to Asia in 15 years; canaries top the list - Mongabay",
@@ -59,14 +59,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EVW5reVpIMk1ab3BYUnU5UC1ONmxNcnhnbzZvSWs0RVJadmR0TXJFLUpGZDU5T0RKUFRMTkRmY0YzMkpyX1pGbUlrREtZaGlObGlhZjFRRTdQellVQ0pR?oc=5",
       "snippet": "Could this synthetic egg bring back extinct birds? Researchers urge caution&nbsp;&nbsp;Nature",
       "matched_query": "parrot incubation breeding technology"
-    },
-    {
-      "title": "What Species Are San Francisco’s Parrots? It’s Complicated. - Bay Nature",
-      "source": "Bay Nature",
-      "date": "Tue, 14 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0ZOeHRaUHFHU2ItTHhTR2NMNkxrbndvMDc4cHBBWmJNN0lOTlM1UE1LZUYtRE52Z2d6ai1pVVpuUnAwYUtUelp2eFZBdW1TY2lzOFlJa1dQc2NsZGV0aVJLa2IzQTJlWjhFMXJjYmRpcFJWUm9OdXk4YmJOdGFjVzMya0xYZEQ0YnpqNDdOb3F2dGlNT3BHRWtDLUtJRWF5VkYtUnRDaw?oc=5",
-      "snippet": "What Species Are San Francisco’s Parrots? It’s Complicated.&nbsp;&nbsp;Bay Nature",
-      "matched_query": "psittacine genomics genome breeding"
     },
     {
       "title": "Artificial nests give Hong Kong’s cockatoos a home – and a chance to study their behavior - Mongabay",
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXd3WXhJcndBa254Y2lOb2ZJZS1QNlNRNmFCRjhWSU5tV0RvRElPZHA5andMc0RReTQwZmhWWnJRcmFIZDlpbjJwaGpxZVdqRHd3UFZLT3JwMjZFejZ1c2VpYXVlNnZ0T1lEUTM0MGxIV1k2MXVPQ2wxMEs5cnN4LUc3Qm90X21maG9nZmNsYkFHTFhiWlZtT3ZtN0dTR1NhVElPSHZ1QXRGMGZzaDdRNlN4Smt6dw?oc=5",
       "snippet": "Artificial nests help Hong Kong’s rare cockatoos cope with a ‘housing crisis’&nbsp;&nbsp;Mongabay",
       "matched_query": "artificial nest box parrot conservation"
+    },
+    {
+      "title": "Egg-cellent advance: Frozen sperm enables embryo development in endangered Japanese bird - EurekAlert!",
+      "source": "EurekAlert!",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Y2lsbk1odTBIVVVGSmR6a2FhOVRCZl9IUUdlN0ZGaldldmZlcVlOQVI4cTl6QkdlSXpDem5lMFh1YnVsZGctMmYyV1dYbzczWFZOV1RfQXd6RkMt?oc=5",
+      "snippet": "Egg-cellent advance: Frozen sperm enables embryo development in endangered Japanese bird&nbsp;&nbsp;EurekAlert!",
+      "matched_query": "avian semen cryopreservation artificial insemination"
     }
   ]
 }
