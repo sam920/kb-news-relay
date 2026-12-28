@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 75,
   "items": [
     {
       "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
@@ -21,11 +21,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC - Pharmaphorum",
-      "source": "Pharmaphorum",
-      "date": "Tue, 22 Dec 2026 11:22:37 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjhuaHB6V1U4bk1EV19xbjNQNjExeFV5cjdSNU8ybzlBakszTzZiR2NGb0tVdmNBbHRsNmx6RGRzMGNfVTZwVTZxNk9tb1BvaXdLekpQdGtHdnJFbUd4Rnphb1N2UHlrNWNKOFN3TExKYjNES1o2Wko0XzBCWGpFTUJ4ZVZnd3NPNzhZ?oc=5",
-      "snippet": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC&nbsp;&nbsp;Pharmaphorum",
+      "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million - 더파마뉴스",
+      "source": "더파마뉴스",
+      "date": "Mon, 28 Dec 2026 07:20:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
+      "snippet": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million&nbsp;&nbsp;더파마뉴스",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -37,11 +37,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "Celltrion Secures Japanese Approval for Truxima Biosimilar - marketscreener.com",
-      "source": "marketscreener.com",
-      "date": "Mon, 28 Dec 2026 08:31:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXhaWlB5T2pkNm5uS01MLTdFMTlqaVo1TTVFa0R0ZmJJYUtWQUgwSkktblhvTnE4clZNaVRMMldpY0hhMkpyWE0yUmNJYzQwbkVlSWYzVDFVYnJEM1pDMEhXbFVKWWplSTJfZ3U3RWxRU0dBZnkzMzNKMXdBRFZqNVRYTU95Ulc4R1ljQkpyVXJkbVItRDlLcmVqSHJMeUsxRTdPREpSWEx6UTByYTBGaQ?oc=5",
-      "snippet": "Celltrion Secures Japanese Approval for Truxima Biosimilar&nbsp;&nbsp;marketscreener.com",
+      "title": "Senate Clears Bill Making Biosimilars Interchangeable by Default - Center for Biosimilars",
+      "source": "Center for Biosimilars",
+      "date": "Mon, 21 Dec 2026 20:37:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjlDTE5MenNxUl9GOUJBWkV1RUxibm1ud01PVXdBUExwSXQ2bFlBV1dzUzNPNEpKcVQwVXpPVzcyLTRaT21rQU9OZWVUSUgyV3Qwc09pU1poXzFxZy0yY3R5dXhBNEt3X2dFNHJCMmRYWURMeFJ2QjlTSzNucjdHa3VmRmlhSWRaWmZaVmJvT2xmeURCcWFPMXUzUUJSOE4xVzc1NTRvWUw2UQ?oc=5",
+      "snippet": "Senate Clears Bill Making Biosimilars Interchangeable by Default&nbsp;&nbsp;Center for Biosimilars",
       "matched_query": "biosimilar approval"
     },
     {
@@ -83,14 +83,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
       "snippet": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar&nbsp;&nbsp;Reuters",
       "matched_query": "biosimilar patent settlement"
-    },
-    {
-      "title": "Cancer Drugs: Antibody-Drug Conjugate Litigation - Legal 500",
-      "source": "Legal 500",
-      "date": "Tue, 22 Dec 2026 20:45:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVNGd3I1OVIyU09rUDJhWFBfNm9vd0dvY090ZnNmbVhYeWRNSFVQYVkwNFh1NHVBbTdzNk9LVmtBS1NtM2ZjU0phbHpxc0FoTzdyVWRtN0dKalVVTXJob2sxa2R3VXY2UVhCTjhBWmU0aEVwS2VHLXBwakJsR0x5TnBDakkya3ZQMER2dUtjU0NSYnpqZlFyWkkwaXcyNm9ZSE15NTFXa0xfQkFBWDBLVG93WGVCbk5zcEVJeW9n?oc=5",
-      "snippet": "Cancer Drugs: Antibody-Drug Conjugate Litigation&nbsp;&nbsp;Legal 500",
-      "matched_query": "ADC patent dispute"
     },
     {
       "title": "生物制造产业化的“势”与“为” - 人民日报",
@@ -149,11 +141,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Whitehawk licenses AbTis’ conjugation platform for dual-payload ADC development - AllSci",
-      "source": "AllSci",
-      "date": "Wed, 23 Dec 2026 10:29:20 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2hhcm1qem9wSUtOU2l1YnBRbVBiX0VpMWhtWWNUS0ZPbVo5RGxwWjR3aWhrbzgyV1MzaHpvT0dCcWdUTHlfcTFOVUFYUEZneE5WdGgzaW1yU0hFS0ZmQU5QVVkxNjdpYzlaTUdBdWFnNXRoVldzOHFjQ0l6X2ZsbmgwdncwalMzUnZ3UjVlYjJlRWszQVFCSkRwNU1QMkxNN2c?oc=5",
-      "snippet": "Whitehawk licenses AbTis’ conjugation platform for dual-payload ADC development&nbsp;&nbsp;AllSci",
+      "title": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC - Pharmaphorum",
+      "source": "Pharmaphorum",
+      "date": "Tue, 22 Dec 2026 11:22:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjhuaHB6V1U4bk1EV19xbjNQNjExeFV5cjdSNU8ybzlBakszTzZiR2NGb0tVdmNBbHRsNmx6RGRzMGNfVTZwVTZxNk9tb1BvaXdLekpQdGtHdnJFbUd4Rnphb1N2UHlrNWNKOFN3TExKYjNES1o2Wko0XzBCWGpFTUJ4ZVZnd3NPNzhZ?oc=5",
+      "snippet": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC&nbsp;&nbsp;Pharmaphorum",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -165,11 +157,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "Senate Clears Bill Making Biosimilars Interchangeable by Default - Center for Biosimilars",
-      "source": "Center for Biosimilars",
-      "date": "Mon, 21 Dec 2026 20:37:11 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjlDTE5MenNxUl9GOUJBWkV1RUxibm1ud01PVXdBUExwSXQ2bFlBV1dzUzNPNEpKcVQwVXpPVzcyLTRaT21rQU9OZWVUSUgyV3Qwc09pU1poXzFxZy0yY3R5dXhBNEt3X2dFNHJCMmRYWURMeFJ2QjlTSzNucjdHa3VmRmlhSWRaWmZaVmJvT2xmeURCcWFPMXUzUUJSOE4xVzc1NTRvWUw2UQ?oc=5",
-      "snippet": "Senate Clears Bill Making Biosimilars Interchangeable by Default&nbsp;&nbsp;Center for Biosimilars",
+      "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
+      "source": "Ophthalmology Times",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+      "snippet": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina&nbsp;&nbsp;Ophthalmology Times",
       "matched_query": "biosimilar approval"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
+      "source": "IPWatchdog",
+      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
+      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
+      "matched_query": "antibody patent litigation"
     }
   ]
 }

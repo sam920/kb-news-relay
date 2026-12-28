@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 93,
+  "total_raw": 85,
   "items": [
     {
       "title": "FDA Grants Priority Review to Personalized Melanoma Vaccine - AIM at Melanoma Foundation",
@@ -13,11 +13,11 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
-      "source": "Science Daily",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
-      "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
+      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
+      "source": "CEPI",
+      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
+      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
       "matched_query": "mRNA vaccine new development"
     },
     {
@@ -43,14 +43,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
       "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3V2clF1LUloc1lzRUR2NTJxVFdPOXluTnlQSUI3MjlVVzkzUk9ndkw5WExtZVJUeFg2TktINGV2dnJybTUxNENfaHUwQ0tEVHVaXzFTY3VCYTlabGRhWE5nODlZenZkeWNndnVzZ2Fzd2tmVWRRaEQ1LXBsZS1GTXQ0NGN5ZXJaQlZuRVRiaHk3czgzOUp4ckctMVdndnBtRmdXYXJiZFhERjg?oc=5",
-      "snippet": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
       "title": "The Indian Gensing ‘Ashwagandha,’ Gets US Patent For Vaccine Adjuvant - Legal 500",
@@ -85,14 +77,6 @@
       "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     },
     {
-      "title": "The mRNA wars are escalating with new claims from Arbutus - JUVE Patent",
-      "source": "JUVE Patent",
-      "date": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1lkODdtbDJyOFlHcGhCaTlBMkZ6dWpZWXFWZzV6bEpPem9ZM1hBSzFucDdfcVFEa1RVdnBhZS1qN3dmdFNXWl9vMklWWjFpQmthMTY3WG1QeHlUeFVjM1pHdlRfMjkyNkxJZ1FkY3ozQTRxamR2cDFXY3p5ZG54ZGwyVktrWlN2aUkzUXdZWEd3WEtMUUpZ?oc=5",
-      "snippet": "The mRNA wars are escalating with new claims from Arbutus&nbsp;&nbsp;JUVE Patent",
-      "matched_query": "Pfizer BioNTech LNP patent litigation 2026"
-    },
-    {
       "title": "Enhancing antibody levels and T cell activity of quadrivalent influenza vaccine by combining it with CpG HP021 - Nature",
       "source": "Nature",
       "date": "Sat, 28 Dec 2024 08:00:00 GMT",
@@ -107,14 +91,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0lRVkROWHRPaVhWMUFBUkNmeFYwVzhEMXlDSUM5Rmh4LUY4YnRNQlJoV2pjNW43ZFQ3aUxOS3pIVnNweFVtUlBCTnB0VzN5UjhQQ0FJTWMyeXl0eGE2d05VT3VILXRhaFRpdUk4RnBja2VWb21JMzgtTzE4RXRzMU45amJ5dw?oc=5",
       "snippet": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges&nbsp;&nbsp;Yahoo Finance UK",
       "matched_query": "mRNA vaccine market size forecast 2026"
-    },
-    {
-      "title": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership - AllSci",
-      "source": "AllSci",
-      "date": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25CeEE3NGNkMkY3dVBzdVM5SWQ0WXBuem5wejJ5SEtwLWFpTlV1bHI0NWRveUlteTdMQ0doS0lBR2t5NlYwUU9TTE4zbUpxcmdKd3IyU2dES1MtYzNyUXBmOEI4T0E4d0RkR0lFN0N2UnlxbTZGMlN1eVlrcGNMUGt1Uy0xOVFPLUhPcDV4YXZKRGV0c2FIUlFWM3VjY0k?oc=5",
-      "snippet": "Arcturus and CSL Seqirus terminate sa-mRNA vaccine partnership&nbsp;&nbsp;AllSci",
-      "matched_query": "self-amplifying mRNA vaccine approval"
     },
     {
       "title": "Enhancing the stability and translatability of synthetic circular RNA: design strategies and emerging challenges - Frontiers",
@@ -165,11 +141,11 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "mRNA生产产能扩张推动全球T7 RNA聚合酶市场增长，需求有望延续至2035年 - 新闻和统计 - IndexBox",
-      "source": "IndexBox",
-      "date": "Thu, 24 Dec 2026 07:31:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOFlobEVhMTZhOE9PRGs5MHItNGt2d3AweC1Za1JRTkwtUXhtd1NVb2JET0tXSmdFSk5HaDJzbFJSQ1RMODgwaVNQZTZqa2dwcWZhc01ISlBrazRjTE4wQXJOWmp5RURpcjBiMTF6bHBocmpHb2N2dDd4Q28takhya3hIX2RKRzZQbWVZWndCS3FOX3Y2ZWNqay11WmZZemxnREt2X21XbjhtbmtNMy1CLU80Vy1kZGt3dWFhSnhxQlQtT1doRkhEV29Md09nZTlBY0hsQWxpeUo?oc=5",
-      "snippet": "mRNA生产产能扩张推动全球T7 RNA聚合酶市场增长，需求有望延续至2035年 - 新闻和统计&nbsp;&nbsp;IndexBox",
+      "title": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场 - 财联社电报",
+      "source": "财联社电报",
+      "date": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaZ1ZPbnM1Y0dBX0lZTUZ1cmkxenRtcHpMZndnRkdqcFRseDlLMmgzdTNNMUNpaGxQMXFuaWg3Q09KUjVKWXc?oc=5",
+      "snippet": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场&nbsp;&nbsp;财联社电报",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
@@ -181,11 +157,11 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
-      "source": "CEPI",
-      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
-      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
+      "source": "Science Daily",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
+      "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
       "matched_query": "mRNA vaccine new development"
     },
     {
@@ -195,6 +171,30 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PTzU1T1NXUTJvQjNjS1NiOEVnWkZRNHVlaG1GMFhhN09MUmJNWjU2cUJkbDE3V3o3UnR3NGxYeVduRGlvdDRfTQ?oc=5",
       "snippet": "The Tiny Vaccine Lab With a $10 Million Head Start - and No Human Trial Yet&nbsp;&nbsp;yespress.io",
       "matched_query": "VLP vaccine pipeline"
+    },
+    {
+      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
+      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
+      "matched_query": "vaccine adjuvant novel adjuvant system"
+    },
+    {
+      "title": "The recent advances in vaccine adjuvants - Frontiers",
+      "source": "Frontiers",
+      "date": "Mon, 12 May 2025 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
+      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
+      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+    },
+    {
+      "title": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access - GenomeWeb",
+      "source": "GenomeWeb",
+      "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9ucTVIZnp4RHBINmNNUDQtd0N2SC1rNk9SaU9BN0Q4cU9XSU1WeU1ZN1JhdTdqSm5SclcyWTF2dzVmOVdjc0JSUlliUUhhRUU4LU1lV0VVN0dra1NvazVGQmdHd1VOLXkybWpLajd2c3BDOGtlM0hrY3hZNzhjaUhyZFYwTVd5dFN0U1d2UGRveXdZZmc?oc=5",
+      "snippet": "Merck Reassures Investors SubQ Keytruda Can Buoy Revenue Despite Patent Cases Affecting Access&nbsp;&nbsp;GenomeWeb",
+      "matched_query": "vaccine adjuvant patent"
     }
   ]
 }
