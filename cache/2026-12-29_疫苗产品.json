@@ -2,8 +2,16 @@
   "date": "2026-12-29",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 84,
+  "total_raw": 93,
   "items": [
+    {
+      "title": "Medical Breakthroughs Had an Incredible Year - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "date": "Mon, 28 Dec 2026 13:00:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjVhNWhkb2JhV3VHeEVxbkVyWUU0T2lYS1JXNy10TlRLclVLN0RFT1BJQ05xZmtEUS1uMzk4U1lOUVAtSTk3d1FqeS1RUkZqMzFSSjBHWmZTZVE4RWVKU0s4Rm80Nld2RldicC1IcGJJS21fazhnWk9aQ2dod2cxenNqbHhCcjRySXlSMUw4bDlpUXM3RHhvLUpoYUNsTk0?oc=5",
+      "snippet": "Medical Breakthroughs Had an Incredible Year&nbsp;&nbsp;Bloomberg.com",
+      "matched_query": "vaccine FDA approval clinical trial"
+    },
     {
       "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
       "source": "Science Daily",
@@ -37,11 +45,11 @@
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
     },
     {
-      "title": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3V2clF1LUloc1lzRUR2NTJxVFdPOXluTnlQSUI3MjlVVzkzUk9ndkw5WExtZVJUeFg2TktINGV2dnJybTUxNENfaHUwQ0tEVHVaXzFTY3VCYTlabGRhWE5nODlZenZkeWNndnVzZ2Fzd2tmVWRRaEQ1LXBsZS1GTXQ0NGN5ZXJaQlZuRVRiaHk3czgzOUp4ckctMVdndnBtRmdXYXJiZFhERjg?oc=5",
-      "snippet": "Sanofi opens new chapters in Pfizer, Moderna mRNA patent litigation sagas&nbsp;&nbsp;Fierce Pharma",
+      "title": "Moderna wins U.S. appeals ruling, avoiding $1.3B patent payment to Arbutus and Genevant - MLQ.ai",
+      "source": "MLQ.ai",
+      "date": "Tue, 29 Dec 2026 17:20:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm5KUTVzelU2Vm9MWWpSTW9TaHdxMXJBTVZGY1ZsN1ctRzNMYWxTZ3RUSENBYlk0QWJ1LTNRUVgzMmVtVmdWVi10TVBqcWxabkV5NUt0d19MVlJTZUJ4bXBTak10VkpIYkl3NWVFVW1tTHQydGN4cHRWaFFRRDY2QmJ4QzR2OHA5Z01hVDhob0NYMzQ0aEF0S2FDbkZjcWpNa2N4MUxR?oc=5",
+      "snippet": "Moderna wins U.S. appeals ruling, avoiding $1.3B patent payment to Arbutus and Genevant&nbsp;&nbsp;MLQ.ai",
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
@@ -53,19 +61,27 @@
       "matched_query": "vaccine adjuvant patent"
     },
     {
-      "title": "BioNTech Files Suit Against Moderna for Patent Infringement - PharmExec.com",
-      "source": "PharmExec.com",
-      "date": "Fri, 20 Feb 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0NLZldENGl1UkFfcEVJdGNfcVlKbnA0MVZ0SGxEMTNKSVhZcjVNZzI2c0Y2UDMyTDJ2Z1BVMFYzY2E2RFNVNUNoRkRGcThUTTlZUUExQnhHVjIxTlR3bm5STDZXUjI5N0V6TW9yTnhGalh0R0FVVVJoN3VjQTYtT0dXTjJkNWxaSUJoaS1Zcw?oc=5",
-      "snippet": "BioNTech Files Suit Against Moderna for Patent Infringement&nbsp;&nbsp;PharmExec.com",
+      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
+      "source": "Reuters",
+      "date": "Tue, 29 Dec 2026 19:17:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
+      "snippet": "Moderna avoids $1.3 billion payout in COVID vaccine patent case&nbsp;&nbsp;Reuters",
       "matched_query": "vaccine patent infringement lawsuit"
     },
     {
-      "title": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 04 Mar 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmEzMWdoSUpyS01henNtSWZfSG5VeVdaaXQtZ1VlMU1oSjhlQUlTSktIT25tWmlpQVlGWTF2QzdOQ3htSFpXbEZTRmRLU3AydE9qZFpmXzZKZlJzWGdTWkQ3UWwxMU9zRjBKcVJfUGhRR3p0VlczQWpPUGU5UGdIN2ZoTHlVd2VQS3dEdWo4SzdzMTRma1pBTg?oc=5",
-      "snippet": "Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute&nbsp;&nbsp;IPWatchdog",
+      "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
+      "source": "WSJ",
+      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0VGbTM5VUNtc0gyckhWZUt1c2otQjlFOTRDQ25nN1JHWkNuYTA3WkdPOFVBWDhCOWhqNzUtVjRyVGFRN09Ddlp4aGotSHdSRXJ6UGE1Q19RM3B6SkhxNmN2LWUzWXR5RW5tazA0UGR2NVk1VXNpaTFMVUdxUzEwWmxZdTFtamNITDJxaVNGYUl6M1d3Qm5JcW55S3dTd1d0bGl6bA?oc=5",
+      "snippet": "Pharma Industry Stares Down Biggest Patent Cliff in Decades&nbsp;&nbsp;WSJ",
+      "matched_query": "vaccine patent expiration"
+    },
+    {
+      "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement - CNBC",
+      "source": "CNBC",
+      "date": "Tue, 29 Dec 2026 17:05:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDNKdW55Z0lXSGZkWHNmajNDM0NCZzBWa0RNOUxDU2ItNmYtbjNGb3NwdnNuOWVVV0tYMkxpUUV6bmNsbTFoWGJ1eURmSUVWYURCQ2NVWnByQmFPRzQ4NlVuZ2xRWVRaOERqRlZIT3A4bXFMTWsxYWRjNmFaMkd4bFBrdV91bWtwVVpVWDVCX3NTUdIBlwFBVV95cUxPMEs1eTFRN2F6eDhYQWRVWWR6WGxFcmFGUFFLSmUzQnVhX3VVdzJ2SkphUzVnSy02ZEE1WTl4S1pOSlE3dDNhTm1LOTVVcXM0VkM4bng3S3NJeUdyWTM4WjZxVmNKNU81UjVRVzI2RUFUODRNcnJhUWxPT3czTGhGMTNEUWs5cElUWFV3Uk1NZnJjMVdxWnNV?oc=5",
+      "snippet": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement&nbsp;&nbsp;CNBCModerna Wins Appeal in Arbutus, Genevant Patent Case&nbsp;&nbsp;WSJModerna Prevails in Federal Circuit Appeal in Arbutus/Genevant Patent Litigation&nbsp;&nbsp;The Detroit NewsModerna lands huge win from",
       "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     },
     {
@@ -133,11 +149,11 @@
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
-      "title": "代理做减法、自研做加法：智飞生物打开价值增长新通道_公司新闻_财经 - 证券之星",
-      "source": "证券之星",
-      "date": "Tue, 29 Dec 2026 08:14:59 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KbFJYSnJFUzAtX0V4b1hWaHpQd1Z4VnNOaFM2QmluMFZKTDdTeHNZVEVLeU1MVWxtRTRqM0Y4a3NsS2FOaEstOXg4TnVLUlg2cEVHY09IdFFXS3FUdTh6MA?oc=5",
-      "snippet": "代理做减法、自研做加法：智飞生物打开价值增长新通道_公司新闻_财经&nbsp;&nbsp;证券之星",
+      "title": "盘点2026丨聂勇战教授：2026年度肿瘤疫苗研究进展 - 肿瘤界",
+      "source": "肿瘤界",
+      "date": "Tue, 29 Dec 2026 12:17:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44VkktR2JDQVlHSUgtMm5ySG15S2YzZUtFa2d0cXhTeUxGOGRGdkVZZGhzNWQ5OFBUd2MyNUlFYndjaHQ1MElkNkRjM2dMdFhxQmZ5Wk9EMVlZZjRlM3Nmd000MzZ3YWc3M2prMnlB?oc=5",
+      "snippet": "盘点2026丨聂勇战教授：2026年度肿瘤疫苗研究进展&nbsp;&nbsp;肿瘤界",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -157,6 +173,14 @@
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
+      "title": "FDA Grants Priority Review to Personalized Melanoma Vaccine - AIM at Melanoma Foundation",
+      "source": "AIM at Melanoma Foundation",
+      "date": "Thu, 24 Dec 2026 14:03:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlB4Mmk4ajFETkZVVkcwUGt3WWQ1TzZVdTFrb0NRdldBMjdSM2hjUlM4RTdKZFI3V0I5SWxvOHRDbWxLbjk3ZlI5SHhsUjh2Z0VEV0hfek1pR1BsNW1uV3ZPOGRMdGVBQ284WUZnakwxTlBSd2EwSFZRbWhsS3pENE01V1R5NVRtd25iNTJQTU1mMmdG?oc=5",
+      "snippet": "FDA Grants Priority Review to Personalized Melanoma Vaccine&nbsp;&nbsp;AIM at Melanoma Foundation",
+      "matched_query": "vaccine FDA approval clinical trial"
+    },
+    {
       "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
       "source": "CEPI",
       "date": "Wed, 28 Oct 2026 10:01:49 GMT",
@@ -171,30 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbjJ5VkxUeGVjaWR1TkhUeWFhazI3aUhQakFZcTF1SXYyWmE0ZW5nNkRzMkFrVkVLa1RtdXFaRGtESFo5VFZ1aFoyanppUVdPeTdVUVU1Y0dkWDJYRkNSekNXM01nOWlidkRKc1daMmdQMlc5WG1iYTVDeW5YMjNBMUNtSDV1OWVMTWpjMTIwLVJWY2l0M2lMRmN5NDFIN3k4R0R2bmpFajloeFNEZ0diWXZPZmJuaVRPV2p4aEpJZFJyc3hONUxJZXdIVm1TSzZjdUdMcnE0R2Z4SEpoY1JMbnVwXzRUbG9Qdm5STmRZN1VvWG9aX05DTnlEVktYeVZPREU1OHp0dlJ3bDNubGI1V2tuaDhYazN5MmfSAaACQVVfeXFMTmZLQkc2T0Y1WS1GaEo2cTFfcnExWXF6aXBHNGRFNDhIRXBTSzBWRDZmOG5BbTY4ZGppUEs5dXBHY01TWnd4QWNxdzBKUWZ2UEZWYlRSQjZ6MXg1dUdMYXBNMEdwSm01cFlCbXFIdjVsVkdQd3cxUXFoOTI3T0VHOTZYOTRLOUFsVEF5bTR2eHpTSGZmR0ViS1Q1bS0ySVdQUzNVeUhBREZDLXBNcjJFZnFXYjRIaEdzb1I5dlpmQ2lMd1JPNHBEWmlFaTF0bzRsUDVCdW5DQzItS295UFByU2NqX0x5VUEwWUJJYjBwYkJIaUQ1T0xCSmcxTFpMX25oaWRlLWU1bUNMREEzSFZDVEJyb0FCbjMtTkl0S0xhN0Yt?oc=5",
       "snippet": "Our innovation business focuses on developing and out-licensing proprietary platform assets: Dr. Prabuddha Kundu, Managing Director, Premas Biotech&nbsp;&nbsp;Indian Pharma Post",
       "matched_query": "VLP vaccine pipeline"
-    },
-    {
-      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
-      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
-      "matched_query": "vaccine adjuvant novel adjuvant system"
-    },
-    {
-      "title": "The recent advances in vaccine adjuvants - Frontiers",
-      "source": "Frontiers",
-      "date": "Mon, 12 May 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
-      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
-      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Sanofi joins the mRNA vaccine patent wars - European Biotechnology Magazine",
-      "source": "European Biotechnology Magazine",
-      "date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbloyWE8tV05QcU05cW1ueVJoYnBxYU8ta0lFbDNEUlZZN29fOUprdDNzRTlaaDdCU2IyT2ROUEFqVWJqUjRoMHhxOEljSWZadEZWdE5kUGZUWklCdE9KZG9kMUN3MTJKbmJnTDBCQWE2X0c2X3NuZFJERFNET0J1S3N2NGxuTWlLUFBwNEFGQXZTLVU?oc=5",
-      "snippet": "Sanofi joins the mRNA vaccine patent wars&nbsp;&nbsp;European Biotechnology Magazine",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
