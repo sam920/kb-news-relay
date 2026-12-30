@@ -2,16 +2,8 @@
   "date": "2026-12-30",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 80,
+  "total_raw": 40,
   "items": [
-    {
-      "title": "2026 FDA Drug Approvals Reach a Record 70 as First-in-Class Therapies Redefine Clinical Care - GeneOnline",
-      "source": "GeneOnline",
-      "date": "Tue, 29 Dec 2026 06:22:53 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc1ZveE8yTUgyR2J2V1FrUnFCallmQmo5WDUzTW41a0pNYVRELUVIRS1KX2tUb2tXME5oaWI2SEYwak1mZFlRODFscFdBXzU2cDgtOUpDRXFBSVBDSlh1Yy12ZEJfWWw1THhSbklheTBPZUFOejhEc3hoQlZ6bS1EN2RvaXpIWTVVVFRIWGhaS3BNVFVpaXlwWjVWVnhkaUZGYnU2N1g1cjFiMUtKUDYtOQ?oc=5",
-      "snippet": "2026 FDA Drug Approvals Reach a Record 70 as First-in-Class Therapies Redefine Clinical Care&nbsp;&nbsp;GeneOnline",
-      "matched_query": "monoclonal antibody FDA approval"
-    },
     {
       "title": "The clinical trial landscape of bispecific antibodies in non-small cell lung cancer: mechanistic trends and developmental strategies - Frontiers",
       "source": "Frontiers",
@@ -21,27 +13,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Chipscreen identifies new antibody-drug conjugates - BioWorld News",
-      "source": "BioWorld News",
-      "date": "Mon, 28 Dec 2026 13:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenJaLVZYMmp5OWVaWjZSZi12aU9FQlN3YndPeW5ucXhUajlpLUp3Ukd2bnlvT3lYZFpFQll2bkdFcnlRUTZod0hPUUx1NXlnbXN3aExHdlNtdTNtaFZCYjdHekRZcnRLd2FKdkZUOWtHQmRsT29yVTZJZldoc0Mwd2hFSm81dWN0X3dBVkhRckFnYmlFTGc?oc=5",
-      "snippet": "Chipscreen identifies new antibody-drug conjugates&nbsp;&nbsp;BioWorld News",
-      "matched_query": "ADC antibody drug conjugate news"
-    },
-    {
-      "title": "Molecular engineering approaches to half-life extension of therapeutic biomolecules - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 20 Mar 2026 11:46:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxQNXlqY3h6RHdDRHhCWHdpZ1JhdjUwSV9YWk1fWXFaOTBkTVFrZEx1bGU1QnZ2T1N1SzF4d3BaM2RJZVdRV250VExqV3BJd095MTNVR25iSTlBQmJtTFJNbEJKOW9ET2Z6UFdDaHFLNEp0cVFPNlZnVDV6bV91d1R4bXZJZFBQR0dsTGVNVXd0UHZo?oc=5",
-      "snippet": "Molecular engineering approaches to half-life extension of therapeutic biomolecules&nbsp;&nbsp;Frontiers",
-      "matched_query": "recombinant protein therapeutic approval"
-    },
-    {
-      "title": "Biosimilar Notice May Be Given Prior To FDA Approval - Legal 500",
-      "source": "Legal 500",
-      "date": "Tue, 29 Dec 2026 08:02:24 GMT",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGJIblVqSWEtdzl1QWZZOHFqWm1jd2R5Qm9EajFhRGNoNW1KM1BtdGRBTy04OHVRS2hmcWlwTzNwdVdXNldsdDlDX2Vja216ME5lSjh3RndFQ1RQclU3eUdUeXlILUlBV3hZRWk4NHJKOHlCV3hLam9BdnJwT1BiMDNuc2I4cHF3aExnNXFOWVlrTXBRWkd6elVrTU0tUHZ1eDJJMGt2cy03bHpmSmF1aDcwM1JZcFdZUE9ySTJHU2paZGRS?oc=5",
-      "snippet": "Biosimilar Notice May Be Given Prior To FDA Approval&nbsp;&nbsp;Legal 500",
+      "title": "EMA recommends approval for biosimilar ranibizumab Fovlussea and filgrastim Neuzafy - Generics and Biosimilars Initiative",
+      "source": "Generics and Biosimilars Initiative",
+      "date": "Thu, 17 Dec 2026 02:08:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkg0cFRIWVpfTVBLTklUeVA4SWdBUWhHNlR6X3NyTUp1cVJwb1pTbm82aEpaQy1oOU84T2N1cDVjZVJXOHNBbUhhTkY4WUxDZS0xUG1ZU3BnQzVSS0JQVHA4dHdaR014LVZxUWJ5R1M1X09CR1diS2E0R29MVDUyUWg3MXhtdVBwejZzZmxSaDBDYkI0Mkp1SXljdXFIRDVvbHQwcnJELVVXYm50MVdJcDNEa2EtSC04WVJlQjlpaXg?oc=5",
+      "snippet": "EMA recommends approval for biosimilar ranibizumab Fovlussea and filgrastim Neuzafy&nbsp;&nbsp;Generics and Biosimilars Initiative",
       "matched_query": "biosimilar approval"
     },
     {
@@ -51,38 +27,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
       "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
       "matched_query": "GLP-1 drug FDA approval"
-    },
-    {
-      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
-      "source": "News-Medical",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
-      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
-      "matched_query": "semaglutide tirzepatide news"
-    },
-    {
-      "title": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions - Nature",
-      "source": "Nature",
-      "date": "Sun, 20 Dec 2026 14:32:37 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtRVhRRXBfM0hOSHIwbnBKcWgwQk5jR0NObldwaWNCelpQUi1JMVU4UXZDSEoxSGhBODBibWh1ejJPMWdhSEREbEJVbURmMlNKdUR0SzdXUHV3X0g2SEFV?oc=5",
-      "snippet": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions&nbsp;&nbsp;Nature",
-      "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+ - Fierce Biotech",
-      "source": "Fierce Biotech",
-      "date": "Mon, 15 Jun 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlpFWXdUbjJ5LTNtX3dBaEczTTVIejljMTduR1JEQWpmc0FqWHprV3IxMzRXTE0xNlBSUHdnYW84Qm5NQTRVRDFSMFF5UjZtSE56LTUyODdFRURQZTNqUlRySnYtTjBEUzh0cWlLNlNNd1VPWEZUUTN6dGswVUpXa2FSLXlJaThQdVkwNGRJUGhLWlFzbG16bTVCbzFJRmFlNFlVblBFb1k?oc=5",
-      "snippet": "Amgen loses in Harbour antibody patent case, ordered to pay $20M+&nbsp;&nbsp;Fierce Biotech",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar - Reuters",
-      "source": "Reuters",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtXaWdoZ3loNThUQmczYVVHY3R0cWhQTTZnZDVwcmd2VlhKNGFUNExPMDVBeW10S0RfaG5GakpTR0ZWUmZ6RFJEaFhfd3BKQ21XZ1hkUUVaTDZDQUE3UURzcnhkV3pnS01WMFdyaFVnci1XaFdoVXJkODNBa3Bybi1EbDBmSnZCSEFvdENPbVh3dk15Vi1sYk5CVzV0UUsxUWtxVUJrcTZ2aXdpNW5NY1pjREtsUQ?oc=5",
-      "snippet": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar&nbsp;&nbsp;Reuters",
-      "matched_query": "biosimilar patent settlement"
     },
     {
       "title": "Cancer Drugs: Antibody-Drug Conjugate Litigation - Legal 500",
@@ -109,14 +53,6 @@
       "matched_query": "抗体药物 审批 临床 2026"
     },
     {
-      "title": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解 - 东方财富",
-      "source": "东方财富",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKQVRFN09JMmNHRXJIdm0zRG42bEpGbGR1NHhyTGl2NGw2anplWEhoZy1hZXlXMHZXVWtudjI2STU4dktXY0M1TFVUcnhsZXlEbDVHUGlHVmt6TTd5VVBoNg?oc=5",
-      "snippet": "生物类似药集采申报在即，百亿市场竞争格局或生变丨健解&nbsp;&nbsp;东方财富",
-      "matched_query": "生物类似药 上市 进展"
-    },
-    {
       "title": "近20家A股公司押注AI制药，谁在赚第一桶金？ - 36Kr",
       "source": "36Kr",
       "date": "Thu, 24 Dec 2026 16:13:00 GMT",
@@ -125,20 +61,12 @@
       "matched_query": "重组蛋白 药物 研发"
     },
     {
-      "title": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽 - 摩熵医药",
+      "title": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品 - 摩熵医药",
       "source": "摩熵医药",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRWpwSzRiMW16Z2xPaEtGMWxnNEdfX3UtZ0YxaDl3emNjanJsWEtuakFlTkk3RkdLNnJtSlZKajQzR0l0MGNVOUZlaTItNUZzYmVtdkdISQ?oc=5",
-      "snippet": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽&nbsp;&nbsp;摩熵医药",
+      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
+      "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
-    },
-    {
-      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
-      "source": "Oncology News Central",
-      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
-      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
-      "matched_query": "monoclonal antibody FDA approval"
     },
     {
       "title": "Relapsed or Refractory Multiple Myeloma: Early-Phase Trial Investigates Novel Bispecific Antibody - The ASCO Post",
@@ -149,27 +77,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million - 더파마뉴스",
-      "source": "더파마뉴스",
-      "date": "Mon, 28 Dec 2026 07:20:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
-      "snippet": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million&nbsp;&nbsp;더파마뉴스",
-      "matched_query": "ADC antibody drug conjugate news"
-    },
-    {
-      "title": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development - BioTechniques",
-      "source": "BioTechniques",
-      "date": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOenBTX29uR1VJVjVFajZlXzRXTW53RzBldkNBOFh1OS00TDg1cWc0LUI5anZUU3lFZmlDYzV6czItengwYm5hTjA3X0g1TGFWeWpZWi1nLWFRYVpIRmtlVkNKWmNYSTByRWlzLUJ2YV9vYmtMVldOT2I5Q2taQnItaGhXNldlTkUxU2c0cm51d3ZfSnA1VkNYOTJjQmk0NXFRbHRQb2Z0dnJyM0NTaEN4NnU2QlZmMzVlY0swMkZ3dG5sUjVrNkZyVWl4RVRYejAyajJTYzEzcC1nZU1xS2xjTkNLaEtvdDJDYUIyZUxDbGVDeDFF?oc=5",
-      "snippet": "CHO, HeLa and HEK293: Comparing key cell lines for drug discovery and biologic development&nbsp;&nbsp;BioTechniques",
-      "matched_query": "recombinant protein therapeutic approval"
-    },
-    {
-      "title": "EMA recommends approval for biosimilar ranibizumab Fovlussea and filgrastim Neuzafy - Generics and Biosimilars Initiative",
-      "source": "Generics and Biosimilars Initiative",
-      "date": "Thu, 17 Dec 2026 02:08:35 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkg0cFRIWVpfTVBLTklUeVA4SWdBUWhHNlR6X3NyTUp1cVJwb1pTbm82aEpaQy1oOU84T2N1cDVjZVJXOHNBbUhhTkY4WUxDZS0xUG1ZU3BnQzVSS0JQVHA4dHdaR014LVZxUWJ5R1M1X09CR1diS2E0R29MVDUyUWg3MXhtdVBwejZzZmxSaDBDYkI0Mkp1SXljdXFIRDVvbHQwcnJELVVXYm50MVdJcDNEa2EtSC04WVJlQjlpaXg?oc=5",
-      "snippet": "EMA recommends approval for biosimilar ranibizumab Fovlussea and filgrastim Neuzafy&nbsp;&nbsp;Generics and Biosimilars Initiative",
+      "title": "Senate Clears Bill Making Biosimilars Interchangeable by Default - Center for Biosimilars",
+      "source": "Center for Biosimilars",
+      "date": "Mon, 21 Dec 2026 20:37:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjlDTE5MenNxUl9GOUJBWkV1RUxibm1ud01PVXdBUExwSXQ2bFlBV1dzUzNPNEpKcVQwVXpPVzcyLTRaT21rQU9OZWVUSUgyV3Qwc09pU1poXzFxZy0yY3R5dXhBNEt3X2dFNHJCMmRYWURMeFJ2QjlTSzNucjdHa3VmRmlhSWRaWmZaVmJvT2xmeURCcWFPMXUzUUJSOE4xVzc1NTRvWUw2UQ?oc=5",
+      "snippet": "Senate Clears Bill Making Biosimilars Interchangeable by Default&nbsp;&nbsp;Center for Biosimilars",
       "matched_query": "biosimilar approval"
     },
     {
@@ -181,20 +93,108 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "GLP-1 Price Index Compares Tirzepatide and Semaglutide Prices Across 46 Online Programs - GlobeNewswire",
-      "source": "GlobeNewswire",
-      "date": "Tue, 29 Dec 2026 02:45:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUTNQcmxuU1gzV3l6d1hyelAyUlZ4OTB2aUo3U2JkYTd2UzFUcHZFd01UYVdlZ2ZEQmJRUWQ3RTd0blFlVEV1dDRUeWd0WlpfQ0UzSW1WQlJDbDJVZDN6eVNUekxxWmdacXhRWFR0ay1RaG5BUC02RVNxdEFEWW9UWWtBeU5FZXg0TkFhM29EVjZqN3laRzhNSi0xcDEteVdubXBvdDluSWRLUUZZZlRVc3BGSUdDUFdOREVYRXVOQk80N3NJWm10alZ6alQzcnItTnRWTTA2OVRmLVcyNDQzUVVIS0pqUWw5ZUZiVjQwbmI?oc=5",
-      "snippet": "GLP-1 Price Index Compares Tirzepatide and Semaglutide Prices Across 46 Online Programs&nbsp;&nbsp;GlobeNewswire",
-      "matched_query": "semaglutide tirzepatide news"
+      "title": "AbTis Defeats Ajinomoto in U.S. Patent Trial - Businesskorea",
+      "source": "Businesskorea",
+      "date": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50XzdsVjAzLTFsMDUwWGJnb3QyTmRLUmllT1RCTmtsbUxaSDJZNWFMMFBVejdjOUhJSDBFU2QxQXhpYzZjd0ZPYUtmZ2dBZFVJdmhVSTJ5ZDcxSlhkR3lXZVpoVWNFR0NnTHE2NjJqcE8tZWZl?oc=5",
+      "snippet": "AbTis Defeats Ajinomoto in U.S. Patent Trial&nbsp;&nbsp;Businesskorea",
+      "matched_query": "ADC patent dispute"
     },
     {
-      "title": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks. - National Academy of Medicine | NAM",
-      "source": "National Academy of Medicine | NAM",
-      "date": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
-      "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
-      "matched_query": "peptide therapeutic clinical trial"
+      "title": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期 - 京报网",
+      "source": "京报网",
+      "date": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yRFhhVW9fT2E5ZGsxdzBab0pHS2lVWmJfTFoxQThTQ0cyUG5iUHJqVmg2d1pEQVk2czJoN291TjIySTB4V0FmenRFbEVONXQxc3N6amZlWFdGYzJJNVhfdXpBNTNMNUNzX3NfWkJIY1FsQQ?oc=5",
+      "snippet": "专访伟杰信生物创始人罗昊澍：告别技术追随，未来五年中国动物创新药将迎来关键窗口期&nbsp;&nbsp;京报网",
+      "matched_query": "重组蛋白 抗体 专利 授权"
+    },
+    {
+      "title": "52款新药获批上市 - ByDrug",
+      "source": "ByDrug",
+      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84d2ZpcHBrSEx3OTZibGZDYm1ZZ0hVYUduQ2JsdzZKYzJXYXVmTHFuMjd4dFZfMXlYSFRDbTQ2T09yWUVJZUpyVjY4cEtaMDVxUVRaVHc2a3dCSmFxLUtRUENwcXQ2UG41VHdoU2k2Z0ZhbUZ5RXNodzdabDhlQQ?oc=5",
+      "snippet": "52款新药获批上市&nbsp;&nbsp;ByDrug",
+      "matched_query": "抗体药物 审批 临床 2026"
+    },
+    {
+      "title": "禾元生物重组人白蛋白对天坛生物影响几何？ - 雪球",
+      "source": "雪球",
+      "date": "Sun, 27 Dec 2026 01:36:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSnVEdldUU2NTWUZtclZNUG4zV1hiZEhUbjRmdnFxeVdnZ3h4aHl3cDZvXzRuS2IxeXByRkhhTTdyX0xrS0xrZHRMeTlvRG1SVVVfV0hn?oc=5",
+      "snippet": "禾元生物重组人白蛋白对天坛生物影响几何？&nbsp;&nbsp;雪球",
+      "matched_query": "重组蛋白 药物 研发"
+    },
+    {
+      "title": "全球首个大分子可溶微针CPX301获FDA临床许可，中国生物制药泰德制药开辟GLP-1减重新赛道 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxbHBQY0FNaXJkdGRLVWRKQTZHRlVqcUEwUkJKZ2JuRENvN1VRTmZ3WUtKeWJJUzloZmR3ZW1ZM1hocEgzSjNrV1R6MV9IXzcwWGhYN3kzaWV3UQ?oc=5",
+      "snippet": "全球首个大分子可溶微针CPX301获FDA临床许可，中国生物制药泰德制药开辟GLP-1减重新赛道&nbsp;&nbsp;摩熵医药",
+      "matched_query": "GLP-1 多肽药物 审批"
+    },
+    {
+      "title": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecific Antibodies - City of Hope",
+      "source": "City of Hope",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0syY24tVDZrcm9CLTBWYkVQNEhLaGh2UDZtZ1VDa3pDT0RFTG9WT05STXdVUmROaXhMeHBmUm8yR3JtcGZvdDk1Z2lvYnctdHJ5UFBLc0YxOFlGd3hFM0VudjFQbW9ENUtNOXhCV2ZIM1pHZ1c2bzB5OE5GN21aLTBSSGJORHlGbV8yc0FzaWFXSVFUNXRwMU5GMHg4YWItdkNJcFM3eWQ0QQ?oc=5",
+      "snippet": "Nearly 40% of Patients Initiating CAR T Cell Therapy or Bispecific Antibodies&nbsp;&nbsp;City of Hope",
+      "matched_query": "bispecific antibody clinical trial"
+    },
+    {
+      "title": "Prestige Biopharma Files for U.S. FDA Approval of Avastin Biosimilar - 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "date": "Tue, 29 Dec 2026 23:57:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81YWVBX3lnNTJSS2w3Y3kzM0dJQTdGTlFQUVJRQXVuZDZXQ29abVM2bkJfT01zY0JISGdsekpaWWRnZ1pXV3lDUnlaUXlrY1FxdDB6WlMyb0s?oc=5",
+      "snippet": "Prestige Biopharma Files for U.S. FDA Approval of Avastin Biosimilar&nbsp;&nbsp;파이낸셜뉴스",
+      "matched_query": "biosimilar approval"
+    },
+    {
+      "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5",
+      "snippet": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight&nbsp;&nbsp;TODAY.com",
+      "matched_query": "GLP-1 drug FDA approval"
+    },
+    {
+      "title": "Intocell Unveils Next-Gen ADC Technology Surpassing Enhertu, Aims to Become Drug Developer by 2030 - finance.biggo.com",
+      "source": "finance.biggo.com",
+      "date": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sSTRTMjg2SW5wVjhHclZHLWhyaXlVbFpOWVdicEJEYlJTYi1UTlNIN2NlRHcwS3dqNk5CcTdQRU1kdTJSdWplaDNIS3drM1MtSEEwdk55Mmk2ZEtnT3dpZEhienN4dHBBQkd0SlpGZlMwdlEyX1E?oc=5",
+      "snippet": "Intocell Unveils Next-Gen ADC Technology Surpassing Enhertu, Aims to Become Drug Developer by 2030&nbsp;&nbsp;finance.biggo.com",
+      "matched_query": "ADC patent dispute"
+    },
+    {
+      "title": "韩国Abion完成iRAC平台美国核心专利注册 - 더파마뉴스",
+      "source": "더파마뉴스",
+      "date": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Qak5FYnZyY2hDZkVVT0lrNW5mcjdWWENkbkg2cWctX1FUMVZwQnV3TVhBTWdRekZabkVCYVRCUDRHYUUyUjl2bVhWbXh5NzNrZVFVeS1iRF9zQ3FxU3F4TXFZcFQzTm41WUxGYzdQeE4?oc=5",
+      "snippet": "韩国Abion完成iRAC平台美国核心专利注册&nbsp;&nbsp;더파마뉴스",
+      "matched_query": "重组蛋白 抗体 专利 授权"
+    },
+    {
+      "title": "2026年全球双特异性抗体核心管线深度解析：依沃西单抗OS碾压PD-1，双抗ADC强势崛起 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xYWJpQkQ2NU9VSkV2LXZXMDdMczlYajV2Q2l0dDN4b3dPU3hmLUpQSFpYU3ZwR0pjTmdoNWw3X3BYaUJvdTlaam9rcm95UktaN25zZFNROA?oc=5",
+      "snippet": "2026年全球双特异性抗体核心管线深度解析：依沃西单抗OS碾压PD-1，双抗ADC强势崛起&nbsp;&nbsp;摩熵医药",
+      "matched_query": "抗体药物 审批 临床 2026"
+    },
+    {
+      "title": "石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkSlZRSzFteVc4aVdUank1LUtBS3JEZUR3Qmo4czVHeDFQWHRXUmFOdGNNLTVDVXBMNEp6cWVBRnNJaGN5YXN1VWpMbmNRSkR5ekdOSWZHQ0Vydw?oc=5",
+      "snippet": "石药集团连发三条研发重磅进展！mRNA肿瘤疫苗、带状疱疹疫苗FDA临床许可、减重单抗Ib期同步落地&nbsp;&nbsp;摩熵医药",
+      "matched_query": "重组蛋白 药物 研发"
+    },
+    {
+      "title": "暴涨的GLP-1：减肥药未到，上游先吃饱 - 中国医药创新促进会",
+      "source": "中国医药创新促进会",
+      "date": "Wed, 11 Oct 2023 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rX09lc2xTSDdzR1Y4b3dyOWU4bWlhZmZ0Qm5JYVczZVZaczBhdXNIOUhhYUVsZzhzYjM4bXJtb0dGS25WMmFSNFJRRTZIVlNqcHlucHpjNWd1by1GRUpUdXgzdWt2WWZPNl8yVXVULWQ0b29vTjZqLXZB?oc=5",
+      "snippet": "暴涨的GLP-1：减肥药未到，上游先吃饱&nbsp;&nbsp;中国医药创新促进会",
+      "matched_query": "GLP-1 多肽药物 审批"
     }
   ]
 }
