@@ -2,8 +2,16 @@
   "date": "2026-12-30",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 78,
+  "total_raw": 87,
   "items": [
+    {
+      "title": "Medical Breakthroughs Had an Incredible Year - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "date": "Mon, 28 Dec 2026 13:00:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjVhNWhkb2JhV3VHeEVxbkVyWUU0T2lYS1JXNy10TlRLclVLN0RFT1BJQ05xZmtEUS1uMzk4U1lOUVAtSTk3d1FqeS1RUkZqMzFSSjBHWmZTZVE4RWVKU0s4Rm80Nld2RldicC1IcGJJS21fazhnWk9aQ2dod2cxenNqbHhCcjRySXlSMUw4bDlpUXM3RHhvLUpoYUNsTk0?oc=5",
+      "snippet": "Medical Breakthroughs Had an Incredible Year&nbsp;&nbsp;Bloomberg.com",
+      "matched_query": "vaccine FDA approval clinical trial"
+    },
     {
       "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
       "source": "Science Daily",
@@ -13,12 +21,12 @@
       "matched_query": "mRNA vaccine new development"
     },
     {
-      "title": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles - Nature",
-      "source": "Nature",
-      "date": "Mon, 24 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRFNMTVVxRmxnNmlaMndSR0lIWGsyWkVLd0xLMWI4QUdFRmI1OXFFd2E4Z3hLM1psc19VOG5LNUZianFTdHc3YTVDczRvaTgzLWZuMnJYNng1U3RiR0I0?oc=5",
-      "snippet": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles&nbsp;&nbsp;Nature",
-      "matched_query": "vaccine adjuvant novel adjuvant system"
+      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
+      "source": "FirstWord Pharma",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
+      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
@@ -53,12 +61,12 @@
       "matched_query": "vaccine patent infringement lawsuit"
     },
     {
-      "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
-      "source": "WSJ",
-      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0VGbTM5VUNtc0gyckhWZUt1c2otQjlFOTRDQ25nN1JHWkNuYTA3WkdPOFVBWDhCOWhqNzUtVjRyVGFRN09Ddlp4aGotSHdSRXJ6UGE1Q19RM3B6SkhxNmN2LWUzWXR5RW5tazA0UGR2NVk1VXNpaTFMVUdxUzEwWmxZdTFtamNITDJxaVNGYUl6M1d3Qm5JcW55S3dTd1d0bGl6bA?oc=5",
-      "snippet": "Pharma Industry Stares Down Biggest Patent Cliff in Decades&nbsp;&nbsp;WSJ",
-      "matched_query": "vaccine patent expiration"
+      "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
+      "source": "Fierce Pharma",
+      "date": "Tue, 29 Dec 2026 21:45:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDB6Mkwtbk9UOGpZZXBWLXR4dUtaRXozQjd3cllzME5fV2tVbHpDWjloVGFaYWttNnZ2QXBSUGljWk9mWDFWak5DOFhxb3VOSEtwNjZnYU50SUdaU1ZROEt1UHVHR3ZtbWx1QVRoU2xTdkthOV9obzRDeUI0ODJSUUJhM3VPV2x1Y3c1eQ?oc=5",
+      "snippet": "Moderna dodges $1.3B Arbutus payment with US appeal win&nbsp;&nbsp;Fierce Pharma",
+      "matched_query": "Pfizer BioNTech LNP patent litigation 2026"
     },
     {
       "title": "Enhancing antibody levels and T cell activity of quadrivalent influenza vaccine by combining it with CpG HP021 - Nature",
@@ -67,6 +75,14 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82eGNjU1RxSFdxWTNqTGRZMk4zUHo1UWFLUW9NbkVCa19GU25EcVlrSFA0eVBmdlhRU19DNU0wMHlPdFI4Ql9uUF9admwtWkdldUF2RFM1SkVxNWFZM0lF?oc=5",
       "snippet": "Enhancing antibody levels and T cell activity of quadrivalent influenza vaccine by combining it with CpG HP021&nbsp;&nbsp;Nature",
       "matched_query": "vaccine adjuvant China patent authorization"
+    },
+    {
+      "title": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0lRVkROWHRPaVhWMUFBUkNmeFYwVzhEMXlDSUM5Rmh4LUY4YnRNQlJoV2pjNW43ZFQ3aUxOS3pIVnNweFVtUlBCTnB0VzN5UjhQQ0FJTWMyeXl0eGE2d05VT3VILXRhaFRpdUk4RnBja2VWb21JMzgtTzE4RXRzMU45amJ5dw?oc=5",
+      "snippet": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges&nbsp;&nbsp;Yahoo Finance UK",
+      "matched_query": "mRNA vaccine market size forecast 2026"
     },
     {
       "title": "Programmable RNA therapeutics: converging vaccination and on-demand disease treatment via self-adaptive RNA platforms - Frontiers",
@@ -125,12 +141,20 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "疫苗市场规模、份额|全球增长报告 [2034] - Fortune Business Insights",
-      "source": "Fortune Business Insights",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRjNiRi1Ia3hJN19yT2J0SlFiUXoxbF8ySklMeVBWazVtUFFodkFCd1AtWFdXWXJ5eWk3VWhCcUxDZTJWLWJSb1BmU0dSNTNKa3poUDNYRnc4NmpYX214ek0zRFA3RC10M0xvY0NhM3lZMkU5LUdEWVdjTUtsYnYyRGdHdlIzcTEtUHc?oc=5",
-      "snippet": "疫苗市场规模、份额|全球增长报告 [2034]&nbsp;&nbsp;Fortune Business Insights",
+      "title": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场 - 财联社电报",
+      "source": "财联社电报",
+      "date": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaZ1ZPbnM1Y0dBX0lZTUZ1cmkxenRtcHpMZndnRkdqcFRseDlLMmgzdTNNMUNpaGxQMXFuaWg3Q09KUjVKWXc?oc=5",
+      "snippet": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场&nbsp;&nbsp;财联社电报",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
+    },
+    {
+      "title": "CSPC Pharmaceutical's Mpox mRNA Vaccine Wins FDA Approval to Begin U.S. Clinical Trials - BigGo Finance",
+      "source": "BigGo Finance",
+      "date": "Tue, 29 Dec 2026 06:34:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTE1aLUNNOExyZnpmSEF4U3FKM1NaemUzMmw2RGMzZmNoVTYwbGROMVRjeWhTcW1vQTFkZ0o0TUM2WXZZOW10VEdod2praFVsd3lhSHNFNjZKQjY4QTVTVHRWVmoyYXZHZ3NBSWJUbV9GeURULVE?oc=5",
+      "snippet": "CSPC Pharmaceutical's Mpox mRNA Vaccine Wins FDA Approval to Begin U.S. Clinical Trials&nbsp;&nbsp;BigGo Finance",
+      "matched_query": "vaccine FDA approval clinical trial"
     },
     {
       "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
@@ -141,12 +165,12 @@
       "matched_query": "mRNA vaccine new development"
     },
     {
-      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
-      "source": "Frontiers",
-      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
-      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
-      "matched_query": "vaccine adjuvant novel adjuvant system"
+      "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
+      "source": "Genetic Engineering and Biotechnology News",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
+      "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "The recent advances in vaccine adjuvants - Frontiers",
@@ -171,30 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOXzNuaVBqQnFNNEJOcE5VWW45N201OEx4N0xYb2VOYlhlUnhGaldWLVFXZkRiMlZZbkNBZG50dkVnc29QTnFVQXY2QTM5ei0yYkI2a1JRYVlnZVdGUzZtVkRBZW1IbFc0Q2ZpM1c5N2hPd1VGWVB4SVA4clFFb2lzRnpuRWRjZm1ZVE5nLVV5cG1md0tQc2NMS1NSRHJ0X1RUVmZCWXZDaGl3VUxlWEhTLXV3VEJfM3pq?oc=5",
       "snippet": "Moderna Wins COVID-19 Vaccine Patent Appeal&nbsp;&nbsp;StockTitan",
       "matched_query": "vaccine adjuvant patent"
-    },
-    {
-      "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Tue, 29 Dec 2026 21:45:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDB6Mkwtbk9UOGpZZXBWLXR4dUtaRXozQjd3cllzME5fV2tVbHpDWjloVGFaYWttNnZ2QXBSUGljWk9mWDFWak5DOFhxb3VOSEtwNjZnYU50SUdaU1ZROEt1UHVHR3ZtbWx1QVRoU2xTdkthOV9obzRDeUI0ODJSUUJhM3VPV2x1Y3c1eQ?oc=5",
-      "snippet": "Moderna dodges $1.3B Arbutus payment with US appeal win&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "vaccine patent infringement lawsuit"
-    },
-    {
-      "title": "Blockbuster drugs face a massive patent cliff in 2026 - Drug Discovery News",
-      "source": "Drug Discovery News",
-      "date": "Tue, 24 Feb 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjJzTnVWMm1Sd1hta1loSy1ZQU5oXzdOT09oSHJ2YTY3cjJ5S1Z1RUFiQVEyRGh3azhnWHpSNjAwRzVlODh3aHR3YUNzc0lZaW5pRXhiX2lQcExXdEhaR1BEaWhXcXNwbGxRdFFqNEJwak1LX2hRZ0xvLUJzOU1SeW1aRVdNdWdYeThRaXFfeVU2R2MyV2NEWg?oc=5",
-      "snippet": "Blockbuster drugs face a massive patent cliff in 2026&nbsp;&nbsp;Drug Discovery News",
-      "matched_query": "vaccine patent expiration"
-    },
-    {
-      "title": "Moderna says court ruled in company’s favor in Arbutus patent litigation - TipRanks",
-      "source": "TipRanks",
-      "date": "Tue, 29 Dec 2026 18:05:17 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0h5Z2Y1OGJhQzVCaU5EQ2xoOGgwNlU3OHI4ZnBMUUhnOFJKRVRzTUlycFJnYXRMMVJQZ2pZOW9Ha01DWnlNZ0tndFE1aFVJUzdITk16eXFsZ2ZtX1RCVDZHc1F5TkdYeU01S0Z3YnI4bmptblNhNm1udzFMazFfZHc1b1FrM3o1ZHZQQ3phYkFKSGZpeVVHbmlPZVFSbDJxRHBBOGM2aWljM2dhcG0zY01rLXNQZ1JmX2R6MlBn?oc=5",
-      "snippet": "Moderna says court ruled in company’s favor in Arbutus patent litigation&nbsp;&nbsp;TipRanks",
-      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
     }
   ]
 }
