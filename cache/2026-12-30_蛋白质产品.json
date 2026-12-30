@@ -2,8 +2,16 @@
   "date": "2026-12-30",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 75,
+  "total_raw": 80,
   "items": [
+    {
+      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
+      "source": "Oncology News Central",
+      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
+      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
     {
       "title": "The clinical trial landscape of bispecific antibodies in non-small cell lung cancer: mechanistic trends and developmental strategies - Frontiers",
       "source": "Frontiers",
@@ -13,11 +21,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Bioray and Hisun prepare new dual-drug ADCs - BioWorld News",
-      "source": "BioWorld News",
-      "date": "Mon, 28 Dec 2026 13:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTQtcWFIRkNEZUp3a3pkeXFfNVY4M1lNaGVvd3lQOUZuS0NwaDQzcnRSdmNfYmhveGI0VnR0RW53bzJ1X0Y2SVB2ODZpNk5zM1Y3Wi1LMHVxZVozLTQ5WXEyZ2VQVXN0bUxvMVhIVnI5eEc3cGs0Ukp3RV9ueUItOXNaUU5wMnBFVWNDNQ?oc=5",
-      "snippet": "Bioray and Hisun prepare new dual-drug ADCs&nbsp;&nbsp;BioWorld News",
+      "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million - 더파마뉴스",
+      "source": "더파마뉴스",
+      "date": "Mon, 28 Dec 2026 07:20:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
+      "snippet": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million&nbsp;&nbsp;더파마뉴스",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -109,11 +117,11 @@
       "matched_query": "生物类似药 上市 进展"
     },
     {
-      "title": "近20家A股公司押注AI制药，谁在赚第一桶金？ - 36Kr",
-      "source": "36Kr",
-      "date": "Thu, 24 Dec 2026 16:13:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZQ3draWt5T29BQ1k1Y1VBRzJTdG9NRUhURy00b0pTVlVUSjN0bzdNUk9acXZvMk1WR2RaVERDbnJ4bmNoTlRxaHg0OUNWZw?oc=5",
-      "snippet": "近20家A股公司押注AI制药，谁在赚第一桶金？&nbsp;&nbsp;36Kr",
+      "title": "禾元生物重组人白蛋白对天坛生物影响几何？ - 雪球",
+      "source": "雪球",
+      "date": "Sun, 27 Dec 2026 01:36:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSnVEdldUU2NTWUZtclZNUG4zV1hiZEhUbjRmdnFxeVdnZ3h4aHl3cDZvXzRuS2IxeXByRkhhTTdyX0xrS0xrZHRMeTlvRG1SVVVfV0hn?oc=5",
+      "snippet": "禾元生物重组人白蛋白对天坛生物影响几何？&nbsp;&nbsp;雪球",
       "matched_query": "重组蛋白 药物 研发"
     },
     {
@@ -125,6 +133,14 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
+      "title": "FDA Approves Teclistamab Monotherapy in R/R Multiple Myeloma - Medscape",
+      "source": "Medscape",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3pWRExDbkttNm5ZbDM2NkFlTDk3by1xbUQ5RzRBdmd2bWNIYjhLN0MzOHRLbnZrTVIzVkw4cmcyLXQtNFFtallzV2xscElpazU2cFc0VzV4cHo2SmhYcGhjdEZEYjRaWXBRNDM0end1aUs3eTkxMlc5d0JuYXM1ZEthVjBDZGlQZENvbS1nTkFOVDVseDk2Qy1qV3BDWDNsZGx1R1NGMTljWHM?oc=5",
+      "snippet": "FDA Approves Teclistamab Monotherapy in R/R Multiple Myeloma&nbsp;&nbsp;Medscape",
+      "matched_query": "monoclonal antibody FDA approval"
+    },
+    {
       "title": "Relapsed or Refractory Multiple Myeloma: Early-Phase Trial Investigates Novel Bispecific Antibody - The ASCO Post",
       "source": "The ASCO Post",
       "date": "Mon, 27 Jul 2026 07:00:00 GMT",
@@ -133,11 +149,11 @@
       "matched_query": "bispecific antibody clinical trial"
     },
     {
-      "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million - 더파마뉴스",
-      "source": "더파마뉴스",
-      "date": "Mon, 28 Dec 2026 07:20:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
-      "snippet": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million&nbsp;&nbsp;더파마뉴스",
+      "title": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC - pharmaphorum",
+      "source": "pharmaphorum",
+      "date": "Tue, 22 Dec 2026 11:22:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjhuaHB6V1U4bk1EV19xbjNQNjExeFV5cjdSNU8ybzlBakszTzZiR2NGb0tVdmNBbHRsNmx6RGRzMGNfVTZwVTZxNk9tb1BvaXdLekpQdGtHdnJFbUd4Rnphb1N2UHlrNWNKOFN3TExKYjNES1o2Wko0XzBCWGpFTUJ4ZVZnd3NPNzhZ?oc=5",
+      "snippet": "GSK suspends phase 3 trials of Hansoh-sourced cancer ADC&nbsp;&nbsp;pharmaphorum",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -179,22 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
-      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Amgen Reaches Settlement Agreement With Bristol-Myers Squibb And Ono Pharmaceutical To Allow U.S. Launch Of OPDIVO® Biosimilar - Legal 500",
-      "source": "Legal 500",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRkFmdkVsWkJlcFJDd0pGRkVOT2UyZlZQRG9RLTdEUk13V09Pc0M2SEdwUkhZTHVNS2ZQeHlkUTRKMVNnX1NBTVdHanluaVE0dUhsWGZvVmhCcENqaHdTcFhkb0l5empySnppY0xCbVRHbDZ6V2RpMlJDa3BwTHlvbUVrTnpvRFZ4djQtSjQta1R4ZVRiWmROLU93dFdhbEd6dlFCUjlFd0Q3SGgwbUJYc1M2el9xUC04N3UwNzlZbklwanpKYTI0dHFTZzJ6N2dtTFV2eXNhZGo0ZTNxNEJ3bVVvRFZ3LXVmUXFkTml4ckRPRTZ4UDEzWER1VmFrSEt0XzNUVnc2VXdadFBlOFk3eWpOXzJpY1FmLU11Y0g4dXF6NGM?oc=5",
-      "snippet": "Amgen Reaches Settlement Agreement With Bristol-Myers Squibb And Ono Pharmaceutical To Allow U.S. Launch Of OPDIVO® Biosimilar&nbsp;&nbsp;Legal 500",
-      "matched_query": "biosimilar patent settlement"
     }
   ]
 }

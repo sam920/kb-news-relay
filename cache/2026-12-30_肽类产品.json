@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "topic": "肽类产品",
-  "total": 15,
-  "total_raw": 15,
+  "total": 24,
+  "total_raw": 25,
   "items": [
     {
       "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss - The New York Times",
@@ -11,6 +11,22 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
       "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
       "matched_query": "GLP-1 drug FDA approval"
+    },
+    {
+      "title": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions - Nature",
+      "source": "Nature",
+      "date": "Sun, 20 Dec 2026 14:32:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtRVhRRXBfM0hOSHIwbnBKcWgwQk5jR0NObldwaWNCelpQUi1JMVU4UXZDSEoxSGhBODBibWh1ejJPMWdhSEREbEJVbURmMlNKdUR0SzdXUHV3X0g2SEFV?oc=5",
+      "snippet": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions&nbsp;&nbsp;Nature",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "Ondra Health Publishes 2027 Guide to Compounded Semaglutide and Tirzepatide Cost Without Insurance - GlobeNewswire",
+      "source": "GlobeNewswire",
+      "date": "Wed, 30 Dec 2026 13:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUmZOdHUyZXh4UXV1NUlOYUhzcjhxTjI2eVBOaXpHN2NvU216Uk4yaDBCVWVTRl9CX1Ixc1o4dld4S2E1eHlfZGF5UExIQS1iRGxLd2ZQbjRyS2ZGcWRhMDdUTzNhSWZfXzF5bE1CX0t2YndmRDFsTElrV0RoV2RCYVlZbjB3akh1bDJ2QVc3WXhFeWw2T1V3dTZhYUdhY2VYb01Yd1pJV3VYZHlnbF84RGJjdUtPVXhZOGZNeS0ybVk1T2VvclJRZHJrUFFFZFlLRjFpLUJBMEJJX2NrbGJjZ0taXzB3TXgyUzBOMWRhb1hfS3AwM0tzNGFiQWpJaHc?oc=5",
+      "snippet": "Ondra Health Publishes 2027 Guide to Compounded Semaglutide and Tirzepatide Cost Without Insurance&nbsp;&nbsp;GlobeNewswire",
+      "matched_query": "semaglutide tirzepatide news"
     },
     {
       "title": "Medication Adherence Trajectories Among GLP-1 RA New Users in Real-World Settings - The American Journal of Managed Care",
@@ -37,11 +53,27 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUl1anVGbWRDTnRCUVVGWkU3V1NLZkI4TVpVamVheHZEWV9DSksyZC11NHpRcGl4b2g3TG9LUjNqcUNGamJYVUxHMWVWNnJZUzJKWFpaMHdqZ01Fb0M3LTJCcHZHR2sxOElyNk0wNFgtOW45endMcjRFcmZNd2ItSUwwSVdsUEN1Tkt6SnNuNGVWeVNjMTM0WW5mYmpoTWxzaVNhdTNLT1RNQQ?oc=5",
-      "snippet": "The Oral GLP-1 Tracker: Wegovy pill hits new record as Foundayo scripts hover below 70K&nbsp;&nbsp;Fierce Pharma",
+      "title": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks. - National Academy of Medicine | NAM",
+      "source": "National Academy of Medicine | NAM",
+      "date": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
+      "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "How semaglutide and tirzepatide may change the way you eat - News-Medical",
+      "source": "News-Medical",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlMxSWR6YkxMZUVtUjR1ODBUVjY5dXFZQ0l2Z3pCTzFjOEJfZWtSR1ZEVkliRjM4UEtoMk93QUtIbE9IY1lTU0RiQVdDMlpUcV8zOGNKS0NPVXRwVXhZNmlhck5wRkhCQ3JRYXdEWWwzNG9oQk42WXFzWmdoRmFmRUdjSTlQU3Y2YzQ2eWh5ZHduV0xqXy1XcGUtakhWUWNVMXk0X1JzV2Y0Zw?oc=5",
+      "snippet": "How semaglutide and tirzepatide may change the way you eat&nbsp;&nbsp;News-Medical",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
+      "title": "Diabetes to MASH: the specimens behind GLP-1’s widening roster - Drug Discovery & Development",
+      "source": "Drug Discovery & Development",
+      "date": "Mon, 29 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDYtQXVsbTZFazhMdHh4SkJjTEM3azBreXhVQzZLRHU5QmZGVGdwZkJkcFlDN0xldGtkRHZXQVhEMFZiaEg5MUpTdVdybEU1WWxXeFdXeTVqZTk0TWpnSkpxdjl0RDJoTkNnVGNRMDFLUXZ5cWU2a3dhLXpzQTRDOEJYYzJpWkxSZkFuWFRWOXRyNnpyMmJ1NUVBZkctZw?oc=5",
+      "snippet": "Diabetes to MASH: the specimens behind GLP-1’s widening roster&nbsp;&nbsp;Drug Discovery & Development",
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
@@ -61,11 +93,27 @@
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "Diabetes to MASH: the specimens behind GLP-1’s widening roster - Drug Discovery & Development",
-      "source": "Drug Discovery & Development",
+      "title": "Peptide Therapy for Prediabetes: What a New Trial Reveals - Diabetes In Control",
+      "source": "Diabetes In Control",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yM1FLaUFVdDNHdEVlYlpkMDNqeFc2UjI3NGUtYzQ2T29Ha0pPbXRmUlJGQThRRjAwTFdMbDJyZ3lEUHlyNjFBb0tuYlc3UFc2cFRlenhSeHhWdGV0RUdIbVFrNnk0bTBFNUY1UkhzOG9zNlJm?oc=5",
+      "snippet": "Peptide Therapy for Prediabetes: What a New Trial Reveals&nbsp;&nbsp;Diabetes In Control",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "GLP-1s 101: What the science says about weight loss, side effects, safety - Stanford Medicine",
+      "source": "Stanford Medicine",
       "date": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDYtQXVsbTZFazhMdHh4SkJjTEM3azBreXhVQzZLRHU5QmZGVGdwZkJkcFlDN0xldGtkRHZXQVhEMFZiaEg5MUpTdVdybEU1WWxXeFdXeTVqZTk0TWpnSkpxdjl0RDJoTkNnVGNRMDFLUXZ5cWU2a3dhLXpzQTRDOEJYYzJpWkxSZkFuWFRWOXRyNnpyMmJ1NUVBZkctZw?oc=5",
-      "snippet": "Diabetes to MASH: the specimens behind GLP-1’s widening roster&nbsp;&nbsp;Drug Discovery & Development",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb0owX0NETTlzMHc3OVVNN2hfMWxhdG05Znd5amREZHVLQi16M3lsc3l2N2pkS0FHeGxJSzh4TXhOYVpHZEtRUjllMGNnMjVZeFlZYjY3Q2xmMUZmZ2hWcmMyTklWWVJMV3JzajF2OXB3MlhPR00xQkpsejFkaXBYSFk0TlJCa2toSnhzdUxZWFFzSFZYYXZJX3l2QUEwbDNXT01YVXBsbEtwU0VGb2xZTGhMQTdCMFIwV0Fv?oc=5",
+      "snippet": "GLP-1s 101: What the science says about weight loss, side effects, safety&nbsp;&nbsp;Stanford Medicine",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
+      "title": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge - KFF",
+      "source": "KFF",
+      "date": "Mon, 11 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUZvcDJHUERpWHFHV0duQl9RREZvMWdlYkJxQVZ6aF9SMmg1dzVfZW5ub3RZRXYtRkZ0dUtXS29BcHVDOWxnUkc5bVpwWE9zMDFqSE9NQkQ5Zl80V3hWb0Z0ODJUaktZVkJyTTFpaEh1T3UwVVZfWEllc19FR0hpcEtudWYyTTZEaVRHTlhlemkwQjJ1YTYtU2hjX2hnLTdrUDhoRw?oc=5",
+      "snippet": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge&nbsp;&nbsp;KFF",
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
@@ -77,19 +125,35 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRxUG5YOFM4MW5UYnpydHEzMFJQQUp1UnJFQkJISjdSR3RMMExUNjRtZDlRb1BSY2p2TENXakkyRE9mbXF3U1p1a25zN0JHS0tRNTNQNWhNeVhCMGlUUjE4Nk4zU0FVYjNpSkxkMlAwek41anJpdWwyN25TblFZLXJwYmN6ZW55TGYzNFQzYzNISWFJX2YzdnZOcmc1Ym9TYjU00gGoAUFVX3lxTE1LSWRlOWRJeGdTVHlLMm5BY25NTURMVDk3b2NRc1cxOURRSE11MkhoT2F0X3FQRU8xM3lMX0p3bXFwSkNBaDRBXzhFbGxGTFdhLV9jbHRnMk90Q2FxWG50bXU0eUE1RWlXVlYydzNfbGdxeXFVNW96SmhpcW1vZ09pdWVFdVBIa01qb3NXUHVLU1gtMjB1YlZFelNMYjJZY2tXcW9SZV82QQ?oc=5",
-      "snippet": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "title": "Diabetes: Most-Read Stories of 2026 - Drug Topics",
+      "source": "Drug Topics",
+      "date": "Wed, 30 Dec 2026 13:28:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VXpvYUd5VEk1YkdTUHdudy1HT2tvaTdvOF9IQkE0aUJ3LWQxY01MSm9VTDZ6X0RXY0Z0MlAyUGhEVjlZSWJLRWxVaWlMTzdUNFpzMlJra0ZBaUpQbmZrcVMybHREdDgtaWZVWTNEVzFrS3Uw?oc=5",
+      "snippet": "Diabetes: Most-Read Stories of 2026&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge - KFF",
-      "source": "KFF",
-      "date": "Mon, 11 May 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZUZvcDJHUERpWHFHV0duQl9RREZvMWdlYkJxQVZ6aF9SMmg1dzVfZW5ub3RZRXYtRkZ0dUtXS29BcHVDOWxnUkc5bVpwWE9zMDFqSE9NQkQ5Zl80V3hWb0Z0ODJUaktZVkJyTTFpaEh1T3UwVVZfWEllc19FR0hpcEtudWYyTTZEaVRHTlhlemkwQjJ1YTYtU2hjX2hnLTdrUDhoRw?oc=5",
-      "snippet": "What to Know About the BALANCE Model for GLP-1s in Medicare and Medicaid and the Medicare GLP-1 Bridge&nbsp;&nbsp;KFF",
+      "title": "Medical toxicologist answers seven common questions about trending peptide therapies - News-Medical",
+      "source": "News-Medical",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSU1uRWlMdC1ObjZNdXZEMlJnVGtWUFgwUmdBa3BxLVdJaUtWTUl5b0dva0lRUVVJbEdzU2hIVnZ2dUk0LXIwV29PSFlTaVh6NjZJeEs4aVVzQndPQnBLN2ZKQmZoc2VMTUZwUXRreFBqbVp6Y1ZkbzhRUWN1S180eS1UbWFjZXJfQ1EyM1FFRjlWUC1GQ2g5VzkyWTdZSjNabC10YlR2enJrUXBWRFhYOWgyVFJfTUktZXNqV2czTHFOZWliRHRURE9GVTg?oc=5",
+      "snippet": "Medical toxicologist answers seven common questions about trending peptide therapies&nbsp;&nbsp;News-Medical",
+      "matched_query": "peptide therapeutic clinical trial"
+    },
+    {
+      "title": "What the gut says about tirzepatide and semaglutide - Medical Xpress",
+      "source": "Medical Xpress",
+      "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5",
+      "snippet": "What the gut says about tirzepatide and semaglutide&nbsp;&nbsp;Medical Xpress",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
+      "title": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version - Drug Topics",
+      "source": "Drug Topics",
+      "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclVjUDd2WUdKT2xtRUtFT3ltUHJ0SFQtdjN1Nl93S2F3Qy1ud19iY0M3ZjFnSHJPZF9WTG1XWTBDTVU2RjA2VHZQZDZVaWRKcjh4S04xUGJDV1NqWkI0aVZCdE5sUllwSkpudDdSdEtvcEVVRFRiN2w3STQ0T0RjMm1kWm1kUkxqeTl5Q3N2M3hMX1prY2dpZk9zV3NvU1RC?oc=5",
+      "snippet": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
@@ -101,28 +165,36 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "Diabetes: Most-Read Stories of 2026 - Drug Topics",
-      "source": "Drug Topics",
-      "date": "Wed, 30 Dec 2026 13:26:25 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VXpvYUd5VEk1YkdTUHdudy1HT2tvaTdvOF9IQkE0aUJ3LWQxY01MSm9VTDZ6X0RXY0Z0MlAyUGhEVjlZSWJLRWxVaWlMTzdUNFpzMlJra0ZBaUpQbmZrcVMybHREdDgtaWZVWTNEVzFrS3Uw?oc=5",
-      "snippet": "Diabetes: Most-Read Stories of 2026&nbsp;&nbsp;Drug Topics",
+      "title": "FDA Approves Glemway, a First-of-Its-Kind GLP-1 Weight Loss Medication - Healthline",
+      "source": "Healthline",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS0tQR2hGT3g5dEFNdWwtVUNWeFdnSTJJQ3hoNEpaS0l3MnVzbzhSWDEyd1VWWFZRZ2c1dXE4TDJ1SkJCSUFhajNUVUFqdGVtR1dIeXZxU2c0V3R2T0xnR2dSOHpDWGF0R21BUkJISFFLRjAwR0xsRUVEelMtR25xNGN6Q1VfZjNZZnNPX01pOWY4Zw?oc=5",
+      "snippet": "FDA Approves Glemway, a First-of-Its-Kind GLP-1 Weight Loss Medication&nbsp;&nbsp;Healthline",
       "matched_query": "GLP-1 drug FDA approval"
     },
     {
-      "title": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version - Drug Topics",
-      "source": "Drug Topics",
-      "date": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclVjUDd2WUdKT2xtRUtFT3ltUHJ0SFQtdjN1Nl93S2F3Qy1ud19iY0M3ZjFnSHJPZF9WTG1XWTBDTVU2RjA2VHZQZDZVaWRKcjh4S04xUGJDV1NqWkI0aVZCdE5sUllwSkpudDdSdEtvcEVVRFRiN2w3STQ0T0RjMm1kWm1kUkxqeTl5Q3N2M3hMX1prY2dpZk9zV3NvU1RC?oc=5",
-      "snippet": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version&nbsp;&nbsp;Drug Topics",
-      "matched_query": "GLP-1 obesity diabetes new indication"
+      "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development - Wiley Online Library",
+      "source": "Wiley Online Library",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMkdkTHFPd0J5TU91a250WXZ3VTFnZ05FTzRULXBIYkU3RzRkVXVCS0NGaGl0TGFKdFFlR3lhdDJsZmdNZDR0ZFpuM1lzd1k5NmxXa2Jva3pvVlFJT0JlcV9uTWgtaGY0V3c?oc=5",
+      "snippet": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development&nbsp;&nbsp;Wiley Online Library",
+      "matched_query": "peptide therapeutic clinical trial"
     },
     {
-      "title": "GLP-1减肥针：千亿赛道狂欢与乱象 - ByDrug",
-      "source": "ByDrug",
-      "date": "Mon, 06 Jul 2026 15:26:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLVmZfTWlJM3l3NXFIaWZ2QXRBekhZb2QzNW5QdEdqMG1FS1VsWG5fUnFKNnNtNUpnTUFMOHBCbFk0Vm9sT2xlb0FsV3BMYjVodmhsR0drWG44OGJDb3VWcHNETGJldVRpVmQzVU1XM25Hd192N29aanplX2JUdw?oc=5",
-      "snippet": "GLP-1减肥针：千亿赛道狂欢与乱象&nbsp;&nbsp;ByDrug",
-      "matched_query": "GLP-1 多肽药物 审批"
+      "title": "In U.S., GLP-1 Usage Reaches New High - Gallup News",
+      "source": "Gallup News",
+      "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PYjRiWHBfN0g2Ni1jY0o1Z3N4Y19rcFREX0M5SWRraXBjNklSTkpNTl9Bc05CZTRBWlFrZS0xakFROWUzbnNWa1JzMXkxTmp1OC1FOTJvTXNqNHVwVWJmUUxMVU1jQWhXaTk5b3h1VUpIN0xMOEE?oc=5",
+      "snippet": "In U.S., GLP-1 Usage Reaches New High&nbsp;&nbsp;Gallup News",
+      "matched_query": "semaglutide tirzepatide news"
+    },
+    {
+      "title": "What can GLP-1s do beside treat diabetes and obesity? - Labiotech.eu",
+      "source": "Labiotech.eu",
+      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3TkRQZ0xjUDVuSS1JbWVHZkNqT2dGdXRkOUh3YnNlUzJqU3IyUERTem9jSjhmQ2hKNmRMZ3NUSGo3em9HdXRnaEZDOXhCLXhsUGRyQnM4M1pxTDhsOUp3b0dkeUVUUzA?oc=5",
+      "snippet": "What can GLP-1s do beside treat diabetes and obesity?&nbsp;&nbsp;Labiotech.eu",
+      "matched_query": "GLP-1 obesity diabetes new indication"
     }
   ]
 }
