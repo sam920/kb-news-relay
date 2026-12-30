@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 87,
+  "total_raw": 91,
   "items": [
     {
       "title": "Medical Breakthroughs Had an Incredible Year - Bloomberg.com",
@@ -13,20 +13,20 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70% - Science Daily",
-      "source": "Science Daily",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ck1NdlBWbUZJU1ppY0FxV3k1eDd1cjQzcVZaQzRRNGlVMElTZmlqRk5kXzZVYzRSU0RwTlRmM1dHNmJlVTM2OEhpTjRJc0lKVnBuN3I5N3hyMjN0Z2tCRjlQNlNNWXBQMWFNMW5aZw?oc=5",
-      "snippet": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%&nbsp;&nbsp;Science Daily",
-      "matched_query": "mRNA vaccine new development"
+      "title": "mQBeta Biotechnology, Formerly Iaso Therapeutics, Appoints J. Tyler Martin, M.D., as President and CEO - Webull",
+      "source": "Webull",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qTm1kbjU2WFZvbXBqRFFWeHNWMVVETWxnZDhCcW4zR0N5YjlCSHFYWDcxcGc4bWtEdGtNbDhvWUFIS1l2NnNMR2llX0VMYnVuY1V0bkcwN24?oc=5",
+      "snippet": "mQBeta Biotechnology, Formerly Iaso Therapeutics, Appoints J. Tyler Martin, M.D., as President and CEO&nbsp;&nbsp;Webull",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
-      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
-      "source": "FirstWord Pharma",
-      "date": "Tue, 26 May 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
-      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
-      "matched_query": "VLP vaccine pipeline"
+      "title": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles - Nature",
+      "source": "Nature",
+      "date": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRFNMTVVxRmxnNmlaMndSR0lIWGsyWkVLd0xLMWI4QUdFRmI1OXFFd2E4Z3hLM1psc19VOG5LNUZianFTdHc3YTVDczRvaTgzLWZuMnJYNng1U3RiR0I0?oc=5",
+      "snippet": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles&nbsp;&nbsp;Nature",
+      "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
       "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
@@ -59,6 +59,14 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
       "snippet": "Moderna avoids $1.3 billion payout in COVID vaccine patent case&nbsp;&nbsp;Reuters",
       "matched_query": "vaccine patent infringement lawsuit"
+    },
+    {
+      "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
+      "source": "WSJ",
+      "date": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0VGbTM5VUNtc0gyckhWZUt1c2otQjlFOTRDQ25nN1JHWkNuYTA3WkdPOFVBWDhCOWhqNzUtVjRyVGFRN09Ddlp4aGotSHdSRXJ6UGE1Q19RM3B6SkhxNmN2LWUzWXR5RW5tazA0UGR2NVk1VXNpaTFMVUdxUzEwWmxZdTFtamNITDJxaVNGYUl6M1d3Qm5JcW55S3dTd1d0bGl6bA?oc=5",
+      "snippet": "Pharma Industry Stares Down Biggest Patent Cliff in Decades&nbsp;&nbsp;WSJ",
+      "matched_query": "vaccine patent expiration"
     },
     {
       "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
@@ -117,11 +125,11 @@
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
-      "title": "迈科康科创板IPO终止 三年亏损超11亿元 高瓴资本是股东 - chinastarmarket.cn",
-      "source": "chinastarmarket.cn",
-      "date": "Sat, 26 Dec 2026 21:01:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wUTl6ai1FUl9MWTdfaENuMVBHY1FCNzV2QjN4Tjd1WG5wZFlQQlZYYTBxNUdBRl9CTVdPRlc2UC1wYm1LSVRMYnlVTURBUG9JNDhnYU1JZGg?oc=5",
-      "snippet": "迈科康科创板IPO终止 三年亏损超11亿元 高瓴资本是股东&nbsp;&nbsp;chinastarmarket.cn",
+      "title": "什么是佐剂？ 关于疫苗幕后功臣的一切须知 - World Economic Forum",
+      "source": "World Economic Forum",
+      "date": "Wed, 28 Oct 2026 17:53:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGhiYlVyM29aelJPakx6TEhfZTFfSzVucVpYd3d4UjdQN1BCQ0luV3U0ZHFyMndMMGdFQzYxWjlrT19sbVRMcWkydWJDb0FOZU5OUHJpMHo5UE0zOW53MUxkM2R5QUUwN2pJeG1yVGhScTBuZGJfa2REMVVQaWsySnoxQ0xwbno3Zlc4QmF2LVpvNXNVeTVWbUZ5UEYtV2dJbF9fbzJpdEVDV0piNHpydkx0LXRGWkhjUkI1X25SQWQ?oc=5",
+      "snippet": "什么是佐剂？ 关于疫苗幕后功臣的一切须知&nbsp;&nbsp;World Economic Forum",
       "matched_query": "疫苗佐剂 新型佐剂"
     },
     {
@@ -141,11 +149,11 @@
       "matched_query": "mRNA 疫苗 专利 诉讼"
     },
     {
-      "title": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场 - 财联社电报",
-      "source": "财联社电报",
-      "date": "Thu, 06 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaZ1ZPbnM1Y0dBX0lZTUZ1cmkxenRtcHpMZndnRkdqcFRseDlLMmgzdTNNMUNpaGxQMXFuaWg3Q09KUjVKWXc?oc=5",
-      "snippet": "全球首款mRNA流感疫苗获FDA批准 莫德纳押注下一代疫苗市场&nbsp;&nbsp;财联社电报",
+      "title": "2026年肿瘤疫苗行业调研报告：从实验室到商业化：mRNA肿瘤疫苗迈出最关键一步 - 财富号",
+      "source": "财富号",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdVRoXzRkZENPVzZDVDljQXctSkttNTZWc2ZhVHd2OGtYWG9iYVU5bEJMZVJYOTNmc2NRTzk3Skc3T0JJY0xEcWZSOTJRU1FzZE5tYU0ycnhZWDFhWTRxQzBlSVU1ekhWUEJjUTlkOVE1V0xWcDJNT3JnaVRMZ214OTljM202NXdLNzVYdEpBNUR3bkY5aVpXU2tUWEdaYU5Yd185UEd1ak1kZ2M1eEFQRXktLTBpSzZWY0d2V05TbWFlT2p0YkNzVWUzbEdjb2FZUW5SbERWcnhTVnlWcVM3aFJ5eWdLZjJ0YndSek5NMjdlYTdkU1hob2xic05lbk0?oc=5",
+      "snippet": "2026年肿瘤疫苗行业调研报告：从实验室到商业化：mRNA肿瘤疫苗迈出最关键一步&nbsp;&nbsp;财富号",
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
@@ -157,20 +165,20 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
-      "source": "CEPI",
-      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
-      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
-      "matched_query": "mRNA vaccine new development"
+      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
+      "source": "FirstWord Pharma",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
+      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
-      "title": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B - Genetic Engineering and Biotechnology News",
-      "source": "Genetic Engineering and Biotechnology News",
-      "date": "Tue, 26 May 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlhZmpyamJ5UkFjU1d4UDBEck1zVGdlMGpaVG54WHNJY1NaS1BEcmloRXJvdm9KSFNxWmEwQjYyWFRUMXJUdFdwTld4V1ROVDdNZFVNYnZWWDVmcHpPM1pIc0JzNUt5V2pYdUI1OW9XQ0tyRk16MU9rbW9FSE42VlM2bjlrWlo2ZlVoSjA0WlJuUDhwb05kNlhoTUZNZHlVN2lWUUpOSlZPTzZ2NVhrWEppTHhNODR5T2ZnUUlGdDJ3M1pXVzNSejNXQ0pxUmprZnF2UEZyeUxOOThC?oc=5",
-      "snippet": "Triple Play: Lilly Acquires Three Developers of Infectious Disease Vaccines for Up-to-$3.8B&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
-      "matched_query": "VLP vaccine pipeline"
+      "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
+      "source": "Frontiers",
+      "date": "Fri, 24 Feb 2023 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
+      "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
+      "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
       "title": "The recent advances in vaccine adjuvants - Frontiers",
@@ -187,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbloyWE8tV05QcU05cW1ueVJoYnBxYU8ta0lFbDNEUlZZN29fOUprdDNzRTlaaDdCU2IyT2ROUEFqVWJqUjRoMHhxOEljSWZadEZWdE5kUGZUWklCdE9KZG9kMUN3MTJKbmJnTDBCQWE2X0c2X3NuZFJERFNET0J1S3N2NGxuTWlLUFBwNEFGQXZTLVU?oc=5",
       "snippet": "Sanofi joins the mRNA vaccine patent wars&nbsp;&nbsp;European Biotechnology Magazine",
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
-    },
-    {
-      "title": "Moderna Wins COVID-19 Vaccine Patent Appeal - StockTitan",
-      "source": "StockTitan",
-      "date": "Tue, 29 Dec 2026 18:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOXzNuaVBqQnFNNEJOcE5VWW45N201OEx4N0xYb2VOYlhlUnhGaldWLVFXZkRiMlZZbkNBZG50dkVnc29QTnFVQXY2QTM5ei0yYkI2a1JRYVlnZVdGUzZtVkRBZW1IbFc0Q2ZpM1c5N2hPd1VGWVB4SVA4clFFb2lzRnpuRWRjZm1ZVE5nLVV5cG1md0tQc2NMS1NSRHJ0X1RUVmZCWXZDaGl3VUxlWEhTLXV3VEJfM3pq?oc=5",
-      "snippet": "Moderna Wins COVID-19 Vaccine Patent Appeal&nbsp;&nbsp;StockTitan",
-      "matched_query": "vaccine adjuvant patent"
     }
   ]
 }
