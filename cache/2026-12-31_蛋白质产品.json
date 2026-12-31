@@ -2,22 +2,30 @@
   "date": "2026-12-31",
   "topic": "蛋白质产品",
   "total": 24,
-  "total_raw": 75,
+  "total_raw": 80,
   "items": [
     {
-      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
-      "source": "Oncology News Central",
-      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
-      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
+      "title": "FDA Approves Khondaya for Sjögren's Disease - PharmExec.com",
+      "source": "PharmExec.com",
+      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdTF1QUQ1b2FkYy1ldFgxLXJxNHF4RHo3VlNNcXZFWTFTZTFrNFQ3cXlDU01oXzBJM2pjUVpDLVJlYjk4VDV5amJodWczMDJfUDF1UFZNZnFxdHZROVVqMkF3ZFRFVHVvTkVMNEg3Ulh3N0FnOUZN?oc=5",
+      "snippet": "FDA Approves Khondaya for Sjögren's Disease&nbsp;&nbsp;PharmExec.com",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million - 더파마뉴스",
-      "source": "더파마뉴스",
-      "date": "Mon, 28 Dec 2026 07:20:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
-      "snippet": "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million&nbsp;&nbsp;더파마뉴스",
+      "title": "The clinical trial landscape of bispecific antibodies in non-small cell lung cancer: mechanistic trends and developmental strategies - Frontiers",
+      "source": "Frontiers",
+      "date": "Mon, 10 Aug 2026 07:02:26 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkxaY0lMdGtPS2IxWXFQcC11TmtuSnFGUmcwOHNCbVdaMEJ2TEJOSVh0OFdNcUV3NGVTcC1LV3R0UGtHUDJPZjhvQWYxRkE1Mk1HSzl4YjdfSHFPUGZ6ZWJIb1hkS2lISFphc1hIa1pMYV9xcV9MM3huT0VpY1ZsQ1hfYUdPYzRpQU90TFRmM3Fmempr?oc=5",
+      "snippet": "The clinical trial landscape of bispecific antibodies in non-small cell lung cancer: mechanistic trends and developmental strategies&nbsp;&nbsp;Frontiers",
+      "matched_query": "bispecific antibody clinical trial"
+    },
+    {
+      "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma - StreetInsider",
+      "source": "StreetInsider",
+      "date": "Thu, 31 Dec 2026 19:46:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzlMRFJJbURWLXRIb0wyYlBwejVKNXJPd24yWXU4cTRPcVVad0tvVWdCODdtRkdFUVNiMmZYVTh4ZDhmQUs3OVd1MzlkMTRjaG43MU93QlNDNFZOQmwtaXp5bWtZdGVacmFoei1sdFNwejdjTEdwN2hnVnJ1WW04czJrOW1Ba0NtTlM0TFktVTVoX1ZMclRhOVdJS0lhdE5ET2xIWWtTc2pyenprVk1VV2VKUS05OWcxYVcwWWZBb2puLVV4bkhsaFlKOA?oc=5",
+      "snippet": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma&nbsp;&nbsp;StreetInsider",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -29,11 +37,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar - 더파마뉴스",
-      "source": "더파마뉴스",
-      "date": "Thu, 31 Dec 2026 04:57:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkFjcnd4dElmTDNjUHd5X3F3RE1WTUs5TThjZl9HSl92UF9xanFTTUpWTlUxUFpIZ3o4OWUwSDdzYlpKZzNub2hVMFVuRDNacEM4bDJabTFiTFllakNaZ0pmQmxBVlIwLU1zeXB2ZThZQ1ZTWklxS1RtN3o0dTdTdk56RUFuSzdHcXFLUGtHSQ?oc=5",
-      "snippet": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar&nbsp;&nbsp;더파마뉴스",
+      "title": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab - The Pharma Letter",
+      "source": "The Pharma Letter",
+      "date": "Thu, 31 Dec 2026 15:22:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdks3OE1USmZBeC12UFdWV2p3a0pGM082aEIxOWhDaVhUOE9ia0ZUbDdYZ19BWEYzam91OXhaZ0dlZFcySGVJRzdNZVhVUzhrNE92UzFIU1FfcE15UkJ5TXhFNUdEVU9hWGhaYWUwUVNISVhnOVQ1MU9QTWhMUmtfYVZqU2FvMzU4TnBRYkJoeXprblU1U05VZXdid2dNNmEyR3JWajhiT0g4bXk1RktGa3hMZlNPN0ZzWVZUTVUtQ0UyckF1MGdHZU1oS1JQdVU?oc=5",
+      "snippet": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab&nbsp;&nbsp;The Pharma Letter",
       "matched_query": "biosimilar approval"
     },
     {
@@ -117,27 +125,35 @@
       "matched_query": "重组蛋白 药物 研发"
     },
     {
-      "title": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品 - 摩熵医药",
+      "title": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽 - 摩熵医药",
       "source": "摩熵医药",
-      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
-      "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRWpwSzRiMW16Z2xPaEtGMWxnNEdfX3UtZ0YxaDl3emNjanJsWEtuakFlTkk3RkdLNnJtSlZKajQzR0l0MGNVOUZlaTItNUZzYmVtdkdISQ?oc=5",
+      "snippet": "翰宇药业HY3003获FDA临床许可！国产GLP-1/GIP/GCGR三重激动剂出海提速，减重效果优于替尔泊肽&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
-      "title": "FDA Approves Teclistamab Monotherapy in R/R Multiple Myeloma - Medscape",
-      "source": "Medscape",
-      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3pWRExDbkttNm5ZbDM2NkFlTDk3by1xbUQ5RzRBdmd2bWNIYjhLN0MzOHRLbnZrTVIzVkw4cmcyLXQtNFFtallzV2xscElpazU2cFc0VzV4cHo2SmhYcGhjdEZEYjRaWXBRNDM0end1aUs3eTkxMlc5d0JuYXM1ZEthVjBDZGlQZENvbS1nTkFOVDVseDk2Qy1qV3BDWDNsZGx1R1NGMTljWHM?oc=5",
-      "snippet": "FDA Approves Teclistamab Monotherapy in R/R Multiple Myeloma&nbsp;&nbsp;Medscape",
+      "title": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma - Oncology News Central",
+      "source": "Oncology News Central",
+      "date": "Tue, 22 Dec 2026 17:53:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa291MjYwdTVoXzh6Q2xUVmUzWmFTWWxGQWtfQzM5RzdtTW1WODZnbkZtaGdQVWNLaVJCSXhrLTJWaTczNUJERGdYdWtvVE92TnE5c283QW4xZW9YcGQwRVE0NjF5clRucDZpQ1pnOG43LVpRSTBtb1dKZkZGbi1ibnNReFFabFFUYThBR3NYWU9EQ3RSaUxmR1U0YlBlTmt3dlFLQWgxWEtSV0pJbTNZ?oc=5",
+      "snippet": "FDA Approves Anito-Cel for Relapsed/Refractory Multiple Myeloma&nbsp;&nbsp;Oncology News Central",
       "matched_query": "monoclonal antibody FDA approval"
     },
     {
-      "title": "Bispecific ADCs could unlock thousands of new cancer targets - Drug Discovery News",
-      "source": "Drug Discovery News",
-      "date": "Thu, 27 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWZFN1dGR2gwLWR2NHVvaW9rSlY3bGhhRWEtU2ZBMFc2bWZ3NWZtcW9QNXprUUJnSEoxUl9VMFBfY3pUS2tXbTZoeXRrVzJrcGZmdnpUMXJBQzBFR2czVkpzSFdjVTljWDI4TG50SW1vbURWSWtkWFkzaFpNZExycHNUYTJWMzJkU2gzRm1IVFVnbVJWMkhTclFmQ0sxZHdIRnc?oc=5",
-      "snippet": "Bispecific ADCs could unlock thousands of new cancer targets&nbsp;&nbsp;Drug Discovery News",
+      "title": "Relapsed or Refractory Multiple Myeloma: Early-Phase Trial Investigates Novel Bispecific Antibody - The ASCO Post",
+      "source": "The ASCO Post",
+      "date": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ3E4NVdFa2FFQWhkall5S2hNM1pqYjdPWlZsRUR0VXdnamlpQkxGV21EbHhabm9odUp0SndXNFVtMnRHdkRuanl4R0x6MDhoWW11X1ZHTENKajNyQkNPd1h0U2pZZk1uRVhCMElvY0luN1JCdGFkOHVqVkV4d1NJeWRvZHhXMnNSeWFPTktTMGJKeVE1YnF5OGVJcG1OQmZtTWVxejZyeDNzbVdvZ2lTTTZyQ0hONUN5dnBZLXAwTDNLa1pwMERPeFc4a2g2aUdQV3pkVEEyYw?oc=5",
+      "snippet": "Relapsed or Refractory Multiple Myeloma: Early-Phase Trial Investigates Novel Bispecific Antibody&nbsp;&nbsp;The ASCO Post",
+      "matched_query": "bispecific antibody clinical trial"
+    },
+    {
+      "title": "Can Trodelvy and Zenddmya Strengthen GILD's Oncology Outlook? - TradingView",
+      "source": "TradingView",
+      "date": "Thu, 31 Dec 2026 16:56:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXJaZnlzd19lc1NiUkdNUmtFMnlINngxY3R6TUlPRjhwSnB1cV92Y2FuTU4xRjJ5VjVvVzF0ZEdXVWdHQWMwNW9sQV9veVV3cHFIMFhLbzhBcFhjYzF5UHBUVGR6b0dOMVVBdzVrRHk0RjNsU2VsTjBDX2FsU3NqQlRPeDAyaTFPRkpLcUNkLXdnNGNKSGpFbUltM0xWOWRjcHJUdkdmTFpiVnZQOVNaVDZRRUthYTQ?oc=5",
+      "snippet": "Can Trodelvy and Zenddmya Strengthen GILD's Oncology Outlook?&nbsp;&nbsp;TradingView",
       "matched_query": "ADC antibody drug conjugate news"
     },
     {
@@ -149,11 +165,11 @@
       "matched_query": "recombinant protein therapeutic approval"
     },
     {
-      "title": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab - The Pharma Letter",
-      "source": "The Pharma Letter",
-      "date": "Thu, 31 Dec 2026 11:55:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdks3OE1USmZBeC12UFdWV2p3a0pGM082aEIxOWhDaVhUOE9ia0ZUbDdYZ19BWEYzam91OXhaZ0dlZFcySGVJRzdNZVhVUzhrNE92UzFIU1FfcE15UkJ5TXhFNUdEVU9hWGhaYWUwUVNISVhnOVQ1MU9QTWhMUmtfYVZqU2FvMzU4TnBRYkJoeXprblU1U05VZXdid2dNNmEyR3JWajhiT0g4bXk1RktGa3hMZlNPN0ZzWVZUTVUtQ0UyckF1MGdHZU1oS1JQdVU?oc=5",
-      "snippet": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab&nbsp;&nbsp;The Pharma Letter",
+      "title": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar - 더파마뉴스",
+      "source": "더파마뉴스",
+      "date": "Thu, 31 Dec 2026 04:57:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkFjcnd4dElmTDNjUHd5X3F3RE1WTUs5TThjZl9HSl92UF9xanFTTUpWTlUxUFpIZ3o4OWUwSDdzYlpKZzNub2hVMFVuRDNacEM4bDJabTFiTFllakNaZ0pmQmxBVlIwLU1zeXB2ZThZQ1ZTWklxS1RtN3o0dTdTdk56RUFuSzdHcXFLUGtHSQ?oc=5",
+      "snippet": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar&nbsp;&nbsp;더파마뉴스",
       "matched_query": "biosimilar approval"
     },
     {
@@ -179,22 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jN2hnb3VhajJFTGRJVUltb0FoLTBXYkJYSGs4em1mQllyM1RXaG5XdGt6SGYzZXMtdmlwVlBIbVl5elg5QTNGSURTQXJzUEY3OGFSRTJkaVF2ZFhjd1E3b2hrTkFMN01iXzdEVlFXWFQxdWYzS1o4bw?oc=5",
       "snippet": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks.&nbsp;&nbsp;National Academy of Medicine | NAM",
       "matched_query": "peptide therapeutic clinical trial"
-    },
-    {
-      "title": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen - IPWatchdog",
-      "source": "IPWatchdog",
-      "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHlGS0N6SV9MUHRoM0MybzNyeHluc2pTVUlVLVRKTHAxZmlCcl9wZUktZGJnNXFISmVuaG9MWlZSWXRmM0JISTZhcWMzeEk0dkRpb2hwNHlVUVM5Z2dqS0pBV2xFdndsTm9MRERSNFJuS0pORkV5ZDBvcDQxRzE5RUZFMU14TEo1S0NuNFlmWVRjejgz?oc=5",
-      "snippet": "The Future of Genus Patenting Strategies for Antibodies Post- Amgen&nbsp;&nbsp;IPWatchdog",
-      "matched_query": "antibody patent litigation"
-    },
-    {
-      "title": "Amgen Reaches Settlement Agreement With Bristol-Myers Squibb And Ono Pharmaceutical To Allow U.S. Launch Of OPDIVO® Biosimilar - Legal 500",
-      "source": "Legal 500",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRkFmdkVsWkJlcFJDd0pGRkVOT2UyZlZQRG9RLTdEUk13V09Pc0M2SEdwUkhZTHVNS2ZQeHlkUTRKMVNnX1NBTVdHanluaVE0dUhsWGZvVmhCcENqaHdTcFhkb0l5empySnppY0xCbVRHbDZ6V2RpMlJDa3BwTHlvbUVrTnpvRFZ4djQtSjQta1R4ZVRiWmROLU93dFdhbEd6dlFCUjlFd0Q3SGgwbUJYc1M2el9xUC04N3UwNzlZbklwanpKYTI0dHFTZzJ6N2dtTFV2eXNhZGo0ZTNxNEJ3bVVvRFZ3LXVmUXFkTml4ckRPRTZ4UDEzWER1VmFrSEt0XzNUVnc2VXdadFBlOFk3eWpOXzJpY1FmLU11Y0g4dXF6NGM?oc=5",
-      "snippet": "Amgen Reaches Settlement Agreement With Bristol-Myers Squibb And Ono Pharmaceutical To Allow U.S. Launch Of OPDIVO® Biosimilar&nbsp;&nbsp;Legal 500",
-      "matched_query": "biosimilar patent settlement"
     }
   ]
 }
