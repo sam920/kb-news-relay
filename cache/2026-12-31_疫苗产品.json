@@ -2,14 +2,14 @@
   "date": "2026-12-31",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 95,
+  "total_raw": 88,
   "items": [
     {
-      "title": "Medical Breakthroughs Had an Incredible Year - Bloomberg",
-      "source": "Bloomberg",
+      "title": "Medical Breakthroughs Had an Incredible Year - Bloomberg.com",
+      "source": "Bloomberg.com",
       "date": "Mon, 28 Dec 2026 13:00:18 GMT",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjVhNWhkb2JhV3VHeEVxbkVyWUU0T2lYS1JXNy10TlRLclVLN0RFT1BJQ05xZmtEUS1uMzk4U1lOUVAtSTk3d1FqeS1RUkZqMzFSSjBHWmZTZVE4RWVKU0s4Rm80Nld2RldicC1IcGJJS21fazhnWk9aQ2dod2cxenNqbHhCcjRySXlSMUw4bDlpUXM3RHhvLUpoYUNsTk0?oc=5",
-      "snippet": "Medical Breakthroughs Had an Incredible Year&nbsp;&nbsp;Bloomberg",
+      "snippet": "Medical Breakthroughs Had an Incredible Year&nbsp;&nbsp;Bloomberg.com",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
@@ -43,14 +43,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
       "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
-    },
-    {
-      "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Tue, 29 Dec 2026 21:45:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDB6Mkwtbk9UOGpZZXBWLXR4dUtaRXozQjd3cllzME5fV2tVbHpDWjloVGFaYWttNnZ2QXBSUGljWk9mWDFWak5DOFhxb3VOSEtwNjZnYU50SUdaU1ZROEt1UHVHR3ZtbWx1QVRoU2xTdkthOV9obzRDeUI0ODJSUUJhM3VPV2x1Y3c1eQ?oc=5",
-      "snippet": "Moderna dodges $1.3B Arbutus payment with US appeal win&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
       "title": "The Indian Gensing ‘Ashwagandha,’ Gets US Patent For Vaccine Adjuvant - Legal 500",
@@ -93,11 +85,11 @@
       "matched_query": "vaccine adjuvant China patent authorization"
     },
     {
-      "title": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0lRVkROWHRPaVhWMUFBUkNmeFYwVzhEMXlDSUM5Rmh4LUY4YnRNQlJoV2pjNW43ZFQ3aUxOS3pIVnNweFVtUlBCTnB0VzN5UjhQQ0FJTWMyeXl0eGE2d05VT3VILXRhaFRpdUk4RnBja2VWb21JMzgtTzE4RXRzMU45amJ5dw?oc=5",
-      "snippet": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges&nbsp;&nbsp;Yahoo Finance UK",
+      "title": "Plasmid DNA Manufacturing Trends to Watch in 2027: GMP Capacity, Cell-Free DNA and MRNA Templates Push the Market Toward USD 12.45 Billion by 2035 - Business Insider",
+      "source": "Business Insider",
+      "date": "Wed, 30 Dec 2026 16:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQSjdKcGVvNVU1MWxLbG9oUzlLemZpcnRHbllyb25NdUFjeU9fRGpWUmJEY29LNE5vb3MtakZtNVRjd3V4QTVEY29yTEZoT19CSXZEMEJVOUFjT2U4S3dTSl9QUE95cWYzWWxQMFJaeEhqVWJTa21kdGVMQmpxV0x5eHdsTkVOa0FpaHV4WUpMOUg2R3o4VElGbW13aUhqc09RcFZGU3d2ekRaOUlqcERTRDVMQUlaVmhfUEFHRy1QaDBUUk1LbFplaVg4VzUzMVZzeTJRV3RjVzdrQ09UNGVTd3ZCQlI0SVlIZS1Bczg2ZEVkTm10SXNtNTJkVm90TVoySzhrLTY2ckFySHhuM3BBb0J5dDhjUE5Pcmx3b2puU3JMb1BhV05ZMjgxM1k3TDFKTDIwcXpKamtBTkkxZ0thTGtMUHR3Slk?oc=5",
+      "snippet": "Plasmid DNA Manufacturing Trends to Watch in 2027: GMP Capacity, Cell-Free DNA and MRNA Templates Push the Market Toward USD 12.45 Billion by 2035&nbsp;&nbsp;Business Insider",
       "matched_query": "mRNA vaccine market size forecast 2026"
     },
     {
@@ -175,7 +167,7 @@
     {
       "title": "New Chemical Method Could Accelerate Development of Personalised mRNA Cancer Vaccines - The Indian Practitioner",
       "source": "The Indian Practitioner",
-      "date": "Thu, 31 Dec 2026 05:31:17 GMT",
+      "date": "Thu, 31 Dec 2026 11:00:53 GMT",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVlUd1FsZ1NWREl6T21pcFNSV1FJeEE4QTh5Vjd6dk9xNmV0T3hQTXBOQ2N6YzVWWF9USkhsdFNRanJFdlZaVE1CZ3pPS2hUZF9kazlwOXFrb3NTZVgwamNMaUxEMFFReldsVnFqdC1xaUJ4SWpwVXdKd2pXdXc2dGlOT1NneUUyTHZudi15cFp3UnVJRlR1bmVRNjVReW9QT1R6UlZIbTYwS19SbEFsbzZ1YnE0ajhlNGpHaA?oc=5",
       "snippet": "New Chemical Method Could Accelerate Development of Personalised mRNA Cancer Vaccines&nbsp;&nbsp;The Indian Practitioner",
       "matched_query": "mRNA vaccine new development"
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFVURFJiWmx1MzJrUEUyRzFaYVVUQWczdG1YU0hXeFJzeDFaOVVpNndENzR0cU5xMjJaaWtBTV8wcVdMX0RsR0xzNWFOSG04aVZrdHJaZWhqRUhQX1RHVDhCWER4dFhlQldfQXlmSTJMTEd1TU5sNTFjYlhabVZfeWtCaGt1MGduSnZDa3A5N3oxUQ?oc=5",
       "snippet": "New-age vaccine adjuvants, their development, and future perspective&nbsp;&nbsp;Frontiers",
       "matched_query": "vaccine adjuvant novel adjuvant system"
+    },
+    {
+      "title": "The recent advances in vaccine adjuvants - Frontiers",
+      "source": "Frontiers",
+      "date": "Mon, 12 May 2025 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
+      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
+      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
     }
   ]
 }
