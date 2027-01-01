@@ -2,16 +2,8 @@
   "date": "2027-01-01",
   "topic": "鹦鹉养殖",
   "total": 24,
-  "total_raw": 64,
+  "total_raw": 45,
   "items": [
-    {
-      "title": "Nearly a million birds shipped from Africa to Asia in 15 years; canaries top the list - Mongabay",
-      "source": "Mongabay",
-      "date": "Mon, 20 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1RrUnRGdmhmUGJ5ckJORS1yalBudmhTek1BbmxaeDRTQkp4NTctX2Z1WkJHcGk5NFJleXZjTllOUERxQmV1WWV2bndObnR3ajRobWh1bzVzSU1MQW01aHI3Y3pla01UNmNVY1B4MFFXUlpvVGYzWWpjekx0dm00RTBtbjByLWEtOEpEWGRLVnEtcExnVUFsRXlPZUtjdXd6SE9JS2JjS2hGSmpiV01iTUEzMEVfV2JKaVBR0gHAAUFVX3lxTE10a01lcWhwVTJfWlhQcjVUaTg5Q3pZNUpxQkFJUDdjNkxVTWZleUJQaEhHTS1vNVlNc2Jlb2MtbnMzc2JBMHlHMDJ5S2VYMFZ3Uy1OY05RR0steXRic1lVT1p6OW9lTkZVV3lKWDdzN2h1ZnpSRG5CTUJUTDBfZjZoQko4Qjk4bFFOMV83bFZSN2doS3VJVVkxUVZMeXRXQ3Y5MjhHSmNxdm5LWjY2M1NlSnNYUkM0QnViS3ZXTjUwLQ?oc=5",
-      "snippet": "Nearly a million birds shipped from Africa to Asia in 15 years; canaries top the list&nbsp;&nbsp;Mongabay",
-      "matched_query": "parrot CITES conservation"
-    },
     {
       "title": "Tasmania Police investigate theft of four Swift Parrots from a sanctuary - Rare Bird Alert",
       "source": "Rare Bird Alert",
@@ -19,14 +11,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY014SUZqNGE5OGlDakZwSGF1c1FWNmZtRXk0Y2c0QkNMeUxvaWNIaW1FUklrMmFiQTFwcmdDeTRuMW1HcHRsTnJMdVFzNUVURVJxWmUwY2x3OTNJQ0lWY2xVZ2lnR3JKd2RCU1JHZzlvZmRIdEp6bmNUbkJoaDR1YnYzS1VZdXhW?oc=5",
       "snippet": "Tasmania Police investigate theft of four Swift Parrots from a sanctuary&nbsp;&nbsp;Rare Bird Alert",
       "matched_query": "parrot breeding news"
-    },
-    {
-      "title": "A novel method for semen collection and artificial insemination in large parrots (Psittaciformes) - Nature",
-      "source": "Nature",
-      "date": "Tue, 25 Jun 2013 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1WEkwclNSUGJfelZ4STM3LWl3cFFLNXpHd1c5VXlMY0Q4ZFd6LUFlcFd6clBlTlJYZ1pKM3pyRmh0elcySTQyZm1rZEJzRzhSZ3dr?oc=5",
-      "snippet": "A novel method for semen collection and artificial insemination in large parrots (Psittaciformes)&nbsp;&nbsp;Nature",
-      "matched_query": "psittacine artificial insemination"
     },
     {
       "title": "European Bird Genetic Indicators Depend on Population and Ratio Assumptions - Bioengineer.org",
@@ -37,28 +21,20 @@
       "matched_query": "parrot genetic research"
     },
     {
+      "title": "Frozen Parrotfish Prices & Trade in Senegal — Market Overview 2026 - Tridge",
+      "source": "Tridge",
+      "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKMVAzYmtMNWVacVMtWmJlaGJ3U0drYmhTeF9CM2VOekhmNjRaNDZ1X3VsWjBHbHNiN0VIYlhlM2MtMnZSM2RTRnpJNjdGYzBwQlBDOEZvVXpTdFQ0U25PZEVTWkxjRlBUbXFz?oc=5",
+      "snippet": "Frozen Parrotfish Prices & Trade in Senegal — Market Overview 2026&nbsp;&nbsp;Tridge",
+      "matched_query": "parrot price market 2026"
+    },
+    {
       "title": "Pet Ownership Statistics - Forbes",
       "source": "Forbes",
       "date": "Thu, 03 Sep 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYekVOSlZSQmpNVnlFaG1yQm5vRWN0aXd4bmhGZG1YcXVDaEVLVVJabDdnZVNxS1RUd1l2NUlLTE9sTU9MMkhBLUN2WlFUMXVhSGRlWG5TRkZmSWZMckNkVFJEV080UVBVX1ZfbnhobHZ5elo0QTJPMVVn?oc=5",
       "snippet": "Pet Ownership Statistics&nbsp;&nbsp;Forbes",
       "matched_query": "pet bird price trend 2026"
-    },
-    {
-      "title": "Could this synthetic egg bring back extinct birds? Researchers urge caution - Nature",
-      "source": "Nature",
-      "date": "Tue, 19 May 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EVW5reVpIMk1ab3BYUnU5UC1ONmxNcnhnbzZvSWs0RVJadmR0TXJFLUpGZDU5T0RKUFRMTkRmY0YzMkpyX1pGbUlrREtZaGlObGlhZjFRRTdQellVQ0pR?oc=5",
-      "snippet": "Could this synthetic egg bring back extinct birds? Researchers urge caution&nbsp;&nbsp;Nature",
-      "matched_query": "parrot incubation breeding technology"
-    },
-    {
-      "title": "Artificial nests give Hong Kong’s cockatoos a home – and a chance to study their behavior - Mongabay",
-      "source": "Mongabay",
-      "date": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVNTcXVrVUNCXzlxdUhBajU0cW1vRDEtOVd4ejhza0IzRnBiWXhyZFNwb3BhQ25qYWFmT2NBbWs2RmZpUnYyT3hGZENRTnlZNnU1a0lCZFFJXzNyZGlkLTNWVkQ1LTYtbXNhTEQtVkQtSVBPWThxRDFraDRxaXdtaEsxQnBaZXp5WFZOTDN4Nkp3ME1DS2poWm1rOGJ0U0pEYlBTZ2txR2FPdVE1TTVKQ0tzQ1ZYaDBFTDFvNEFn0gHDAUFVX3lxTE41dVFKUkFWNHFIZmZCY1p4dThKWDY5emFoWGdUNngtOE1IVms2NlVEQnlOZ1hjYllVQmpqV3FvUUxWQXVhSm9xNmJTcWdNUlEzTGFob2FLT1VjMHl1eHhobm1mMHFWQ2NJcllnMmI5UlV5NGQzZ3VQOXE5NHoyUG42cHlfdzNnOVZ6UUtqZExtT0sybHp6ODU0OG9zc19pbnhIMWdseEJ5QTNLaDJjUFhJZ2J5c2ZlUjJtcmk3T0F2ZEhoaw?oc=5",
-      "snippet": "Artificial nests give Hong Kong’s cockatoos a home – and a chance to study their behavior&nbsp;&nbsp;Mongabay",
-      "matched_query": "artificial nest box parrot conservation"
     },
     {
       "title": "First successful of embryo development after artificial insemination using frozen sperm in Okinawa rail ( Hypotaenidia okinawae - Nature",
@@ -85,14 +61,6 @@
       "matched_query": "鹦鹉 人工繁育 标识 2026"
     },
     {
-      "title": "北海市民路边捡到“小太阳鹦鹉”，林业部门提醒：合规饲养有讲究 - 凤凰网",
-      "source": "凤凰网",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ldVZSVE14SkkyRHE0ckNZUkVBY2RJQ3dPaDNVNHVDNXJUR0o2SEd0aW1wckNPUWRnQTRIVDlUdWpaSjVVZkx6YkVsS00?oc=5",
-      "snippet": "北海市民路边捡到“小太阳鹦鹉”，林业部门提醒：合规饲养有讲究&nbsp;&nbsp;凤凰网",
-      "matched_query": "鹦鹉 合法饲养 标识"
-    },
-    {
       "title": "Study Linking Solar Farms to Bird Loss Draws Scrutiny in China - Sixth Tone",
       "source": "Sixth Tone",
       "date": "Fri, 21 Aug 2026 07:00:00 GMT",
@@ -101,28 +69,20 @@
       "matched_query": "China parrot farming policy"
     },
     {
-      "title": "Premiumization takes flight in Asian pet bird food - PetfoodIndustry",
-      "source": "PetfoodIndustry",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHlXYWVwaEhIc2tNWHh6QUlPRWREeFJrdXUzSS1odE9wbURaZHQ4TmJFOGtMQXNBMEl5QkxoTEJMLTFPRmFkclZaTmVLQ2lja1VOMUhweE1KX0NSWHBWaDlJMFQ0T2FhT0pYT3NONzNCQ24tNHBlRm9IRm90cGswSVVQUlRuQ2d5ZjBKX09pTEZtYlhESnRZd0dtamZldDB0bWU0V1BlMTFYT0xtVzNpMVFrajM?oc=5",
-      "snippet": "Premiumization takes flight in Asian pet bird food&nbsp;&nbsp;PetfoodIndustry",
-      "matched_query": "China parrot breeding market"
-    },
-    {
-      "title": "哪些名表越戴越值钱？2026硬通货榜单：百达翡丽5年涨24%、劳力士流通称王+FAQ - 新浪网",
-      "source": "新浪网",
-      "date": "Thu, 31 Dec 2026 08:49:39 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VQmFEYTRTMUNaSVdaUWxwVm94cTFFcDdRSW1faFdNYUFIYk45cXc5SjcxYUVoUEN2Z21aLURuenllcVBFOGg4QTRiWVRaMVBfdkdaTXM0X3ZmMjJVU0o5SkxZRElrLWwweVE?oc=5",
-      "snippet": "哪些名表越戴越值钱？2026硬通货榜单：百达翡丽5年涨24%、劳力士流通称王+FAQ&nbsp;&nbsp;新浪网",
+      "title": "百达翡丽鹦鹉螺多少钱？公价和行情差多少？2026最新行情说清+FAQ - 手机新浪网",
+      "source": "手机新浪网",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWX2Y3eHAyMXR1YzFFVnpKQlJnUFlVU1ZNOU54RURtQm8zal96bkNCM0RKNG5HVmFPM0FickxZTTRmNUFlVllIdExCcTE1X3JxMlR5dGtCQ3RhMGo0aHpN?oc=5",
+      "snippet": "百达翡丽鹦鹉螺多少钱？公价和行情差多少？2026最新行情说清+FAQ&nbsp;&nbsp;手机新浪网",
       "matched_query": "鹦鹉 价格 市场 行情 2026"
     },
     {
-      "title": "Global trade in wild birds is poorly monitored – the risks to wildlife, ecosystems and human health - The Conversation",
-      "source": "The Conversation",
-      "date": "Wed, 08 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVUR6VWc0SnhyTk91ZjRZNk1HOFNfa1R2c1k1Wkl4d29QcThwaE5XRGR0QjhKdzA5ZkE0UTVuRGdvdWxSUEdUZi1FZ0lVRzFKZnVzX1RSSmxvWjR3ZDd0aklJUkFKUzhvQS1tTmhqYm53Z1lScWNfWGZxTkRkZmZEdmdvQnFjTFlySFFldHZITng2V081RWloLXZHalBOLTk3MlpkWmFmWHYxLWZsMVdhMkdYQ01CRXBveG56NGtHLUdTZlY5VmhUZjRMQQ?oc=5",
-      "snippet": "Global trade in wild birds is poorly monitored – the risks to wildlife, ecosystems and human health&nbsp;&nbsp;The Conversation",
-      "matched_query": "parrot CITES conservation"
+      "title": "海口特色林下养殖激活乡村振兴新动能 - 中国新闻网",
+      "source": "中国新闻网",
+      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MdTN4RVByaHdIX0JLOXVWbWh2Rm03aUE1UHptdEtjOE5mX3RfbGIwLXg1STZfU3NqVHFDWGRZa3dmWll6dXhVSUR3c0Z4c29oY0dnSU1JVDV6ZzV6S3l6NXllREZtMXN4NnZFQg?oc=5",
+      "snippet": "海口特色林下养殖激活乡村振兴新动能&nbsp;&nbsp;中国新闻网",
+      "matched_query": "鹦鹉 繁育 技术 创新 2026"
     },
     {
       "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same - Mongabay",
@@ -141,28 +101,20 @@
       "matched_query": "parrot genetic research"
     },
     {
+      "title": "Coriander Prices Fall in India, 29 Dec 2026: EUR 1.91/kg FOB - CMB News",
+      "source": "CMB News",
+      "date": "Tue, 29 Dec 2026 06:13:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnVEZ3FqalVMa2RIVEdqM2U5RVpPNTVONjAwbkdWTnd4YWVqcjZ4Vk9xNW0yakxaMUdSOUltZzNRUW5ndkF5aVhLSEZfcTBxZTctbEZwaktPQW02aUQ0QXUwSWg3cEhOSEI4alB6ZTA2RHh0eTRIblpmMTBoc2M4d196aVpSYmtuWkxTUURtbXp4Q0Rxc0ZCQ3YtWQ?oc=5",
+      "snippet": "Coriander Prices Fall in India, 29 Dec 2026: EUR 1.91/kg FOB&nbsp;&nbsp;CMB News",
+      "matched_query": "parrot price market 2026"
+    },
+    {
       "title": "Report: Top trends reshaping private label pet products - PetfoodIndustry",
       "source": "PetfoodIndustry",
       "date": "Wed, 23 Sep 2026 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGEtZ3A0blM2S09OTUdQRmtZRGEtZmtoYjJZa0FiX3NJV0hOSC1qNEw5anF2WURHcmZ1NXRSZEk3RmViNzVLM0NyZkU5WVJzUmliZTF4UlhNTnltcEdZY05wYkV6bk0tckY0dFpnSnk3TldJT25faE14d3dlQmQwczI1ekk3RDl4Q3VtWUtRbmZEcnptNms4RERzN2pFUVo4Z3NubzRlWGR2STlPOEdod3BMdFJBckZpd2ZnaURxSE9PelNvczBMeU9JSmpXMVVtRG9GcHVNSDI1dw?oc=5",
       "snippet": "Report: Top trends reshaping private label pet products&nbsp;&nbsp;PetfoodIndustry",
       "matched_query": "pet bird price trend 2026"
-    },
-    {
-      "title": "Critically endangered kākāpō parrot has standout breeding season - Mongabay",
-      "source": "Mongabay",
-      "date": "Mon, 09 Mar 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0RMY3VnUkVhWVktUjhSeGVpeFdtaWpJX0hlM055ZFBVRUNHd0JiVmJqN245aXlxT09MYy14d1VUQTBMd0g5eUo1aEN6SmhZdXFXeThtamFRZWZ2SVZrU1pOTmJva1h5WU9ES0VXWDE3WHAwYWVYd0tFbjJGSUxqeTZoTjBmY1l0WC1wMF9DbUdhZ1NwZUlwZ1cyaTAzbDhsRzNGTlEyQW8?oc=5",
-      "snippet": "Critically endangered kākāpō parrot has standout breeding season&nbsp;&nbsp;Mongabay",
-      "matched_query": "parrot incubation breeding technology"
-    },
-    {
-      "title": "Artificial nests help Hong Kong’s rare cockatoos cope with a ‘housing crisis’ - Mongabay",
-      "source": "Mongabay",
-      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXd3WXhJcndBa254Y2lOb2ZJZS1QNlNRNmFCRjhWSU5tV0RvRElPZHA5andMc0RReTQwZmhWWnJRcmFIZDlpbjJwaGpxZVdqRHd3UFZLT3JwMjZFejZ1c2VpYXVlNnZ0T1lEUTM0MGxIV1k2MXVPQ2wxMEs5cnN4LUc3Qm90X21maG9nZmNsYkFHTFhiWlZtT3ZtN0dTR1NhVElPSHZ1QXRGMGZzaDdRNlN4Smt6dw?oc=5",
-      "snippet": "Artificial nests help Hong Kong’s rare cockatoos cope with a ‘housing crisis’&nbsp;&nbsp;Mongabay",
-      "matched_query": "artificial nest box parrot conservation"
     },
     {
       "title": "Egg-cellent advance: Frozen sperm enables embryo development in endangered Japanese bird - EurekAlert!",
@@ -189,12 +141,60 @@
       "matched_query": "鹦鹉 人工繁育 标识 2026"
     },
     {
-      "title": "合法养鹦鹉先办这张卡 标识卡相当于鹦鹉的“电子身份证” - News.QQ.com",
-      "source": "News.QQ.com",
-      "date": "Fri, 17 Oct 2025 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZd0NiODBWMWxxa3BPT3hCNnlmUkVDRmV1RHFLbmJrdUl4eXQtOGk2eExfQVprdndhallXTE5feW1oNGQ0MXlJSlZtWll2RUtyaWo1Z0l3?oc=5",
-      "snippet": "合法养鹦鹉先办这张卡 标识卡相当于鹦鹉的“电子身份证”&nbsp;&nbsp;News.QQ.com",
-      "matched_query": "鹦鹉 合法饲养 标识"
+      "title": "Study saying China’s solar policy hurt birds may have miscounted 2 billion egrets - South China Morning Post",
+      "source": "South China Morning Post",
+      "date": "Sun, 06 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTDk3SjBsOFpOMFJFZG9sWGFJT0U5dkRxQVpvZXlqc0NreWpNOXVOeVBFZ0dkOHE2LUlDYXp4bXJZTE5xbkdQckJSVVBfRHc2RWVoVHd5X3ZXWElUdks4YUNPNnduU2poekJmU3lOOGdjWjJ0UklCRjVZX3VrN2JfWHZhUTZ2RWFheWE3TnBDZ2pNQk1wTi1IV1laOWRlTVdrX0FSelhyeXpYX2NWT1kxamhxWUdfdXFoLTA0UEduSktXOXpkYUp3S1VCcXNXa2NvaWfSAdIBQVVfeXFMUEVfdVMwZ25vZ2hZdW80emJNcjVhQWRWYV80emtUVktSYnFzRFU3azRZVE8zcTNKNHNJQ2J1Szd6WVZhaGU5dlJXTElxWHZ6RC1hWFNTR0d3am11cC1pQ01QZEFVVG95RjBIYU5pQm1hcF9LejRYT2hqY2hBblU0RU1jVFJFaUhDTHVIYzg2SkdpVG9PenB0bjhFeHFYV0pFTkJVRHZKR3VOcElKWC1qZUJnSXp4dzlUaXNaMFJCbU53YTJ6QnIzUmZpaG1oNHJjU253?oc=5",
+      "snippet": "Study saying China’s solar policy hurt birds may have miscounted 2 billion egrets&nbsp;&nbsp;South China Morning Post",
+      "matched_query": "China parrot farming policy"
+    },
+    {
+      "title": "30万以上名表买什么牌子好？2026年三大品牌价格倒挂真相+FAQ - 新浪网",
+      "source": "新浪网",
+      "date": "Mon, 21 Dec 2026 07:35:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yWkN3RjFEc0JSTUN0UC1NWmhULWp5REYyQW5UMDRyT2tJRlFXaVV4bWlMTktNcVJHQXZVcTIwVUNxZFJJZUpSOXR5dFZpWEVpTDl2R2dLWlhob2FYQTVR?oc=5",
+      "snippet": "30万以上名表买什么牌子好？2026年三大品牌价格倒挂真相+FAQ&nbsp;&nbsp;新浪网",
+      "matched_query": "鹦鹉 价格 市场 行情 2026"
+    },
+    {
+      "title": "Loro Parque Fundación's Breeding Centre in Tenerife Welcomes Over 1,300 Chicklings in 2026 - Tenerife Weekly News",
+      "source": "Tenerife Weekly News",
+      "date": "Thu, 31 Dec 2026 07:35:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjZ5eTk4cGNFNzNmcnNNNnZQVUtINnpCWkE5N0VNUTZ6d1AySW5NcHRPWVYzV2ZzcWlYb3c0eFRBdE42SC1rWWtkWXRmU2Vac2dUZnFzYWR4d0JoeXBDWEFsYXM1b2x4dVcwUmFsOHNhNFRxWWZXaWl2X0Y5V1lNVUpGY2J1dnQ2dUdDd00zcV84VVJwSFlqUzdqUnhuc2VzbnJ4OS1wZ093emFlX2JqcnBpSmRScV95RTRJQlhNLUprOTJZUFE?oc=5",
+      "snippet": "Loro Parque Fundación's Breeding Centre in Tenerife Welcomes Over 1,300 Chicklings in 2026&nbsp;&nbsp;Tenerife Weekly News",
+      "matched_query": "parrot breeding news"
+    },
+    {
+      "title": "Analysis of ancient parrot DNA reveals sophisticated, long-distance animal trade network that pre-dates the Inca Empire - EurekAlert!",
+      "source": "EurekAlert!",
+      "date": "Tue, 10 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CeEstSFBKMDljZXprWDUwdTBFSEdfRGpaOGFJclAwRnlKNWo2RzNBMEw4WVBkSnVYc1h6c2lxZFlUTmVrdS1TbldjMnVwdnBMeFFjQWNoTzFkRUg3aGc?oc=5",
+      "snippet": "Analysis of ancient parrot DNA reveals sophisticated, long-distance animal trade network that pre-dates the Inca Empire&nbsp;&nbsp;EurekAlert!",
+      "matched_query": "parrot genetic research"
+    },
+    {
+      "title": "Bird Food Market Size, Share, Trends 2036 - Future Market Insights",
+      "source": "Future Market Insights",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkVWVaUnZNRDJrNXFYLVBPa2RmSl9NbkpNN3NDVnJyeGlkcXREcVE2MVJxNFotS1hjQm1nVGRCWjhsdnpiVDNiWkVLbVFqOU5MYXFXTDZnc0d1eG9PTWNrUFQ1TmpXOEdlZktoTmpn?oc=5",
+      "snippet": "Bird Food Market Size, Share, Trends 2036&nbsp;&nbsp;Future Market Insights",
+      "matched_query": "parrot price market 2026"
+    },
+    {
+      "title": "U.S. Pet Industry Reaches $158 Billion in 2025, Poised for Continued Growth in 2026 - American Pet Products Association",
+      "source": "American Pet Products Association",
+      "date": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVJQZHlmbnFKa1lJZDYyOXk4WmtURVR1N3RrZGNLNWNUbXVKZ1prNXhHR0NxTi01MnlodzIzUjJXRXQxUzFaeUlKMXJqdDJKa25mcEZ0Q3lPeW4tSEhRMUROOWRqV2hXRTQtaEFCOXUyTTZtVlVHMzh2X253NGZlYUZXaExzNDY3UjY5dEdZR096dkU5OGY4TlJBWnUwbTJuNmttNUNMdXItQ1VsbDY5Nk9sUXFOQ1U5N1HSAcoBQVVfeXFMTS1Bd2FhanBzX1JKdVFERkt1X2dfclBtOURhaW9mR0xENjhaV3hDcEl2X01LSjF4NFgxMk9fbklfaDYwbmhVVkJSaWtJcEtQYjRTaFJIdTNLenVIMDZoWUNuMXVPZXc3djFHQlZRNnhvZ2ZEa19yZ2dMMHk4MUMzSmVtOUQyRGVoZmVCdUNYRTFhNFlyVmhoWDNkNV8xWGlySFh4dmhnSElZMzlBUWZjRjZNckdwLWI0amdZOGthMnB4TjFDWmRZWWthdw?oc=5",
+      "snippet": "U.S. Pet Industry Reaches $158 Billion in 2025, Poised for Continued Growth in 2026&nbsp;&nbsp;American Pet Products Association",
+      "matched_query": "pet bird price trend 2026"
+    },
+    {
+      "title": "Frozen sperm enables embryo development in endangered Japanese bird for first time—but chick fails to hatch - Phys.org",
+      "source": "Phys.org",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12NWxjMWo3NHAwcVZpUzJxaFhrY1JEcm5pSGZqSDlfNTBoeHZOeHU2ajloQnpON2xJbkF2S3hOcTctRG44OWl3aVd1MlBkanhFbHhGUDJjUl9RSnJpLWxDYXNCUHpnRThxMWdBYm4zRTVEam1KMWp5NklGQjY3UQ?oc=5",
+      "snippet": "Frozen sperm enables embryo development in endangered Japanese bird for first time—but chick fails to hatch&nbsp;&nbsp;Phys.org",
+      "matched_query": "avian semen cryopreservation artificial insemination"
     }
   ]
 }
