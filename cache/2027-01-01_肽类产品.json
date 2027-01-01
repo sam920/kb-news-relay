@@ -1,9 +1,17 @@
 {
   "date": "2027-01-01",
   "topic": "肽类产品",
-  "total": 20,
-  "total_raw": 20,
+  "total": 24,
+  "total_raw": 25,
   "items": [
+    {
+      "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss - The New York Times",
+      "source": "The New York Times",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEFoVEI2aHMwWEEyQXBQZVpXQW93RHRGRk92SGxxX0dmNWtEcEx6eFlENjlZUWNYQ0cwSXAxTVpMUW0xVkltZHhOelloTXJ3Vl9DNXBUYUhrWUZmM0xkd1ltMXlFaWtTYnlBTzlxT0VEMXBsYW5vOFpSdU5kdzBQdnZEb3FqU2gz?oc=5",
+      "snippet": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss&nbsp;&nbsp;The New York Times",
+      "matched_query": "GLP-1 drug FDA approval"
+    },
     {
       "title": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions - Nature",
       "source": "Nature",
@@ -37,6 +45,14 @@
       "matched_query": "GLP-1 多肽药物 审批"
     },
     {
+      "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss - CNN",
+      "source": "CNN",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RbEw5NE9zYjBkVlhWYmQwcmxuZDg1eHo0dnBJR2J4T1BleHB2V2trMHJJZ2tDT0FPNnZWZHRzWlNQWlpZUk1XZ3NVTjZCTmtFUlVtT3J1RTJNT3dtLXhNbjVJUjQtN08tSmVxTXFRN1pqeVZO?oc=5",
+      "snippet": "FDA approves combination GLP-1 drug, offering a new option for weight loss&nbsp;&nbsp;CNN",
+      "matched_query": "GLP-1 drug FDA approval"
+    },
+    {
       "title": "More People Are Turning to Peptide Therapy. Here’s What One Expert Says About the Benefits and Risks. - National Academy of Medicine | NAM",
       "source": "National Academy of Medicine | NAM",
       "date": "Wed, 16 Dec 2026 08:00:00 GMT",
@@ -61,12 +77,20 @@
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
-      "title": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品 - 摩熵医药",
-      "source": "摩熵医药",
-      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
-      "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
+      "title": "GLP-1减肥针：千亿赛道狂欢与乱象 - ByDrug",
+      "source": "ByDrug",
+      "date": "Mon, 06 Jul 2026 15:26:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLVmZfTWlJM3l3NXFIaWZ2QXRBekhZb2QzNW5QdEdqMG1FS1VsWG5fUnFKNnNtNUpnTUFMOHBCbFk0Vm9sT2xlb0FsV3BMYjVodmhsR0drWG44OGJDb3VWcHNETGJldVRpVmQzVU1XM25Hd192N29aanplX2JUdw?oc=5",
+      "snippet": "GLP-1减肥针：千亿赛道狂欢与乱象&nbsp;&nbsp;ByDrug",
       "matched_query": "GLP-1 多肽药物 审批"
+    },
+    {
+      "title": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRxUG5YOFM4MW5UYnpydHEzMFJQQUp1UnJFQkJISjdSR3RMMExUNjRtZDlRb1BSY2p2TENXakkyRE9mbXF3U1p1a25zN0JHS0tRNTNQNWhNeVhCMGlUUjE4Nk4zU0FVYjNpSkxkMlAwek41anJpdWwyN25TblFZLXJwYmN6ZW55TGYzNFQzYzNISWFJX2YzdnZOcmc1Ym9TYjU00gGoAUFVX3lxTE1LSWRlOWRJeGdTVHlLMm5BY25NTURMVDk3b2NRc1cxOURRSE11MkhoT2F0X3FQRU8xM3lMX0p3bXFwSkNBaDRBXzhFbGxGTFdhLV9jbHRnMk90Q2FxWG50bXU0eUE1RWlXVlYydzNfbGdxeXFVNW96SmhpcW1vZ09pdWVFdVBIa01qb3NXUHVLU1gtMjB1YlZFelNMYjJZY2tXcW9SZV82QQ?oc=5",
+      "snippet": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+      "matched_query": "GLP-1 drug FDA approval"
     },
     {
       "title": "Peptide Therapy for Prediabetes: What a New Trial Reveals - Diabetes In Control",
@@ -93,12 +117,20 @@
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
-      "title": "暴涨的GLP-1：减肥药未到，上游先吃饱 - 中国医药创新促进会",
-      "source": "中国医药创新促进会",
-      "date": "Wed, 11 Oct 2023 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rX09lc2xTSDdzR1Y4b3dyOWU4bWlhZmZ0Qm5JYVczZVZaczBhdXNIOUhhYUVsZzhzYjM4bXJtb0dGS25WMmFSNFJRRTZIVlNqcHlucHpjNWd1by1GRUpUdXgzdWt2WWZPNl8yVXVULWQ0b29vTjZqLXZB?oc=5",
-      "snippet": "暴涨的GLP-1：减肥药未到，上游先吃饱&nbsp;&nbsp;中国医药创新促进会",
+      "title": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品 - 摩熵医药",
+      "source": "摩熵医药",
+      "date": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SEw5MzU4Yl9ZeUc4bzNfMVJIMHB4ZWVGbGEtWXN4NDJQeXIxWmI4Z2xyeGp0Tzc4ckR1UEt6V3lqOHdTTmVHYldkVU51azh1V2R2d2dBVk5GZw?oc=5",
+      "snippet": "恒瑞医药1类减重新药HRS-1596片获批临床，每周一次口服GLP-1/GIP双靶点赛道再添新品&nbsp;&nbsp;摩熵医药",
       "matched_query": "GLP-1 多肽药物 审批"
+    },
+    {
+      "title": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Thu, 31 Dec 2026 13:10:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbEtfZHNHSXdmX1h3X3BldVIybFhhNzJXYnRkZGF1dVRxMHoxMmdKWVI4TzBtQUduNEZCRHR4cmd0STBmVmM4QWlObWJfdGppNmJMZ2x2Mlo4dmxWOFVrcXV4RTBJaHJ6YUt6TnZZeW5Mdi03ai0zRTlIaW12YWlMckZUTzlweUVSMmxZMkpMOFUxVWE0bEp3QzEtdnNlbnpIelMtcVhIT2JHZzlWalc1ZFdVRVo?oc=5",
+      "snippet": "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight&nbsp;&nbsp;TODAY.com",
+      "matched_query": "GLP-1 drug FDA approval"
     },
     {
       "title": "Medical toxicologist answers seven common questions about trending peptide therapies - News-Medical",
@@ -125,12 +157,20 @@
       "matched_query": "GLP-1 obesity diabetes new indication"
     },
     {
-      "title": "GLP-1减肥针：千亿赛道狂欢与乱象 - ByDrug",
-      "source": "ByDrug",
-      "date": "Mon, 06 Jul 2026 15:26:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLVmZfTWlJM3l3NXFIaWZ2QXRBekhZb2QzNW5QdEdqMG1FS1VsWG5fUnFKNnNtNUpnTUFMOHBCbFk0Vm9sT2xlb0FsV3BMYjVodmhsR0drWG44OGJDb3VWcHNETGJldVRpVmQzVU1XM25Hd192N29aanplX2JUdw?oc=5",
-      "snippet": "GLP-1减肥针：千亿赛道狂欢与乱象&nbsp;&nbsp;ByDrug",
+      "title": "暴涨的GLP-1：减肥药未到，上游先吃饱 - 中国医药创新促进会",
+      "source": "中国医药创新促进会",
+      "date": "Wed, 11 Oct 2023 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rX09lc2xTSDdzR1Y4b3dyOWU4bWlhZmZ0Qm5JYVczZVZaczBhdXNIOUhhYUVsZzhzYjM4bXJtb0dGS25WMmFSNFJRRTZIVlNqcHlucHpjNWd1by1GRUpUdXgzdWt2WWZPNl8yVXVULWQ0b29vTjZqLXZB?oc=5",
+      "snippet": "暴涨的GLP-1：减肥药未到，上游先吃饱&nbsp;&nbsp;中国医药创新促进会",
       "matched_query": "GLP-1 多肽药物 审批"
+    },
+    {
+      "title": "FDA approves new GLP-1 weight loss drug as 2027 options grow - WNYT.com",
+      "source": "WNYT.com",
+      "date": "Fri, 01 Jan 2027 03:43:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTBWQW43RVdBVGYzQVU2cE5xTWlqUGlPdXpSM3JZRWxFSDFwVTBYSTVUNGJ2cWlkYjRHdkVtT2hPM2hnNmFibzAtLXM2Z2o3QmdyQVE2ZnhiY1JMNGlCaU90TXhuYUttVmc1eEJSUmtxSWZ4U2JrMnIyNXFfU2c3WUZoUGduczk1MGtyaV96Ul9saDIxMzBkM1ZFM2ZNS01GMl8zVUUyU2ZXLXZNOWc?oc=5",
+      "snippet": "FDA approves new GLP-1 weight loss drug as 2027 options grow&nbsp;&nbsp;WNYT.com",
+      "matched_query": "GLP-1 drug FDA approval"
     },
     {
       "title": "Beyond Nature's Blueprint: Macrocyclic Peptides Containing Unnatural Amino Acids in Therapeutic Development - Wiley Online Library",
@@ -141,11 +181,11 @@
       "matched_query": "peptide therapeutic clinical trial"
     },
     {
-      "title": "In U.S., GLP-1 Usage Reaches New High - Gallup News",
-      "source": "Gallup News",
-      "date": "Tue, 07 Jul 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PYjRiWHBfN0g2Ni1jY0o1Z3N4Y19rcFREX0M5SWRraXBjNklSTkpNTl9Bc05CZTRBWlFrZS0xakFROWUzbnNWa1JzMXkxTmp1OC1FOTJvTXNqNHVwVWJmUUxMVU1jQWhXaTk5b3h1VUpIN0xMOEE?oc=5",
-      "snippet": "In U.S., GLP-1 Usage Reaches New High&nbsp;&nbsp;Gallup News",
+      "title": "Tirzepatide Beats Semaglutide for Weight Loss, Not Safety - Medscape",
+      "source": "Medscape",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0U0N0NsSTJlc010d0dkUWdiYTE0LWFMbk96cjhIOWNrUlhvUWpXSVRCbVNIZHZBYUx3aW5TYllkQkNEM0ZTcHVFQl9lcHVianptNl9kaHBoYUozaWw1NWRmdlRfRzF3eWlQTDJ0SDlwUEdCYTZteWRQOUlHWS1Va3A5MjVnalJBRlpXSHplR293VGdKZXo5T1NWUFpfb19jQkNhanNsUQ?oc=5",
+      "snippet": "Tirzepatide Beats Semaglutide for Weight Loss, Not Safety&nbsp;&nbsp;Medscape",
       "matched_query": "semaglutide tirzepatide news"
     },
     {
@@ -155,14 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclVjUDd2WUdKT2xtRUtFT3ltUHJ0SFQtdjN1Nl93S2F3Qy1ud19iY0M3ZjFnSHJPZF9WTG1XWTBDTVU2RjA2VHZQZDZVaWRKcjh4S04xUGJDV1NqWkI0aVZCdE5sUllwSkpudDdSdEtvcEVVRFRiN2w3STQ0T0RjMm1kWm1kUkxqeTl5Q3N2M3hMX1prY2dpZk9zV3NvU1RC?oc=5",
       "snippet": "Medicaid Coverage of Obesity GLP-1s May Shift From Diabetes Version&nbsp;&nbsp;Drug Topics",
       "matched_query": "GLP-1 obesity diabetes new indication"
-    },
-    {
-      "title": "减肥神药调查③GLP-1走红带火原料药企，到底能带来多少订单 - ThePaper.cn",
-      "source": "ThePaper.cn",
-      "date": "Tue, 06 Jun 2023 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXVjNCa2VScU5TbWgzbTBHRHpkcHA5NHlQd0RKNzRjbzRWRnRiNm4ybUxhWGRyaU15Um1fRG45Rmg2djJpelFxMng2WHpBYmNFSDZCdlg0MGRfTjh2REluTA?oc=5",
-      "snippet": "减肥神药调查③GLP-1走红带火原料药企，到底能带来多少订单&nbsp;&nbsp;ThePaper.cn",
-      "matched_query": "GLP-1 多肽药物 审批"
     }
   ]
 }

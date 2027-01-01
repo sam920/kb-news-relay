@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 78,
+  "total_raw": 87,
   "items": [
     {
       "title": "CSPC Pharmaceutical's Mpox mRNA Vaccine Wins FDA Approval to Begin U.S. Clinical Trials - BigGo Finance",
@@ -21,6 +21,14 @@
       "matched_query": "mRNA vaccine new development"
     },
     {
+      "title": "mQBeta Biotechnology, Formerly Iaso Therapeutics, Appoints J. Tyler Martin, M.D., as President and CEO - Webull",
+      "source": "Webull",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qTm1kbjU2WFZvbXBqRFFWeHNWMVVETWxnZDhCcW4zR0N5YjlCSHFYWDcxcGc4bWtEdGtNbDhvWUFIS1l2NnNMR2llX0VMYnVuY1V0bkcwN24?oc=5",
+      "snippet": "mQBeta Biotechnology, Formerly Iaso Therapeutics, Appoints J. Tyler Martin, M.D., as President and CEO&nbsp;&nbsp;Webull",
+      "matched_query": "VLP vaccine pipeline"
+    },
+    {
       "title": "Comparative characterization of novel lipid nanoparticle adjuvants reveals distinct immunogenicity and reactogenicity profiles - Nature",
       "source": "Nature",
       "date": "Mon, 24 Aug 2026 07:00:00 GMT",
@@ -29,11 +37,19 @@
       "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
-      "title": "Federal Circuit Says Section 1498 Covers Moderna's Contract COVID-19 Vaccine Doses in Arbutus LNP Case - BioPharm International",
-      "source": "BioPharm International",
-      "date": "Wed, 30 Dec 2026 23:29:32 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZzNuM0ZZNG5JbzBDaGRHdi1YR3RON1U2cWJNN0dhV0RPVTN4bkV0VHlCVlJWLU5sYlQwOWRidkZHMFp3T2E0WFljQTBXMUpVM2VLNDlITDNEbWcxTWpxcG85XzJqcVJnNHNJR1FVLWJxNzE1azBrQTJMVXpWRUttN0wyQmlhVHdkMnhNOENQUFNubGRRWU1VVFR3YWQ5aEluUVNrZzZENEV3NkEtZTc5b3ExLTgtZnZEOFl4ajhPakh1OW5FZ3VCNzNnR0F3SmNmcmZBeGg2aEpUemFkTlE?oc=5",
-      "snippet": "Federal Circuit Says Section 1498 Covers Moderna's Contract COVID-19 Vaccine Doses in Arbutus LNP Case&nbsp;&nbsp;BioPharm International",
+      "title": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy - Nature",
+      "source": "Nature",
+      "date": "Wed, 19 Jul 2023 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaWRJVHJvX203X2hmbkRYZjctek9GQlVJSF9reUpCcXF6bWpuZzEyWGtwTzVPVUtVUFdLQnlDbExFU25oS0ItbXRQbmdqWjIySzFwV0JmTHB0cDZnbGVj?oc=5",
+      "snippet": "Vaccine adjuvants: mechanisms and platforms - Signal Transduction and Targeted Therapy&nbsp;&nbsp;Nature",
+      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+    },
+    {
+      "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
+      "source": "Fierce Pharma",
+      "date": "Tue, 29 Dec 2026 21:45:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDB6Mkwtbk9UOGpZZXBWLXR4dUtaRXozQjd3cllzME5fV2tVbHpDWjloVGFaYWttNnZ2QXBSUGljWk9mWDFWak5DOFhxb3VOSEtwNjZnYU50SUdaU1ZROEt1UHVHR3ZtbWx1QVRoU2xTdkthOV9obzRDeUI0ODJSUUJhM3VPV2x1Y3c1eQ?oc=5",
+      "snippet": "Moderna dodges $1.3B Arbutus payment with US appeal win&nbsp;&nbsp;Fierce Pharma",
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
@@ -43,14 +59,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjUwSG5sTzlGWm9kVDVrb3VRZEEzVGlVYUJzbjYzVW9RM0RQUE1NalRSREtHU1hPOUYyM2F0UFhjZjZnMVJnSHRMYmtPdDF1TzdoaExLYnRLYlY3QTE1eThhSDJmR0pKU1RGMjkwYkVkMXRHSFBvb21CaF9YOVZxSVd6Z19tcGlab1JUbnlMemw0eEJ6YzNoeXlZYTJmUmdLclozQmIxa05BeVNBOUhN?oc=5",
       "snippet": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute&nbsp;&nbsp;Pharmaceutical Technology",
       "matched_query": "vaccine adjuvant patent"
-    },
-    {
-      "title": "Moderna dodges $1.3B Arbutus payment with US appeal win - Fierce Pharma",
-      "source": "Fierce Pharma",
-      "date": "Tue, 29 Dec 2026 21:45:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDB6Mkwtbk9UOGpZZXBWLXR4dUtaRXozQjd3cllzME5fV2tVbHpDWjloVGFaYWttNnZ2QXBSUGljWk9mWDFWak5DOFhxb3VOSEtwNjZnYU50SUdaU1ZROEt1UHVHR3ZtbWx1QVRoU2xTdkthOV9obzRDeUI0ODJSUUJhM3VPV2x1Y3c1eQ?oc=5",
-      "snippet": "Moderna dodges $1.3B Arbutus payment with US appeal win&nbsp;&nbsp;Fierce Pharma",
-      "matched_query": "vaccine patent infringement lawsuit"
     },
     {
       "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
@@ -69,11 +77,11 @@
       "matched_query": "vaccine adjuvant China patent authorization"
     },
     {
-      "title": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges - Yahoo Finance UK",
-      "source": "Yahoo Finance UK",
-      "date": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0lRVkROWHRPaVhWMUFBUkNmeFYwVzhEMXlDSUM5Rmh4LUY4YnRNQlJoV2pjNW43ZFQ3aUxOS3pIVnNweFVtUlBCTnB0VzN5UjhQQ0FJTWMyeXl0eGE2d05VT3VILXRhaFRpdUk4RnBja2VWb21JMzgtTzE4RXRzMU45amJ5dw?oc=5",
-      "snippet": "$7+ Billion mRNA Vaccines Market Outlook, 2035: Opportunities, Strategies, Challenges&nbsp;&nbsp;Yahoo Finance UK",
+      "title": "Plasmid DNA Manufacturing Trends to Watch in 2027: GMP Capacity, Cell-Free DNA and MRNA Templates Push the Market Toward USD 12.45 Billion by 2035 - Business Insider",
+      "source": "Business Insider",
+      "date": "Wed, 30 Dec 2026 16:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQSjdKcGVvNVU1MWxLbG9oUzlLemZpcnRHbllyb25NdUFjeU9fRGpWUmJEY29LNE5vb3MtakZtNVRjd3V4QTVEY29yTEZoT19CSXZEMEJVOUFjT2U4S3dTSl9QUE95cWYzWWxQMFJaeEhqVWJTa21kdGVMQmpxV0x5eHdsTkVOa0FpaHV4WUpMOUg2R3o4VElGbW13aUhqc09RcFZGU3d2ekRaOUlqcERTRDVMQUlaVmhfUEFHRy1QaDBUUk1LbFplaVg4VzUzMVZzeTJRV3RjVzdrQ09UNGVTd3ZCQlI0SVlIZS1Bczg2ZEVkTm10SXNtNTJkVm90TVoySzhrLTY2ckFySHhuM3BBb0J5dDhjUE5Pcmx3b2puU3JMb1BhV05ZMjgxM1k3TDFKTDIwcXpKamtBTkkxZ0thTGtMUHR3Slk?oc=5",
+      "snippet": "Plasmid DNA Manufacturing Trends to Watch in 2027: GMP Capacity, Cell-Free DNA and MRNA Templates Push the Market Toward USD 12.45 Billion by 2035&nbsp;&nbsp;Business Insider",
       "matched_query": "mRNA vaccine market size forecast 2026"
     },
     {
@@ -83,14 +91,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTVfdXkwb3Nsc2loVGZNV01XSS1RV3h0TDlOQ0FpVl81YjJVSkhrNjNoVUhHU3diOW1DMzZ1MWQtZzdfSzcwaHZXTFVYSE05NzdVaElENUphTVZkdFQ5b1FMZ0YwMFIwWUYyUG95VXJnS25yR2ZjM3paczNyWTRSVUR3dG9XVWc3dmNVbXA2Uk0wSERmeHVsS1RCMlhGeFdFeFVBajNfMFQ1alBmSnhOUzN3c3dRNmp0MFNYTzJXd0hYMDBCQ29rNEF6aXBtaDR4b1BSYUlCUTJBME5ITGtIZnMtVnlXMEZlY0NHV19R?oc=5",
       "snippet": "Current status and prospects of self-amplifying messenger RNA (aaRNAm) vaccines against SARS-CoV-2&nbsp;&nbsp;www.elsevier.com",
       "matched_query": "self-amplifying mRNA vaccine approval"
-    },
-    {
-      "title": "Lipid nanoparticle delivery of circle RNA vaccine induces potent immune responses - Nature",
-      "source": "Nature",
-      "date": "Thu, 02 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNnJoc1I2ZDQzaHRtd2E4aTRaZUluV05MOF9SX3lqWHg3UWVSYXBERDhVTEJOWnRxb1E2c21neXF5N2dmSE5Bb2ZuRW55OW0wb1BwbEk3U3FQTVFBTEtj?oc=5",
-      "snippet": "Lipid nanoparticle delivery of circle RNA vaccine induces potent immune responses&nbsp;&nbsp;Nature",
-      "matched_query": "circular RNA vaccine therapeutic"
     },
     {
       "title": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年 - 搜狐网",
@@ -109,11 +109,19 @@
       "matched_query": "mRNA疫苗 重组蛋白疫苗 新型疫苗"
     },
     {
-      "title": "面向“一老一小”与多病种预防：智飞生物布局多方向疫苗矩阵，前沿技术稳步推进 - 东方财富",
-      "source": "东方财富",
-      "date": "Thu, 31 Dec 2026 10:20:48 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6c1o3THJQdl9GYXRvRWo1NzQ0S0U3UzRsTklXWmJtaGpndlNGLVB1WENMYURmOS1VelpuRU9BbEdVd0hwbHR6TXhZYlZRdE9xRW5sOUxtZE16UFYzTjRMTA?oc=5",
-      "snippet": "面向“一老一小”与多病种预防：智飞生物布局多方向疫苗矩阵，前沿技术稳步推进&nbsp;&nbsp;东方财富",
+      "title": "我国高校团队研制出增强肿瘤疫苗效力的新型佐剂 - 新华网",
+      "source": "新华网",
+      "date": "Tue, 24 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjJsaWE0NURJLXRFc0NYb1EyQVRjWXdtYUdsdlNKYkVBMmk0dXl6eDdNNVBCVEphVE1mbE5iNkdwZkFzMWE3dDJ4azNiOFlrek5Ic3k5VVVWaGZvRnhsX2RUNExQRnY4S2FwYjZZRHN1RTlVXzZmaFJmSU5pVjc5TS1YMA?oc=5",
+      "snippet": "我国高校团队研制出增强肿瘤疫苗效力的新型佐剂&nbsp;&nbsp;新华网",
+      "matched_query": "疫苗佐剂 新型佐剂"
+    },
+    {
+      "title": "面向“一老一小”与多病种预防：智飞生物布局多方向疫苗矩阵，前沿技术稳步推进 - 大河财立方",
+      "source": "大河财立方",
+      "date": "Thu, 31 Dec 2026 03:29:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LUElJdnFKV2lwZktCaTNVQnFDWlFmYWlFZ09selBncU01aWtQRDloa2hOUjhQSmlkU0ZwZENna2VRaTlsRV9oLV9VQmIxNHdBOXBtdGJ0TQ?oc=5",
+      "snippet": "面向“一老一小”与多病种预防：智飞生物布局多方向疫苗矩阵，前沿技术稳步推进&nbsp;&nbsp;大河财立方",
       "matched_query": "疫苗 佐剂 专利 授权 2026"
     },
     {
@@ -141,12 +149,20 @@
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
-      "title": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials - CEPI",
-      "source": "CEPI",
-      "date": "Wed, 28 Oct 2026 10:01:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTZROWFLOHNMLU5YLVNMdmpIZ2c3VGc2VWNmQmdwVHZMT1A0bmdqbW5DdnYtVk9VUDE2YnA0eWRNdl9pa0JvcGYwN2N5TnNjSl9sXzdKdXhEeG80a2QyXzd1WjNZV3k2dm9nSW45ckFXRWVFdVBYdzVycFFPaWFWNjJnLThFbFBGLVkxRDdocUtOa2Q3N3ZuRHRzejdNN0xfZUEtTnlIRHhqVldDQzRPMEpkdw?oc=5",
-      "snippet": "Making mRNA in Latin America: Brazil’s new vaccine platform heads into human trials&nbsp;&nbsp;CEPI",
+      "title": "New Chemical Method Could Accelerate Development of Personalised mRNA Cancer Vaccines - The Indian Practitioner",
+      "source": "The Indian Practitioner",
+      "date": "Thu, 31 Dec 2026 11:00:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVlUd1FsZ1NWREl6T21pcFNSV1FJeEE4QTh5Vjd6dk9xNmV0T3hQTXBOQ2N6YzVWWF9USkhsdFNRanJFdlZaVE1CZ3pPS2hUZF9kazlwOXFrb3NTZVgwamNMaUxEMFFReldsVnFqdC1xaUJ4SWpwVXdKd2pXdXc2dGlOT1NneUUyTHZudi15cFp3UnVJRlR1bmVRNjVReW9QT1R6UlZIbTYwS19SbEFsbzZ1YnE0ajhlNGpHaA?oc=5",
+      "snippet": "New Chemical Method Could Accelerate Development of Personalised mRNA Cancer Vaccines&nbsp;&nbsp;The Indian Practitioner",
       "matched_query": "mRNA vaccine new development"
+    },
+    {
+      "title": "Lilly bets more than $3.8B on vaccine triple play - FirstWord Pharma",
+      "source": "FirstWord Pharma",
+      "date": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNFBJcWxpb3VBVGRQM2J0Sl9GRnk4MHBNWlV3cThqcGp4d0pUSjVKek03UEQtdkJEcFdIdDg3YUtJa2xPdUpOWWhDTGFnRFc4aEpr?oc=5",
+      "snippet": "Lilly bets more than $3.8B on vaccine triple play&nbsp;&nbsp;FirstWord Pharma",
+      "matched_query": "VLP vaccine pipeline"
     },
     {
       "title": "New-age vaccine adjuvants, their development, and future perspective - Frontiers",
@@ -157,44 +173,28 @@
       "matched_query": "vaccine adjuvant novel adjuvant system"
     },
     {
+      "title": "The recent advances in vaccine adjuvants - Frontiers",
+      "source": "Frontiers",
+      "date": "Mon, 12 May 2025 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
+      "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
+      "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+    },
+    {
+      "title": "Moderna sidesteps $1.3bn payout in COVID jab patent lawsuit - pharmaphorum",
+      "source": "pharmaphorum",
+      "date": "Wed, 30 Dec 2026 11:14:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkN0bE9hYXRKOWFCalFvYlZWWURERVRIRU5yYnRHdmFZT0pzaXI1S05hTEZpVVdFZl9ScXV3MWxxR2k1dE14c0RSN0prYXgxQV9OQmlHTVJEQ2FYeFhTV0pOcS1RWVR5NjhGUmVaZ01HLWNESXl6VTEtOVRjWjZQdFhGWlZZMVJ3Wi1jSA?oc=5",
+      "snippet": "Moderna sidesteps $1.3bn payout in COVID jab patent lawsuit&nbsp;&nbsp;pharmaphorum",
+      "matched_query": "mRNA vaccine patent lipid nanoparticle"
+    },
+    {
       "title": "The Indian Gensing ‘Ashwagandha,’ Gets US Patent For Vaccine Adjuvant - Legal 500",
       "source": "Legal 500",
       "date": "Thu, 24 Sep 2026 05:51:38 GMT",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaEVYb29ORG92QVBOMVM5bXJIdGhVdHhsSm5ma1hHWXNiTkZsd2cxa0hmeGdwb292a25IXy1xUklIbUxYaDUxZ1dtcmdNSXR1WUxpMkpWY29abFFEWi11dlJoM2Y3cjRUS2pTWVR0eGMyWGVQWEN4N1YwcFBKR2hhTGJtekpwcndtNWZyUzFabzQ1WnVnRGFOblVWXzhTLXdKVzhMczhDRW14Rk1ZY0M0UkFraU9iWVdPSFZ3dGp2bG03dnNMbi05OHE4dWxJVW1BUGZmU2l2LTZnYnJmZDhVbVJpTUs?oc=5",
       "snippet": "The Indian Gensing ‘Ashwagandha,’ Gets US Patent For Vaccine Adjuvant&nbsp;&nbsp;Legal 500",
       "matched_query": "vaccine adjuvant patent"
-    },
-    {
-      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
-      "source": "Reuters",
-      "date": "Tue, 29 Dec 2026 21:51:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
-      "snippet": "Moderna avoids $1.3 billion payout in COVID vaccine patent case&nbsp;&nbsp;Reuters",
-      "matched_query": "vaccine patent infringement lawsuit"
-    },
-    {
-      "title": "Blockbuster drugs face a massive patent cliff in 2026 - Drug Discovery News",
-      "source": "Drug Discovery News",
-      "date": "Tue, 24 Feb 2026 08:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjJzTnVWMm1Sd1hta1loSy1ZQU5oXzdOT09oSHJ2YTY3cjJ5S1Z1RUFiQVEyRGh3azhnWHpSNjAwRzVlODh3aHR3YUNzc0lZaW5pRXhiX2lQcExXdEhaR1BEaWhXcXNwbGxRdFFqNEJwak1LX2hRZ0xvLUJzOU1SeW1aRVdNdWdYeThRaXFfeVU2R2MyV2NEWg?oc=5",
-      "snippet": "Blockbuster drugs face a massive patent cliff in 2026&nbsp;&nbsp;Drug Discovery News",
-      "matched_query": "vaccine patent expiration"
-    },
-    {
-      "title": "Dengue vaccine endgame: why has the global response to exponential demand in the tropics been so slow? - Frontiers",
-      "source": "Frontiers",
-      "date": "Thu, 05 Sep 2024 09:13:25 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDVzYkMtdkl3czlvbnlVaklQUTJBTkQwYktIR2N3YVp4cG9rWWVITENDSnNFX0pjZ2szdjU3ZDJmamtPbGdzcnJaM1pORGpQaUVBQkpCSlJEMmpHbTdyMzVRQ2VhaEVxdFluWkJfOEk0d3lVY2I2bWVvS3FNN0trWG5oTVVJMlRxWF9wZVJ5ZTRaUnliOTl6VFpn?oc=5",
-      "snippet": "Dengue vaccine endgame: why has the global response to exponential demand in the tropics been so slow?&nbsp;&nbsp;Frontiers",
-      "matched_query": "vaccine adjuvant China patent authorization"
-    },
-    {
-      "title": "mRNA Therapeutics Market Size to Hit USD 83.49 Billion by 2035 - BioSpace",
-      "source": "BioSpace",
-      "date": "Tue, 28 Apr 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkh1OUZybE9pRlZnZ0pQejIyTGJqcHB3V2tYNDNpX1VRWjh3bDBYUnF5a3VTREpHY3RWN0ltWVlKTlJuaFlGdlVLNnFjR2lEQXFxd3NYQTBNdXRoWGFZQmtKTVVobzFSZ2NGeUVGSVJZZU9YZElvT1FObGJTTzZ0WkJtQVZHa0duakV2TDlGcFdZTmR5Nk5XbVZzV3lxQUk0dmY1UQ?oc=5",
-      "snippet": "mRNA Therapeutics Market Size to Hit USD 83.49 Billion by 2035&nbsp;&nbsp;BioSpace",
-      "matched_query": "mRNA vaccine market size forecast 2026"
     }
   ]
 }
