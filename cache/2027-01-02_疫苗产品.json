@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 93,
+  "total_raw": 90,
   "items": [
     {
       "title": "Milestone Cancer Vaccine Hints at What Comes Next - SingularityHub",
@@ -69,14 +69,6 @@
       "matched_query": "vaccine patent expiration"
     },
     {
-      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
-      "source": "Reuters",
-      "date": "Tue, 29 Dec 2026 21:51:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
-      "snippet": "Moderna avoids $1.3 billion payout in COVID vaccine patent case&nbsp;&nbsp;Reuters",
-      "matched_query": "Moderna LNP patent settlement Arbutus Genevant"
-    },
-    {
       "title": "Enhancing antibody levels and T cell activity of quadrivalent influenza vaccine by combining it with CpG HP021 - Nature",
       "source": "Nature",
       "date": "Sat, 28 Dec 2024 08:00:00 GMT",
@@ -109,11 +101,11 @@
       "matched_query": "circular RNA vaccine therapeutic"
     },
     {
-      "title": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年 - 搜狐网",
-      "source": "搜狐网",
-      "date": "Mon, 21 Dec 2026 13:57:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMkQzb3pyMzRqUUktNVc5MWxQa1B6SUp3X0FsWThmNE0yajNJa2JOOXBKVk9ydS1HeHlmMS03eHFobTFUOExDSFBSRjFSZnRrZnhPdkJR?oc=5",
-      "snippet": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年&nbsp;&nbsp;搜狐网",
+      "title": "新冠疫苗何时以及如何才能被证明是安全有效的？ - World Economic Forum",
+      "source": "World Economic Forum",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdWE1NnRCRkJJa0pqSTdnQy01M0FoUDA3OU9UMm04a3B0OUtDZFY1NHZ6QWRTNVJqRVlCaUtERkF3aEFHTDExcXlnc2lGcEo0WnRwREgyTjM4SmpBVGhLWnBlX3FzdTJXNDUzVjU5QTNqdENNbVVBRW1Jazd0dEtiaTMxWXhnclpOM2R0SzZyS1M2eTEza2ZLbWFkS3RFWXY4eEhKdmFiSE52VTEzZVk5RnhwczBPeWZuaHhBcWhSc2k0MVFVLVhMVHVVTFN1MHJLWGt6MTBzdGQ5Z2tFUWxNQjZ1WTBKMDQ?oc=5",
+      "snippet": "新冠疫苗何时以及如何才能被证明是安全有效的？&nbsp;&nbsp;World Economic Forum",
       "matched_query": "疫苗 审批 临床试验 2026"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkNiVlp6V3cxeTJ3S240UF96RmlEckc2YWhObjZkVVpCd3EyMDhjY2VvMGppZDA2cVZqdEF5cEMxbzBrMnJpcWJkMjFxcGlxMU9ubDhaTnpGS0FrUlIyUDJnWjB4amlldGFoS19VT3ZaOUNPQ2l1S0VwblFEVTFqRzhtekRMT2UxeTZsZnBxVHk1Zw?oc=5",
       "snippet": "The recent advances in vaccine adjuvants&nbsp;&nbsp;Frontiers",
       "matched_query": "AS01 AS03 MF59 CpG adjuvant"
+    },
+    {
+      "title": "Moderna sidesteps $1.3bn payout in COVID jab patent lawsuit - pharmaphorum",
+      "source": "pharmaphorum",
+      "date": "Wed, 30 Dec 2026 11:14:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkN0bE9hYXRKOWFCalFvYlZWWURERVRIRU5yYnRHdmFZT0pzaXI1S05hTEZpVVdFZl9ScXV3MWxxR2k1dE14c0RSN0prYXgxQV9OQmlHTVJEQ2FYeFhTV0pOcS1RWVR5NjhGUmVaZ01HLWNESXl6VTEtOVRjWjZQdFhGWlZZMVJ3Wi1jSA?oc=5",
+      "snippet": "Moderna sidesteps $1.3bn payout in COVID jab patent lawsuit&nbsp;&nbsp;pharmaphorum",
+      "matched_query": "mRNA vaccine patent lipid nanoparticle"
     }
   ]
 }
