@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "topic": "疫苗产品",
   "total": 24,
-  "total_raw": 90,
+  "total_raw": 88,
   "items": [
     {
       "title": "Milestone Cancer Vaccine Hints at What Comes Next - SingularityHub",
@@ -53,14 +53,6 @@
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
     },
     {
-      "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute - Pharmaceutical Technology",
-      "source": "Pharmaceutical Technology",
-      "date": "Wed, 30 Dec 2026 15:21:32 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjUwSG5sTzlGWm9kVDVrb3VRZEEzVGlVYUJzbjYzVW9RM0RQUE1NalRSREtHU1hPOUYyM2F0UFhjZjZnMVJnSHRMYmtPdDF1TzdoaExLYnRLYlY3QTE1eThhSDJmR0pKU1RGMjkwYkVkMXRHSFBvb21CaF9YOVZxSVd6Z19tcGlab1JUbnlMemw0eEJ6YzNoeXlZYTJmUmdLclozQmIxa05BeVNBOUhN?oc=5",
-      "snippet": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute&nbsp;&nbsp;Pharmaceutical Technology",
-      "matched_query": "vaccine adjuvant patent"
-    },
-    {
       "title": "Pharma Industry Stares Down Biggest Patent Cliff in Decades - WSJ",
       "source": "WSJ",
       "date": "Fri, 28 Aug 2026 07:00:00 GMT",
@@ -101,11 +93,11 @@
       "matched_query": "circular RNA vaccine therapeutic"
     },
     {
-      "title": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年 - 搜狐网",
-      "source": "搜狐网",
-      "date": "Mon, 21 Dec 2026 13:57:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMkQzb3pyMzRqUUktNVc5MWxQa1B6SUp3X0FsWThmNE0yajNJa2JOOXBKVk9ydS1HeHlmMS03eHFobTFUOExDSFBSRjFSZnRrZnhPdkJR?oc=5",
-      "snippet": "受临床试验进度、样品检测周期等影响，百克生物狂犬病疫苗募投项目延期一年&nbsp;&nbsp;搜狐网",
+      "title": "新冠疫苗何时以及如何才能被证明是安全有效的？ - World Economic Forum",
+      "source": "World Economic Forum",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdWE1NnRCRkJJa0pqSTdnQy01M0FoUDA3OU9UMm04a3B0OUtDZFY1NHZ6QWRTNVJqRVlCaUtERkF3aEFHTDExcXlnc2lGcEo0WnRwREgyTjM4SmpBVGhLWnBlX3FzdTJXNDUzVjU5QTNqdENNbVVBRW1Jazd0dEtiaTMxWXhnclpOM2R0SzZyS1M2eTEza2ZLbWFkS3RFWXY4eEhKdmFiSE52VTEzZVk5RnhwczBPeWZuaHhBcWhSc2k0MVFVLVhMVHVVTFN1MHJLWGt6MTBzdGQ5Z2tFUWxNQjZ1WTBKMDQ?oc=5",
+      "snippet": "新冠疫苗何时以及如何才能被证明是安全有效的？&nbsp;&nbsp;World Economic Forum",
       "matched_query": "疫苗 审批 临床试验 2026"
     },
     {
@@ -149,11 +141,11 @@
       "matched_query": "mRNA 疫苗 市场 规模 2026"
     },
     {
-      "title": "CSPC Pharmaceutical's Mpox mRNA Vaccine Wins FDA Approval to Begin U.S. Clinical Trials - BigGo Finance",
-      "source": "BigGo Finance",
-      "date": "Tue, 29 Dec 2026 06:34:47 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTE1aLUNNOExyZnpmSEF4U3FKM1NaemUzMmw2RGMzZmNoVTYwbGROMVRjeWhTcW1vQTFkZ0o0TUM2WXZZOW10VEdod2praFVsd3lhSHNFNjZKQjY4QTVTVHRWVmoyYXZHZ3NBSWJUbV9GeURULVE?oc=5",
-      "snippet": "CSPC Pharmaceutical's Mpox mRNA Vaccine Wins FDA Approval to Begin U.S. Clinical Trials&nbsp;&nbsp;BigGo Finance",
+      "title": "Commentary: Trump's FDA approves a dubious study claiming bleach can kill cancer - Yakima Herald-Republic",
+      "source": "Yakima Herald-Republic",
+      "date": "Thu, 31 Dec 2026 00:34:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb19ORWlEakwtbTdYU2dhLUdJWUctWlhYeG9LSTRVVEpVZ2RVUkNlcTJTbUZ0UEVJVVQyckxWVkh6WGFMQWpXcW1nZ2xhcU5YV3RjZ2RXSUktZDVmZG1nX09kUHJZVUpidzYzcHlYMmtiRGJLWkxSaHJHd0UtNGdPYWV0WkxSdkpOa3dWOVh3T2R0eHQ0V1psLW12dmpDOGpScFFYR0hCcmV0WXRtcFMtY1FIenRrblJzclI0ME1aZEtadHhOcGhQSzZKbjRhMVpWNzN6TVVWd0tMZWZVV1RGOTZaYjRzUHNkaWVaZzNfZW9FQXdnMk85WtIB_gFBVV95cUxOcktJb0JFT1NpNU9TSGxuZnZGQ0Foajc5MjBRTVZoMXoxam5UY0VPdEFNd2dWNTdDWFhUY3Z6MGIxSVhGM2dnOENkZ0t3OVNzZUhyYWF2bTJkN0hUcXA5VnpNN1p3UXh6bkhNQ1JuZkQyTmxDblpSNWdjcWVMTTdiR2YyWjlGOTdheTNOMy1HT2k5eGM2dDNFX19KT084QjVqcUltd2UycjVuN1hqUTNiR2lnR2VjTmlkckFfdGFDU0ZhQnl4RFpHNm94RTB3T0pjQUU1cHpvUDhOZHlhR3ByOWlaY0J2eXF3WWVoamFWQVJocGs2OE5hSDBIemxnQQ?oc=5",
+      "snippet": "Commentary: Trump's FDA approves a dubious study claiming bleach can kill cancer&nbsp;&nbsp;Yakima Herald-Republic",
       "matched_query": "vaccine FDA approval clinical trial"
     },
     {
@@ -195,6 +187,14 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkN0bE9hYXRKOWFCalFvYlZWWURERVRIRU5yYnRHdmFZT0pzaXI1S05hTEZpVVdFZl9ScXV3MWxxR2k1dE14c0RSN0prYXgxQV9OQmlHTVJEQ2FYeFhTV0pOcS1RWVR5NjhGUmVaZ01HLWNESXl6VTEtOVRjWjZQdFhGWlZZMVJ3Wi1jSA?oc=5",
       "snippet": "Moderna sidesteps $1.3bn payout in COVID jab patent lawsuit&nbsp;&nbsp;pharmaphorum",
       "matched_query": "mRNA vaccine patent lipid nanoparticle"
+    },
+    {
+      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
+      "source": "Reuters",
+      "date": "Tue, 29 Dec 2026 21:51:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
+      "snippet": "Moderna avoids $1.3 billion payout in COVID vaccine patent case&nbsp;&nbsp;Reuters",
+      "matched_query": "vaccine patent infringement lawsuit"
     }
   ]
 }
